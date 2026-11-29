@@ -175,6 +175,14 @@ permalink: /
     <p class="tl-text" data-i18n="tl-2018">创立哈尔滨莱亚文化传媒。</p>
   </div>
   <div class="tl-item">
+    <p class="tl-year">2022</p>
+    <p class="tl-text" data-i18n="tl-2022">创立铁密天经智能科技有限公司。</p>
+  </div>
+  <div class="tl-item">
+    <p class="tl-year">2024</p>
+    <p class="tl-text" data-i18n="tl-2024">泰国清迈白牛洞寺出家。</p>
+  </div>
+  <div class="tl-item">
     <p class="tl-year">2026</p>
     <p class="tl-text" data-i18n="tl-2026">六本书出版；创立炎灿东方香氛品牌。</p>
   </div>
