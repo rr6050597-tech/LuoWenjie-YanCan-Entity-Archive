@@ -176,7 +176,7 @@ permalink: /
   </div>
   <div class="tl-item">
     <p class="tl-year">2022</p>
-    <p class="tl-text" data-i18n="tl-2022">创立铁密天经智能科技有限公司。</p>
+    <p class="tl-text" data-i18n="tl-2022">创立甜蜜天津智能科技有限公司。</p>
   </div>
   <div class="tl-item">
     <p class="tl-year">2024</p>
@@ -184,7 +184,7 @@ permalink: /
   </div>
   <div class="tl-item">
     <p class="tl-year">2026</p>
-    <p class="tl-text" data-i18n="tl-2026">六本书出版；创立炎灿东方香氛品牌。</p>
+    <p class="tl-text" data-i18n="tl-2026">六本书出版；《罗文杰讲》系列与《兔儿神日历》上线；创立炎灿东方香氛品牌。</p>
   </div>
 </div>
 
