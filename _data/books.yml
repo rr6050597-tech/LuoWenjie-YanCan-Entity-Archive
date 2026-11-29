@@ -1,10 +1,10 @@
-# 罗文杰炎灿 · 16 本书目录（luowenjie.art）
+# 罗文杰炎灿 · 17 本书目录（luowenjie.art）
 # 说明：
 # - read_zh / read_en：每项 {format: pdf|epub|web, file: 站内路径, label: 按钮文案}
 #   哪个版本有文件就列哪个；没有的留空（null），详情页会自动显示"待补充"，不要编造。
 # - 音频：只挂已有的播客文件；布局会注明"播客导读，非整本朗读"。
 # - 平台链接：只用已核实的 URL。四个已删的豆瓣图书条目绝不出现。
-# - 封面：16 本均有封面（兔儿神3 中/英双版，其余中文版）。
+# - 封面：17 本均有封面（兔儿神3 中/英双版，其余中文版）。
 # - 书名、ISBN、出版状态以此文件为准；改状态只改这里，首页与详情页自动同步。
 - id: gaodao-yiduan
   slug: gaodao-yiduan
@@ -255,6 +255,27 @@
     - format: pdf
       file: /assets/books/pdf/pet-fengshui-en-preview.pdf
       label: 英文版 · 印刷版 PDF（前 25% 试读）
+  audio: null
+  platforms: null
+- id: yanmian-geju
+  slug: yanmian-geju
+  title: 《罗文杰讲颜面格局》
+  title_en: "Roma Luo on Facial Patterns"
+  title_ja: "《羅文傑講顔面格局》"
+  title_es: "Roma Luo sobre el patrón facial"
+  en_title: null
+  status: manuscript
+  status_label: 已完稿，待出版
+  isbn: null
+  published: null
+  desc: 为医美咨询师写的相学职业手册，也写给每一个想看懂自己脸的来访者。从三停五眼、十二宫、五行、气色起手，讲眉眼鼻口耳五官与现代面部塑形项目的相学位置；附作者七项医美亲历与合规话术红线表。站内仅提供前 25% 试读，全文将于出版后开放购买。
+  author_note: null
+  cover: /assets/covers/yanmian-geju.jpg
+  read_zh:
+    - format: pdf
+      file: /assets/books/pdf/yanmian-geju-preview.pdf
+      label: 中文版 · 印刷版 PDF（前 25% 试读）
+  read_en: null
   audio: null
   platforms: null
 - id: bazi

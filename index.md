@@ -107,7 +107,7 @@ permalink: /
   <a class="sys-card sys-gold" href="/books/">
     <p class="sys-en">03 · Roma Luo Lecture Series</p>
     <p class="sys-title" data-i18n="sys-3-title">罗文杰讲系列</p>
-    <p class="sys-desc" data-i18n="sys-3-desc">已出版 · 《罗文杰讲高岛易断》《罗文杰讲药师经》<br>已完稿 · 《罗文杰讲萨满》（三卷）《罗文杰讲显化》《罗文杰讲神道教》《罗文杰讲道德经》《罗文杰讲风水》《罗文杰讲宠物风水学》<br>撰写中 · 《罗文杰讲八字》《罗文杰讲颜面格局》</p>
+    <p class="sys-desc" data-i18n="sys-3-desc">已出版 · 《罗文杰讲高岛易断》《罗文杰讲药师经》<br>已完稿 · 《罗文杰讲萨满》（三卷）《罗文杰讲显化》《罗文杰讲神道教》《罗文杰讲道德经》《罗文杰讲风水》《罗文杰讲宠物风水学》《罗文杰讲颜面格局》<br>撰写中 · 《罗文杰讲八字》</p>
   </a>
   <a class="sys-card" href="#fragrance">
     <p class="sys-en">04 · Yancan Fragrance</p>
