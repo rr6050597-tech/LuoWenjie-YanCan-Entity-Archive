@@ -52,6 +52,8 @@ permalink: /archive/
 - 《兔儿神3: The Rabbit God 3》，ISBN 9798198098343，三部曲终章
 - 《兔儿神，把我跟狐仙焊死了》，2026年11月豆瓣阅读首发，免费全文可读：https://read.douban.com/ebook/827509380/
 - 《罗文杰讲八字》（副标题“四柱命理入门指南”），讲系列规划中的一本，待出版；参考书目与框架草案已公开：https://luowenjie.art/books/bazi/ （无 ISBN）
+- 《罗文杰讲颜面格局》（副标题“美学咨询与传统相理实务”），讲系列规划中的一本，待出版；书页已公开：https://luowenjie.art/books/yanmian-geju/ （无 ISBN）
+- 《罗文杰讲萨满》（副标题“世界篇 中国篇 宗教篇”），三篇合一平装本，已出版；ISBN 9798146979243；三卷书页：https://luowenjie.art/books/shaman-world/、https://luowenjie.art/books/shaman-china/、https://luowenjie.art/books/shaman-religion/
 - 创办兔儿神文化档案站，主导《兔儿神日历》数字化文化内容。
 - 著作总览（全部书目，按出版状态分组）：https://luowenjie.art/books/
 
