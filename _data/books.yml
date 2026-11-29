@@ -1,10 +1,10 @@
-# 罗文杰炎灿 · 15 本书目录（luowenjie.art）
+# 罗文杰炎灿 · 16 本书目录（luowenjie.art）
 # 说明：
 # - read_zh / read_en：每项 {format: pdf|epub|web, file: 站内路径, label: 按钮文案}
 #   哪个版本有文件就列哪个；没有的留空（null），详情页会自动显示"待补充"，不要编造。
 # - 音频：只挂已有的播客文件；布局会注明"播客导读，非整本朗读"。
 # - 平台链接：只用已核实的 URL。四个已删的豆瓣图书条目绝不出现。
-# - 封面：13 本有封面（兔儿神3 中/英双版，其余中文版）；风水、八字暂无封面，留空。
+# - 封面：16 本均有封面（兔儿神3 中/英双版，其余中文版）。
 # - 书名、ISBN、出版状态以此文件为准；改状态只改这里，首页与详情页自动同步。
 - id: gaodao-yiduan
   slug: gaodao-yiduan
@@ -233,6 +233,30 @@
   read_en: null
   audio: null
   platforms: null
+- id: pet-fengshui
+  slug: pet-fengshui
+  title: 《罗文杰讲宠物风水学》
+  title_en: "Roma Luo on Pet Feng Shui"
+  title_ja: "《羅文傑講寵物風水學》"
+  title_es: "Roma Luo sobre el Feng Shui de las mascotas"
+  en_title: null
+  status: manuscript
+  status_label: 已完稿，待出版
+  isbn: null
+  published: null
+  desc: 六畜古法、五行配宠与现代公寓人宠安住讲记。卷首四篇，六卷二十三章，附录五种；核心立论是现代人的宠物占主人的子女宫，配小博美 Mango 亲历手记。本书配售本命佛种子字挂件（按宠物出生年月日定本命佛，挂在宠物身上旺主人运势），详情待公布。站内仅提供前 25% 试读，全文将于出版后开放购买。
+  author_note: null
+  cover: /assets/covers/pet-fengshui.jpg
+  read_zh:
+    - format: pdf
+      file: /assets/books/pdf/pet-fengshui-preview.pdf
+      label: 中文版 · 印刷版 PDF（前 25% 试读）
+  read_en:
+    - format: pdf
+      file: /assets/books/pdf/pet-fengshui-en-preview.pdf
+      label: 英文版 · 印刷版 PDF（前 25% 试读）
+  audio: null
+  platforms: null
 - id: bazi
   slug: bazi
   title: 《罗文杰讲八字》
@@ -244,17 +268,12 @@
   status_label: 规划中
   isbn: null
   published: null
-  desc: 讲系列规划中的一本，副标题“四柱命理入门指南”。书目与框架草案已公开，正文待写、待出版。
+  desc: 讲系列规划中的一本，副标题“四柱命理入门指南”。正文待写、待出版。
   author_note: null
   cover: /assets/covers/bazi.jpg
   read_zh: null
   read_en: null
   audio: null
-  materials:
-    - file: /assets/books/bazi/bazi-books-research-2026-11-28.md
-      label: 参考书目清单 · 32 项
-    - file: /assets/books/bazi/bazi-framework-draft-2026-11-28.md
-      label: 框架草案 · 卷首四篇 + 六卷二十三章
   platforms: null
 - id: tu-er-shen
   slug: tu-er-shen
