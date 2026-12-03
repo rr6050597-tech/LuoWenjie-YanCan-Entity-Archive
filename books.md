@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 著作 Books — 罗文杰炎灿 | Roma Luo
+description: 罗文杰（炎灿）著作目录：《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学），含ISBN与在线试读。
 permalink: /books/
 ---
 

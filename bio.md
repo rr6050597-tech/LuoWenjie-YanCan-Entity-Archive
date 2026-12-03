@@ -1,6 +1,7 @@
 ---
 layout: default
-title: 履历 — 罗文杰炎灿 | Roma Luo
+title: 罗文杰履历 — 模特、演员、作家，炎灿，《兔儿神》作者 | Roma Luo
+description: 罗文杰（炎灿，Roma Luo）履历：1993年生于黑龙江虎林，UBC哲学学士；2013年DIOR HOMME北京首秀开场，主演《地下香》获威尼斯日Fedeora最佳影片奖与芝加哥新导演竞赛金雨果奖；著有《兔儿神》三部曲与《罗文杰讲》系列。
 permalink: /bio/
 ---
 
@@ -16,7 +17,7 @@ permalink: /bio/
 
 <div class="bio-page">
 
-<h1 data-i18n="bio-h1">罗文杰（炎灿）个人简介</h1>
+<h1 data-i18n="bio-h1">罗文杰（炎灿）履历</h1>
 
 <div class="bio-portrait-wrap"><img class="bio-portrait" src="/assets/img/portrait-red-suit-cutout.png" alt="罗文杰炎灿"></div>
 
@@ -32,7 +33,7 @@ permalink: /bio/
 
 <h2 data-i18n="bio-sec-3">文学创作与文化数字保育</h2>
 
-<p data-i18n="bio-p-4">著有《兔儿神》与《兔儿神2》，已在海外及数字阅读平台出版。创办独立文化档案网站，主理《兔儿神日历》。毕业于不列颠哥伦比亚大学（UBC）哲学系，获学士学位。</p>
+<p data-i18n="bio-p-4">著有<a href="/books/tu-er-shen/">《兔儿神》</a>、<a href="/books/tu-er-shen-2/">《兔儿神2》</a>、<a href="/books/tu-er-shen-3/">《兔儿神3》</a>、<a href="/books/dialogues/">《与兔儿神对话》</a>及《罗文杰讲》系列（<a href="/books/gaodao-yiduan/">高岛易断</a>、<a href="/books/yaoshijing/">药师经</a>、<a href="/books/shaman/">萨满</a>、<a href="/books/daodejing/">道德经</a>、<a href="/books/yanmian-geju/">颜面格局</a>、<a href="/books/pet-fengshui/">宠物风水学</a>），已在海外及数字阅读平台出版。创办独立文化档案网站，主理《兔儿神日历》。毕业于不列颠哥伦比亚大学（UBC）哲学系，获学士学位。</p>
 
 <h2 data-i18n="bio-sec-4">玄学研习与生活美学</h2>
 
