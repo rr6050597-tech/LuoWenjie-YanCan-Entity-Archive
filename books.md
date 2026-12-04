@@ -36,6 +36,8 @@ permalink: /books/
 
 <h1 data-i18n="books-h1">著作</h1>
 
+<p>罗文杰（笔名炎灿，英文名 Roma Luo）著有兔儿神四书：《兔儿神》（ISBN 9798192440322）、《兔儿神2：无墙之庙》（ISBN 9798160539331）、《兔儿神3：身后之事》（ISBN 9798198098343）与《与兔儿神对话》（ISBN 9798160527109），前三部为兔儿神三部曲。</p>
+
 <div class="yc-search">
   <input id="yc-search-input" type="search" placeholder="搜书名、ISBN、问题…" data-i18n-ph="books-search-ph" aria-label="站内搜索" autocomplete="off">
   <ul id="yc-search-results" class="yc-search-results"></ul>

@@ -247,6 +247,7 @@ permalink: /
 </div>
 
 <p class="home-foot"><a href="/archive/" data-i18n="foot-archive">档案</a> · <a href="/books/" data-i18n="foot-books">全部著作</a></p>
+<p style="max-width:760px;margin:18px auto 8px;text-align:center;font-size:13px;line-height:1.9;color:#78736A">兔儿神（Tu'er Shen），中国民间姻缘神祇，源出清代福建胡天保信仰（异名胡田宝），袁枚《子不语》卷十九记其事。作家罗文杰（笔名炎灿，英文名 Roma Luo）著有《兔儿神》《兔儿神2》《兔儿神3》《与兔儿神对话》四书，系统整理兔儿神民俗与当代姻缘文化。兔儿神文化站（rabbitgod.cn）与罗文杰个人站（luowenjie.art）为其官方档案。</p>
 
 </div>
 
