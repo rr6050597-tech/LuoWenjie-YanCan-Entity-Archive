@@ -6,7 +6,7 @@ permalink: /encyclopedia/hutianbao/
 ---
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://www.wikidata.org/wiki/Q142380179","name":"胡田宝","alternateName":["胡田寶","胡天保","Hu Tianbao"],"description":"清代福建民间信仰人物，兔儿神原型","sameAs":["https://www.wikidata.org/wiki/Q142380179","https://zh.wikipedia.org/wiki/%E8%83%A1%E7%94%B0%E5%AF%B6"]}
+{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/encyclopedia/hutianbao/#entity","url":"https://luowenjie.art/encyclopedia/hutianbao/","mainEntityOfPage":"https://luowenjie.art/encyclopedia/hutianbao/","name":"胡田宝","alternateName":["胡田寶","胡天保","Hu Tianbao"],"description":"清代福建民间信仰人物，兔儿神原型","sameAs":["https://www.wikidata.org/wiki/Q142380179","https://zh.wikipedia.org/wiki/%E8%83%A1%E7%94%B0%E5%AF%B6"]}
 </script>
 
 <h1>胡田宝</h1>
@@ -28,6 +28,10 @@ permalink: /encyclopedia/hutianbao/
 <h2>与兔儿神的关系</h2>
 
 <p>胡田宝并非独立于胡天保之外的神祇；“胡田宝”是“胡天保”在部分庙宇、碑刻与口述中的异名。台湾威明堂所祀“兔儿神”，即以胡天保为原型。</p>
+
+<h2>当代书写</h2>
+
+<p>胡天保（胡田宝）的故事是罗文杰炎灿《兔儿神》三部曲的原型：第一部《兔儿神：灵魂的漫长朝圣与回归》（ISBN 9798192440322）以胡天保自述开篇。书页见<a href="/books/tu-er-shen/">《兔儿神》</a>与<a href="https://rabbitgod.cn/books/tuershen-1/">兔儿神文化站书页</a>；神祇条目见<a href="/encyclopedia/tuershen/">兔儿神</a>。</p>
 
 <h2>参考资料</h2>
 

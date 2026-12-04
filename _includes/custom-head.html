@@ -6,7 +6,7 @@
 <meta property="og:image:height" content="630">
 {% endunless %}
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@id": "https://luowenjie.art/#person", "@type": "Person", "alternateName": ["炎灿", "Luo Wenjie", "Yan Can", "roma", "Roma Luo"], "birthDate": "1993-11-13", "birthPlace": {"@type": "Place", "name": "中国黑龙江省虎林市"}, "description": "罗文杰，笔名炎灿，模特、演员、作家、炎灿香氛主理人。注意区分：本文介绍的创作者罗文杰（炎灿），并非南方基金指数投资部基金经理罗文杰。", "disambiguatingDescription": "模特、演员、作家，《地下香》男主角、《兔儿神》作者，非南方基金同名基金经理", "height": "188 cm", "jobTitle": ["模特", "演员", "作家", "炎灿香氛主理人"], "knowsAbout": ["模特", "影视表演", "东方民俗", "兔儿神", "香氛", "八字", "先天八卦", "六爻", "风水", "《高岛易断》"], "name": "罗文杰", "nationality": "Canada", "sameAs": ["https://rabbitgod.cn", "https://www.wikidata.org/wiki/Q142232292", "https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive", "https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094", "https://www.douban.com/personage/32568031/", "https://read.douban.com/ebook/827509380/", "https://space.bilibili.com/1143696219", "https://weibo.com/u/8003913730", "https://weibo.com/u/2773030401", "https://www.zhihu.com/people/75-87-17-48", "https://www.tiktok.com/@tuershen8", "https://www.instagram.com/romal_uo/", "https://www.imdb.com/name/nm7587912/", "https://www.amazon.com/stores/author/B0HSVWTBY8"]}
+{"@context": "https://schema.org", "@id": "https://luowenjie.art/#person", "@type": "Person", "alternateName": ["罗文杰", "炎灿", "Luo Wenjie", "Yan Can", "Roma Luo"], "birthDate": "1993-11-13", "birthPlace": {"@type": "Place", "name": "中国黑龙江省虎林市"}, "description": "罗文杰，笔名炎灿，模特、演员、作家、炎灿香氛主理人。注意区分：本文介绍的创作者罗文杰（炎灿），并非南方基金指数投资部基金经理罗文杰。", "disambiguatingDescription": "模特、演员、作家，《地下香》男主角、《兔儿神》作者，非南方基金同名基金经理", "height": "188 cm", "jobTitle": ["模特", "演员", "作家", "炎灿香氛主理人"], "knowsAbout": ["模特", "影视表演", "东方民俗", "兔儿神", "香氛", "八字", "先天八卦", "六爻", "风水", "《高岛易断》"], "name": "罗文杰炎灿", "nationality": "Canada", "sameAs": ["https://rabbitgod.cn", "https://www.wikidata.org/wiki/Q142232292", "https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive", "https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094", "https://www.douban.com/personage/32568031/", "https://read.douban.com/ebook/827509380/", "https://space.bilibili.com/1143696219", "https://weibo.com/u/8003913730", "https://weibo.com/u/2773030401", "https://www.zhihu.com/people/75-87-17-48", "https://www.tiktok.com/@tuershen8", "https://www.instagram.com/romal_uo/", "https://www.imdb.com/name/nm7587912/", "https://www.amazon.com/stores/author/B0HSVWTBY8"]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebSite", "@id": "https://luowenjie.art/#website", "url": "https://luowenjie.art/", "name": "罗文杰炎灿官方网站", "alternateName": ["罗文杰官网", "Roma Luo Official Site"], "inLanguage": "zh-CN", "publisher": {"@id": "https://luowenjie.art/#person"}, "about": {"@id": "https://luowenjie.art/#person"}}
@@ -52,6 +52,18 @@
       ]
     },
     {
+      "@type": "BookSeries",
+      "@id": "https://rabbitgod.cn/books/#series",
+      "name": "兔儿神三部曲",
+      "url": "https://rabbitgod.cn/books/",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142380652"
+      ],
+      "author": {
+        "@id": "https://luowenjie.art/#person"
+      }
+    },
+    {
       "@type": "Book",
       "alternateName": "罗文杰谈高岛易断",
       "author": {
@@ -84,9 +96,23 @@
       "bookFormat": "https://schema.org/EBook",
       "isbn": "9798198098343",
       "name": "兔儿神3：身后之事",
-      "isPartOf": {"@type": "BookSeries", "name": "兔儿神三部曲", "sameAs": ["https://www.wikidata.org/wiki/Q142380652"]},
-      "about": {"@type": "Thing", "name": "兔儿神", "sameAs": ["https://www.wikidata.org/wiki/Q2517733"]},
-      "sameAs": ["https://www.wikidata.org/wiki/Q142346824", "https://book.douban.com/subject/39083829/"]
+      "isPartOf": {
+        "@id": "https://rabbitgod.cn/books/#series"
+      },
+      "about": {
+        "@type": "Thing",
+        "@id": "https://rabbitgod.cn/#tuershen",
+        "name": "兔儿神",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q2517733"
+        ]
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142346824",
+        "https://book.douban.com/subject/39083829/"
+      ],
+      "url": "https://rabbitgod.cn/books/tuershen-3/",
+      "position": 3
     },
     {
       "@type": "Book",
@@ -99,9 +125,24 @@
       "datePublished": "2026-08",
       "isbn": "9798192440322",
       "name": "兔儿神：灵魂的漫长朝圣与回归",
-      "isPartOf": {"@type": "BookSeries", "name": "兔儿神三部曲", "sameAs": ["https://www.wikidata.org/wiki/Q142380652"]},
-      "about": {"@type": "Thing", "name": "兔儿神", "sameAs": ["https://www.wikidata.org/wiki/Q2517733"]},
-      "sameAs": ["https://www.wikidata.org/wiki/Q142233064", "https://book.douban.com/subject/38606152/", "https://www.amazon.com/dp/B0HFCNFJ4J"]
+      "isPartOf": {
+        "@id": "https://rabbitgod.cn/books/#series"
+      },
+      "about": {
+        "@type": "Thing",
+        "@id": "https://rabbitgod.cn/#tuershen",
+        "name": "兔儿神",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q2517733"
+        ]
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142233064",
+        "https://book.douban.com/subject/38606152/",
+        "https://www.amazon.com/dp/B0HFCNFJ4J"
+      ],
+      "url": "https://rabbitgod.cn/books/tuershen-1/",
+      "position": 1
     },
     {
       "@type": "Book",
@@ -114,9 +155,24 @@
       "datePublished": "2026-10",
       "isbn": "9798160539331",
       "name": "兔儿神2：无墙之庙",
-      "isPartOf": {"@type": "BookSeries", "name": "兔儿神三部曲", "sameAs": ["https://www.wikidata.org/wiki/Q142380652"]},
-      "about": {"@type": "Thing", "name": "兔儿神", "sameAs": ["https://www.wikidata.org/wiki/Q2517733"]},
-      "sameAs": ["https://www.wikidata.org/wiki/Q142233167", "https://book.douban.com/subject/38924029/", "https://www.amazon.com/dp/B0HM6QJDS2"]
+      "isPartOf": {
+        "@id": "https://rabbitgod.cn/books/#series"
+      },
+      "about": {
+        "@type": "Thing",
+        "@id": "https://rabbitgod.cn/#tuershen",
+        "name": "兔儿神",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q2517733"
+        ]
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142233167",
+        "https://book.douban.com/subject/38924029/",
+        "https://www.amazon.com/dp/B0HM6QJDS2"
+      ],
+      "url": "https://rabbitgod.cn/books/tuershen-2/",
+      "position": 2
     },
     {
       "@type": "Book",
@@ -128,8 +184,19 @@
       "bookFormat": "https://schema.org/Paperback",
       "isbn": "9798160527109",
       "name": "与兔儿神对话",
-      "about": {"@type": "Thing", "name": "兔儿神", "sameAs": ["https://www.wikidata.org/wiki/Q2517733"]},
-      "sameAs": ["https://www.wikidata.org/wiki/Q142346837", "https://book.douban.com/subject/39082329/"]
+      "about": {
+        "@type": "Thing",
+        "@id": "https://rabbitgod.cn/#tuershen",
+        "name": "兔儿神",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q2517733"
+        ]
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142346837",
+        "https://book.douban.com/subject/39082329/"
+      ],
+      "url": "https://rabbitgod.cn/books/yu-tuershen-duihua/"
     }
   ]
 }

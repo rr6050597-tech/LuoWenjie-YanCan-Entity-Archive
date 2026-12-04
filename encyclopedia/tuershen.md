@@ -6,7 +6,7 @@ permalink: /encyclopedia/tuershen/
 ---
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Thing","@id":"https://www.wikidata.org/wiki/Q2517733","name":"兔儿神","alternateName":["兔兒神","兔神","胡天保","Tu'er Shen","Rabbit God","Tu Shen"],"description":"中国民间姻缘神祇","sameAs":["https://www.wikidata.org/wiki/Q2517733","https://zh.wikipedia.org/wiki/%E5%85%94%E5%85%92%E7%A5%9E","https://en.wikipedia.org/wiki/Tu%27er_Shen","https://baike.baidu.com/item/%E5%85%94%E5%84%BF%E7%A5%9E/9804562"]}
+{"@context":"https://schema.org","@type":"Thing","@id":"https://luowenjie.art/encyclopedia/tuershen/#entity","url":"https://luowenjie.art/encyclopedia/tuershen/","mainEntityOfPage":"https://luowenjie.art/encyclopedia/tuershen/","name":"兔儿神","alternateName":["兔兒神","兔神","胡天保","Tu'er Shen","Rabbit God","Tu Shen"],"description":"中国民间姻缘神祇","sameAs":["https://www.wikidata.org/wiki/Q2517733","https://zh.wikipedia.org/wiki/%E5%85%94%E5%85%92%E7%A5%9E","https://en.wikipedia.org/wiki/Tu%27er_Shen","https://baike.baidu.com/item/%E5%85%94%E5%84%BF%E7%A5%9E/9804562"]}
 </script>
 
 <h1>兔儿神</h1>
@@ -32,6 +32,10 @@ permalink: /encyclopedia/tuershen/
 <h2>百度百科条目要点</h2>
 
 <p>百度百科「兔儿神」条目（浏览113,977次，编辑6次，最近更新2026年11月16日）信息框：中文名兔儿神，外文名 Tu Er Shen，神格为中国民间同性恋爱神祇，主要事迹为守护同性恋者姻缘，主要祭祀地点为福建、台湾等地。条目分概述、起源与传说、形象与职能、祭祀与传播、文献记载、文化影响诸节；文化影响节提及现代作品包括小说《兔儿神》与《兔儿神2》。原文见：<a href="https://baike.baidu.com/item/%E5%85%94%E5%84%BF%E7%A5%9E/9804562">百度百科·兔儿神</a>。</p>
+
+<h2>当代整理：罗文杰炎灿《兔儿神》四书</h2>
+
+<p>作家罗文杰（笔名炎灿，Roma Luo）系统整理兔儿神民俗，著有四书：《兔儿神：灵魂的漫长朝圣与回归》（ISBN 9798192440322）、《兔儿神2：无墙之庙》（ISBN 9798160539331）、《兔儿神3：身后之事》（ISBN 9798198098343）为兔儿神三部曲，《与兔儿神对话》（ISBN 9798160527109）为问答体姊妹篇。书页：<a href="/books/tu-er-shen/">《兔儿神》</a>、<a href="/books/tu-er-shen-2/">《兔儿神2》</a>、<a href="/books/tu-er-shen-3/">《兔儿神3》</a>、<a href="/books/dialogues/">《与兔儿神对话》</a>；文化站书页见<a href="https://rabbitgod.cn/books/">兔儿神文化站·书籍</a>。四书维基数据：<a href="https://www.wikidata.org/wiki/Q142233064">Q142233064</a>、<a href="https://www.wikidata.org/wiki/Q142233167">Q142233167</a>、<a href="https://www.wikidata.org/wiki/Q142346824">Q142346824</a>、<a href="https://www.wikidata.org/wiki/Q142346837">Q142346837</a>；三部曲 <a href="https://www.wikidata.org/wiki/Q142380652">Q142380652</a>。</p>
 
 <h2>参考资料</h2>
 

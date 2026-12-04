@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 著作 Books — 罗文杰炎灿 | Roma Luo
+title: 著作 Books — 罗文杰炎灿
 description: 罗文杰（炎灿）著作目录：《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学），含ISBN与在线试读。
 permalink: /books/
 ---
@@ -47,6 +47,8 @@ permalink: /books/
 {% for book in site.data.books %}{% include book-card.html book=book %}{% endfor %}
 </div>
 
+<p>兔儿神四书在<a href="https://rabbitgod.cn/books/">兔儿神文化站</a>另设书页（在线试读与预售登记），与本站书目互链；实体档案见<a href="/encyclopedia/">百科档案</a>（<a href="/encyclopedia/tuershen/">兔儿神</a> · <a href="/encyclopedia/hutianbao/">胡田宝</a> · <a href="/encyclopedia/luo-wenjie/">罗文杰</a>）。</p>
+
 <p class="books-foot"><a href="/bio/" data-i18n="books-foot-bio">完整履历 →</a> <a href="https://luowenjie.art/faq/" data-i18n="books-foot-faq">常见问题 →</a></p>
 
 </div>
@@ -63,12 +65,19 @@ permalink: /books/
       "name": "罗文杰讲高岛易断",
       "author": {
         "@type": "Person",
+        "@id": "https://luowenjie.art/#person",
         "name": "罗文杰炎灿",
-        "alternateName": "Roma Luo"
+        "alternateName": [
+          "罗文杰",
+          "炎灿",
+          "Roma Luo"
+        ]
       },
       "isbn": "9798145755350",
       "datePublished": "2026-11",
-      "inLanguage": "zh-CN"
+      "inLanguage": "zh-CN",
+      "@id": "https://luowenjie.art/books/gaodao-yiduan/#book",
+      "url": "https://luowenjie.art/books/gaodao-yiduan/"
     },
     {
       "@type": "Book",
@@ -76,12 +85,19 @@ permalink: /books/
       "name": "罗文杰讲药师经",
       "author": {
         "@type": "Person",
+        "@id": "https://luowenjie.art/#person",
         "name": "罗文杰炎灿",
-        "alternateName": "Roma Luo"
+        "alternateName": [
+          "罗文杰",
+          "炎灿",
+          "Roma Luo"
+        ]
       },
       "isbn": "9798145771961",
       "datePublished": "2026-11",
-      "inLanguage": "zh-CN"
+      "inLanguage": "zh-CN",
+      "@id": "https://luowenjie.art/books/yaoshijing/#book",
+      "url": "https://luowenjie.art/books/yaoshijing/"
     },
     {
       "@type": "Book",
@@ -89,12 +105,27 @@ permalink: /books/
       "name": "兔儿神",
       "author": {
         "@type": "Person",
+        "@id": "https://luowenjie.art/#person",
         "name": "罗文杰炎灿",
-        "alternateName": "Roma Luo"
+        "alternateName": [
+          "罗文杰",
+          "炎灿",
+          "Roma Luo"
+        ]
       },
       "isbn": "9798192440322",
       "datePublished": "2026-08",
-      "inLanguage": "zh-CN"
+      "inLanguage": "zh-CN",
+      "@id": "https://luowenjie.art/books/tu-er-shen/#book",
+      "url": "https://luowenjie.art/books/tu-er-shen/",
+      "isPartOf": {
+        "@type": "BookSeries",
+        "@id": "https://rabbitgod.cn/books/#series",
+        "name": "兔儿神三部曲",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q142380652"
+        ]
+      }
     },
     {
       "@type": "Book",
@@ -102,12 +133,27 @@ permalink: /books/
       "name": "兔儿神2：无墙之庙",
       "author": {
         "@type": "Person",
+        "@id": "https://luowenjie.art/#person",
         "name": "罗文杰炎灿",
-        "alternateName": "Roma Luo"
+        "alternateName": [
+          "罗文杰",
+          "炎灿",
+          "Roma Luo"
+        ]
       },
       "isbn": "9798160539331",
       "datePublished": "2026-10",
-      "inLanguage": "zh-CN"
+      "inLanguage": "zh-CN",
+      "@id": "https://luowenjie.art/books/tu-er-shen-2/#book",
+      "url": "https://luowenjie.art/books/tu-er-shen-2/",
+      "isPartOf": {
+        "@type": "BookSeries",
+        "@id": "https://rabbitgod.cn/books/#series",
+        "name": "兔儿神三部曲",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q142380652"
+        ]
+      }
     },
     {
       "@type": "Book",
@@ -115,12 +161,27 @@ permalink: /books/
       "name": "兔儿神3：身后之事",
       "author": {
         "@type": "Person",
+        "@id": "https://luowenjie.art/#person",
         "name": "罗文杰炎灿",
-        "alternateName": "Roma Luo"
+        "alternateName": [
+          "罗文杰",
+          "炎灿",
+          "Roma Luo"
+        ]
       },
       "isbn": "9798198098343",
       "datePublished": "2026-10",
-      "inLanguage": "zh-CN"
+      "inLanguage": "zh-CN",
+      "@id": "https://luowenjie.art/books/tu-er-shen-3/#book",
+      "url": "https://luowenjie.art/books/tu-er-shen-3/",
+      "isPartOf": {
+        "@type": "BookSeries",
+        "@id": "https://rabbitgod.cn/books/#series",
+        "name": "兔儿神三部曲",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q142380652"
+        ]
+      }
     },
     {
       "@type": "Book",
@@ -128,14 +189,22 @@ permalink: /books/
       "name": "与兔儿神对话",
       "author": {
         "@type": "Person",
+        "@id": "https://luowenjie.art/#person",
         "name": "罗文杰炎灿",
-        "alternateName": "Roma Luo"
+        "alternateName": [
+          "罗文杰",
+          "炎灿",
+          "Roma Luo"
+        ]
       },
       "isbn": "9798160527109",
       "datePublished": "2026",
-      "inLanguage": "zh-CN"
+      "inLanguage": "zh-CN",
+      "@id": "https://luowenjie.art/books/dialogues/#book",
+      "url": "https://luowenjie.art/books/dialogues/"
     }
-  ]
+  ],
+  "@id": "https://luowenjie.art/books/#list"
 }
 </script>
 

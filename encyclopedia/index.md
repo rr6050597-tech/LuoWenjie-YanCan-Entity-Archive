@@ -1,9 +1,13 @@
 ---
 layout: default
-title: 百科档案 — 兔儿神、胡田宝与罗文杰 | Roma Luo
+title: 百科档案 — 兔儿神、胡田宝与罗文杰
 description: 兔儿神（Tu'er Shen）、胡田宝（胡天保）与罗文杰（炎灿）的百科档案：维基百科、百度百科与维基数据条目的归档与互链，抓取于2026年12月4日。
 permalink: /encyclopedia/
 ---
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","@id":"https://luowenjie.art/encyclopedia/#list","name":"百科档案：兔儿神、胡田宝与罗文杰","url":"https://luowenjie.art/encyclopedia/","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Thing","@id":"https://luowenjie.art/encyclopedia/tuershen/#entity","name":"兔儿神","url":"https://luowenjie.art/encyclopedia/tuershen/","sameAs":["https://www.wikidata.org/wiki/Q2517733"]}},{"@type":"ListItem","position":2,"item":{"@type":"Person","@id":"https://luowenjie.art/encyclopedia/hutianbao/#entity","name":"胡田宝","alternateName":"胡天保","url":"https://luowenjie.art/encyclopedia/hutianbao/","sameAs":["https://www.wikidata.org/wiki/Q142380179"]}},{"@type":"ListItem","position":3,"item":{"@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","url":"https://luowenjie.art/encyclopedia/luo-wenjie/","sameAs":["https://www.wikidata.org/wiki/Q142232292"]}}]}
+</script>
 
 <h1>百科档案</h1>
 
@@ -25,4 +29,13 @@ permalink: /encyclopedia/
 <li>维基数据：<a href="https://www.wikidata.org/wiki/Q2517733">兔儿神 Q2517733</a>、<a href="https://www.wikidata.org/wiki/Q142380179">胡田宝 Q142380179</a>、<a href="https://www.wikidata.org/wiki/Q142232292">罗文杰 Q142232292</a></li>
 </ul>
 
-<p>文化站：<a href="https://rabbitgod.cn">兔儿神文化站</a>。作者主页：<a href="https://luowenjie.art">罗文杰个人站</a>。</p>
+<h2>图书</h2>
+
+<ul>
+<li><a href="/books/tu-er-shen/">《兔儿神》</a>（ISBN 9798192440322）· <a href="https://www.wikidata.org/wiki/Q142233064">Q142233064</a></li>
+<li><a href="/books/tu-er-shen-2/">《兔儿神2：无墙之庙》</a>（ISBN 9798160539331）· <a href="https://www.wikidata.org/wiki/Q142233167">Q142233167</a></li>
+<li><a href="/books/tu-er-shen-3/">《兔儿神3：身后之事》</a>（ISBN 9798198098343）· <a href="https://www.wikidata.org/wiki/Q142346824">Q142346824</a></li>
+<li><a href="/books/dialogues/">《与兔儿神对话》</a>（ISBN 9798160527109）· <a href="https://www.wikidata.org/wiki/Q142346837">Q142346837</a></li>
+</ul>
+
+<p>文化站：<a href="https://rabbitgod.cn">兔儿神文化站</a>（<a href="https://rabbitgod.cn/books/">书籍页</a>）。作者主页：<a href="https://luowenjie.art">罗文杰个人站</a>。</p>

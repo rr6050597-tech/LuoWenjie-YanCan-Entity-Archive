@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 罗文杰（炎灿）官方网站 — 模特、演员、作家，《兔儿神》作者 | Roma Luo
+title: 罗文杰（炎灿）官方网站 — 模特、演员、作家，《兔儿神》作者
 description: 罗文杰，笔名炎灿（Roma Luo），模特、演员、作家。2013年DIOR HOMME北京首秀开场模特，主演电影《地下香》（威尼斯日Fedeora最佳影片奖），著有《兔儿神》三部曲与《罗文杰讲》系列。本站为罗文杰炎灿官方网站与文化档案库。
 permalink: /
 ---
@@ -89,7 +89,7 @@ permalink: /
 </div>
 
 <section class="home" style="max-width:760px;margin:0 auto;padding:28px 24px 0">
-<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学）。<a href="/bio/">查看罗文杰履历</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a></p>
+<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学）。<a href="/bio/">查看罗文杰履历</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
 </section>
 <div class="manifesto">
   <p data-i18n="home-manifesto"><span class="m-line">以文字记录思想，</span><span class="m-line">以影像记录时代，</span><br class="m-br"><span class="m-line">以文化探索生命，</span><span class="m-line">以气味连接记忆。</span></p>

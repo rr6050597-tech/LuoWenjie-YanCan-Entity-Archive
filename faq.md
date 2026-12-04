@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 常见问题 FAQ — 罗文杰炎灿 | Roma Luo
+title: 常见问题 FAQ — 罗文杰炎灿
 permalink: /faq/
 ---
 

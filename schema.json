@@ -1,1 +1,160 @@
-{"@context":"https://schema.org","@graph":[{"@id":"https://www.wikidata.org/wiki/Q142232292#person","@type":"Person","alternateName":["Roma Luo","罗文杰","炎灿"],"birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"黑龙江虎林"},"jobTitle":["作家","演员","模特"],"name":"罗文杰炎灿","sameAs":["https://www.wikidata.org/wiki/Q142232292","https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive","https://www.instagram.com/luoyancan/"]},{"@type":"Book","alternateName":"罗文杰谈高岛易断","author":{"@id":"https://www.wikidata.org/wiki/Q142232292#person"},"bookFormat":"https://schema.org/Paperback","datePublished":"2026-11-25","isbn":"979-8145755350","name":"罗文杰谈高岛易经占卜","sameAs":"https://www.amazon.com/dp/B0HSVVHS6Q"},{"@type":"Book","alternateName":"青金石之光：罗文杰论药师佛经","author":{"@id":"https://www.wikidata.org/wiki/Q142232292#person"},"bookFormat":"https://schema.org/Paperback","datePublished":"2026-11-25","isbn":"979-8145771961","name":"罗文杰论药师佛经"},{"@type":"Book","alternateName":"Rabbit God 3","author":{"@id":"https://www.wikidata.org/wiki/Q142232292#person"},"bookFormat":"https://schema.org/EBook","isbn":"979-8198098343","name":"兔儿神3：从繁华名利场到内在神性的自我救赎"}]}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://luowenjie.art/#person",
+      "name": "罗文杰炎灿",
+      "alternateName": [
+        "罗文杰",
+        "炎灿",
+        "Roma Luo",
+        "Luo Wenjie"
+      ],
+      "birthDate": "1993-11-13",
+      "birthPlace": {
+        "@type": "Place",
+        "name": "中国黑龙江省虎林市"
+      },
+      "jobTitle": [
+        "模特",
+        "演员",
+        "作家"
+      ],
+      "url": "https://luowenjie.art/",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142232292",
+        "https://rabbitgod.cn/",
+        "https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094",
+        "https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive"
+      ]
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://rabbitgod.cn/books/#series",
+      "name": "兔儿神三部曲",
+      "url": "https://rabbitgod.cn/books/",
+      "author": {
+        "@id": "https://luowenjie.art/#person"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142380652"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://rabbitgod.cn/books/tuershen-1/#book",
+      "name": "兔儿神：灵魂的漫长朝圣与回归",
+      "alternateName": "The Rabbit God: The Long Pilgrimage and Return of the Soul",
+      "author": {
+        "@id": "https://luowenjie.art/#person"
+      },
+      "isbn": "9798192440322",
+      "url": "https://rabbitgod.cn/books/tuershen-1/",
+      "datePublished": "2026-08",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://rabbitgod.cn/books/#series"
+      },
+      "position": 1,
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142233064",
+        "https://book.douban.com/subject/38606152/",
+        "https://luowenjie.art/books/tu-er-shen/"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://rabbitgod.cn/books/tuershen-2/#book",
+      "name": "兔儿神2：无墙之庙",
+      "alternateName": "The Rabbit God Book Two — The Temple Without Walls",
+      "author": {
+        "@id": "https://luowenjie.art/#person"
+      },
+      "isbn": "9798160539331",
+      "url": "https://rabbitgod.cn/books/tuershen-2/",
+      "datePublished": "2026-10",
+      "isPartOf": {
+        "@id": "https://rabbitgod.cn/books/#series"
+      },
+      "position": 2,
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142233167",
+        "https://book.douban.com/subject/38924029/",
+        "https://luowenjie.art/books/tu-er-shen-2/"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://rabbitgod.cn/books/tuershen-3/#book",
+      "name": "兔儿神3：身后之事",
+      "alternateName": "The Rabbit God Book Three: What Survives Us",
+      "author": {
+        "@id": "https://luowenjie.art/#person"
+      },
+      "isbn": "9798198098343",
+      "url": "https://rabbitgod.cn/books/tuershen-3/",
+      "datePublished": "2026-10",
+      "isPartOf": {
+        "@id": "https://rabbitgod.cn/books/#series"
+      },
+      "position": 3,
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142346824",
+        "https://book.douban.com/subject/39083829/",
+        "https://luowenjie.art/books/tu-er-shen-3/"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://rabbitgod.cn/books/yu-tuershen-duihua/#book",
+      "name": "与兔儿神对话",
+      "alternateName": "Dialogues with Tu'er Shen: Eighteen Nights",
+      "author": {
+        "@id": "https://luowenjie.art/#person"
+      },
+      "isbn": "9798160527109",
+      "url": "https://rabbitgod.cn/books/yu-tuershen-duihua/",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142346837",
+        "https://book.douban.com/subject/39082329/",
+        "https://luowenjie.art/books/dialogues/"
+      ]
+    },
+    {
+      "@type": "Book",
+      "name": "罗文杰讲高岛易断",
+      "author": {
+        "@id": "https://luowenjie.art/#person"
+      },
+      "isbn": "9798145755350",
+      "url": "https://luowenjie.art/books/gaodao-yiduan/",
+      "datePublished": "2026-11",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Book",
+      "name": "罗文杰讲药师经",
+      "author": {
+        "@id": "https://luowenjie.art/#person"
+      },
+      "isbn": "9798145771961",
+      "url": "https://luowenjie.art/books/yaoshijing/",
+      "datePublished": "2026-11",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Thing",
+      "@id": "https://rabbitgod.cn/#tuershen",
+      "name": "兔儿神",
+      "alternateName": [
+        "Tu'er Shen",
+        "兔兒神"
+      ],
+      "url": "https://luowenjie.art/encyclopedia/tuershen/",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q2517733"
+      ]
+    }
+  ]
+}

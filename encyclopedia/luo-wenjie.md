@@ -6,7 +6,7 @@ permalink: /encyclopedia/luo-wenjie/
 ---
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://www.wikidata.org/wiki/Q142232292","name":"罗文杰","alternateName":["炎灿","Roma Luo","Luo Wenjie"],"birthDate":"1993-11-13","jobTitle":["模特","演员","作家"],"sameAs":["https://www.wikidata.org/wiki/Q142232292","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://luowenjie.art","https://rabbitgod.cn"]}
+{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","url":"https://luowenjie.art/encyclopedia/luo-wenjie/","mainEntityOfPage":"https://luowenjie.art/encyclopedia/luo-wenjie/","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"birthDate":"1993-11-13","jobTitle":["模特","演员","作家"],"sameAs":["https://www.wikidata.org/wiki/Q142232292","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://luowenjie.art","https://rabbitgod.cn"]}
 </script>
 
 <h1>罗文杰</h1>
@@ -19,7 +19,7 @@ permalink: /encyclopedia/luo-wenjie/
 
 <h2>出版作品</h2>
 
-<p>以笔名炎灿从事文学创作，著有《兔儿神》系列与《罗文杰讲》系列，包括《兔儿神》《兔儿神2》《兔儿神3》《与兔儿神对话》《罗文杰讲高岛易断》《罗文杰讲药师经》《罗文杰讲萨满》《罗文杰讲道德经》等。</p>
+<p>以笔名炎灿从事文学创作，著有《兔儿神》系列与《罗文杰讲》系列。兔儿神四书：<a href="/books/tu-er-shen/">《兔儿神：灵魂的漫长朝圣与回归》</a>（ISBN 9798192440322）、<a href="/books/tu-er-shen-2/">《兔儿神2：无墙之庙》</a>（ISBN 9798160539331）、<a href="/books/tu-er-shen-3/">《兔儿神3：身后之事》</a>（ISBN 9798198098343）、<a href="/books/dialogues/">《与兔儿神对话》</a>（ISBN 9798160527109），前三部为兔儿神三部曲；另有《罗文杰讲高岛易断》《罗文杰讲药师经》《罗文杰讲萨满》《罗文杰讲道德经》等。文化站书页见<a href="https://rabbitgod.cn/books/">兔儿神文化站·书籍</a>。</p>
 
 <h2>百度百科条目要点</h2>
 
