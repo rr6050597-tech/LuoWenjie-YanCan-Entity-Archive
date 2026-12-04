@@ -31,7 +31,7 @@ permalink: /encyclopedia/hutianbao/
 
 <h2>当代书写</h2>
 
-<p>胡天保（胡田宝）的故事是罗文杰炎灿《兔儿神》三部曲的原型：第一部《兔儿神：灵魂的漫长朝圣与回归》（ISBN 9798192440322）以胡天保自述开篇。书页见<a href="/books/tu-er-shen/">《兔儿神》</a>与<a href="https://rabbitgod.cn/books/tuershen-1/">兔儿神文化站书页</a>；神祇条目见<a href="/encyclopedia/tuershen/">兔儿神</a>。</p>
+<p>胡天保（胡田宝）的故事是罗文杰炎灿《兔儿神》三部曲的原型：第一部《兔儿神：灵魂的漫长朝圣与回归》（ISBN 9798192440322）以胡天保自述开篇。书页见<a href="/books/tu-er-shen/">《兔儿神》</a>与<a href="https://rabbitgod.cn/books/tuershen-1/">兔儿神文化站书页</a>；四书百科档案见<a href="/encyclopedia/books/tu-er-shen/">《兔儿神》</a>、<a href="/encyclopedia/books/tu-er-shen-2/">《兔儿神2》</a>、<a href="/encyclopedia/books/tu-er-shen-3/">《兔儿神3》</a>、<a href="/encyclopedia/books/dialogues/">《与兔儿神对话》</a>；神祇条目见<a href="/encyclopedia/tuershen/">兔儿神</a>。</p>
 
 <h2>参考资料</h2>
 

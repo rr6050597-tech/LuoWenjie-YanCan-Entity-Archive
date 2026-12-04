@@ -11,7 +11,7 @@ layout: default
 {% endcase %}
 {% if book.isbn %}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Book","@id":"https://luowenjie.art/books/{{ book.slug }}/#book","name":"{{ book.title | remove: "《" | remove: "》" }}","author":{"@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo"],"url":"https://luowenjie.art/","sameAs":["https://www.wikidata.org/wiki/Q142232292"]},"isbn":"{{ book.isbn }}","url":"https://luowenjie.art/books/{{ book.slug }}/","inLanguage":"zh-CN"{% if _pos != "" %},"isPartOf":{"@type":"BookSeries","@id":"https://rabbitgod.cn/books/#series","name":"兔儿神三部曲","url":"https://rabbitgod.cn/books/","sameAs":["https://www.wikidata.org/wiki/Q142380652"]},"position":{{ _pos }}{% endif %}{% if _wd != "" %},"about":{"@type":"Thing","@id":"https://rabbitgod.cn/#tuershen","name":"兔儿神","sameAs":["https://www.wikidata.org/wiki/Q2517733"]},"sameAs":["https://www.wikidata.org/wiki/{{ _wd }}","https://book.douban.com/subject/{{ _db }}/","https://rabbitgod.cn/books/{{ _rg }}/#book"]{% endif %}}
+{"@context":"https://schema.org","@type":"Book","@id":"https://luowenjie.art/books/{{ book.slug }}/#book","name":"{{ book.title | remove: "《" | remove: "》" }}","author":{"@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo"],"url":"https://luowenjie.art/","sameAs":["https://www.wikidata.org/wiki/Q142232292"]},"isbn":"{{ book.isbn }}","url":"https://luowenjie.art/books/{{ book.slug }}/","image":"https://luowenjie.art{{ page.image }}","inLanguage":"zh-CN"{% if _pos != "" %},"isPartOf":{"@type":"BookSeries","@id":"https://rabbitgod.cn/books/#series","name":"兔儿神三部曲","url":"https://rabbitgod.cn/books/","sameAs":["https://www.wikidata.org/wiki/Q142380652"]},"position":{{ _pos }}{% endif %}{% if _wd != "" %},"about":{"@type":"Thing","@id":"https://rabbitgod.cn/#tuershen","name":"兔儿神","sameAs":["https://www.wikidata.org/wiki/Q2517733"]},"sameAs":["https://www.wikidata.org/wiki/{{ _wd }}","https://book.douban.com/subject/{{ _db }}/","https://rabbitgod.cn/books/{{ _rg }}/#book"],"subjectOf":{"@type":"WebPage","url":"https://luowenjie.art/encyclopedia/books/{{ book.slug }}/"}{% endif %}}
 </script>
 {% endif %}
 <style>
@@ -536,7 +536,7 @@ html[data-theme="dark"] .book-platforms a {
         {% if book.id == "dialogues" %}<a class="btn" href="/books/tu-er-shen/">三部曲第一部《兔儿神》</a>{% endif %}
         <a class="btn" href="https://rabbitgod.cn/books/{{ _rg }}/">兔儿神文化站书页</a>
       </p>
-      <p class="book-note">百科档案：<a href="/encyclopedia/tuershen/">兔儿神</a> · <a href="/encyclopedia/hutianbao/">胡田宝（胡天保）</a> · <a href="/encyclopedia/luo-wenjie/">罗文杰</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站全部书籍</a></p>
+      <p class="book-note">百科档案：<a href="/encyclopedia/books/{{ book.slug }}/">本书百科档案</a> · <a href="/encyclopedia/tuershen/">兔儿神</a> · <a href="/encyclopedia/hutianbao/">胡田宝（胡天保）</a> · <a href="/encyclopedia/luo-wenjie/">罗文杰</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站全部书籍</a></p>
       {% endif %}
       <p style="margin-top:32px">
         <a href="/books/">← 返回著作目录</a> ·

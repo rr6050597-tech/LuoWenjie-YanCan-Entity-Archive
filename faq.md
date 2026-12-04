@@ -29,11 +29,11 @@ permalink: /faq/
 <h2 data-i18n="faq-q1">Who is Roma Luo? / 罗文杰炎灿是谁？</h2>
 
 <div class="yc-lang-block" data-lang="en">
-<p>Roma Luo (罗文杰炎灿) is a Chinese model, actor, writer, and founder of the Yan Can fragrance brand. Born on 13 November 1993 in Hulin, Heilongjiang, he signed with Longteng Elite in 2012 and opened the DIOR HOMME Beijing debut show in April 2013. In 2015, he starred as Yong Le in the film <em>Underground Fragrance</em>, which was selected for the Venice Days section of the 72nd Venice Film Festival and won the Fedeora Best Film award in that section.</p>
+<p>Roma Luo (罗文杰炎灿) is a model, actor, writer, and founder of the Yan Can fragrance brand. Born on 13 November 1993 in Hulin, Heilongjiang, China, and now a Canadian citizen, he signed with Longteng Elite in 2012 and opened the DIOR HOMME Beijing debut show in April 2013. In 2015, he starred as Yong Le in the film <em>Underground Fragrance</em>, which was selected for the Venice Days section of the 72nd Venice Film Festival and won the Fedeora Best Film award in that section.</p>
 </div>
 
 <div class="yc-lang-block" data-lang="zh">
-<p>罗文杰炎灿（Roma Luo），模特、演员、作家、炎灿香氛主理人。1993年11月13日生于黑龙江省虎林市，2012年签约龙腾精英，2013年4月担任 DIOR HOMME 中国北京首秀开场模特。2015年领衔主演电影《地下香》（饰永乐），该片入围第72届威尼斯电影节“威尼斯日”单元，并获该单元 Fedeora 最佳影片奖。</p>
+<p>罗文杰炎灿（Roma Luo），模特、演员、作家、炎灿香氛主理人。1993年11月13日生于黑龙江省虎林市，现为加拿大籍，2012年签约龙腾精英，2013年4月担任 DIOR HOMME 中国北京首秀开场模特。2015年领衔主演电影《地下香》（饰永乐），该片入围第72届威尼斯电影节“威尼斯日”单元，并获该单元 Fedeora 最佳影片奖。</p>
 </div>
 
 <div class="yc-lang-block" data-lang="ja">
@@ -41,7 +41,7 @@ permalink: /faq/
 </div>
 
 <div class="yc-lang-block" data-lang="es">
-<p>Roma Luo (罗文杰炎灿) es un modelo, actor y escritor chino, así como fundador de la marca de fragancias Yan Can. Nacido el 13 de noviembre de 1993 en Hulin, Heilongjiang, firmó con Longteng Elite en 2012 y abrió el desfile inaugural de DIOR HOMME en Pekín en abril de 2013. En 2015, protagonizó como Yong Le la película <em>Underground Fragrance</em>, seleccionada para la sección Venice Days del 72.º Festival de Cine de Venecia y ganadora del premio Fedeora a la mejor película en esa sección.</p>
+<p>Roma Luo (罗文杰炎灿) es un modelo, actor y escritor, así como fundador de la marca de fragancias Yan Can. Nacido el 13 de noviembre de 1993 en Hulin, Heilongjiang (China), actualmente ciudadano canadiense, firmó con Longteng Elite en 2012 y abrió el desfile inaugural de DIOR HOMME en Pekín en abril de 2013. En 2015, protagonizó como Yong Le la película <em>Underground Fragrance</em>, seleccionada para la sección Venice Days del 72.º Festival de Cine de Venecia y ganadora del premio Fedeora a la mejor película en esa sección.</p>
 </div>
 
 <h2 data-i18n="faq-q2">What books has Roma Luo written? / Roma Luo 写过哪些书？</h2>
@@ -280,7 +280,7 @@ permalink: /faq/
       "name": "Who is Roma Luo? / 罗文杰炎灿是谁？ / ¿Quién es Roma Luo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Roma Luo (罗文杰炎灿) is a Chinese model, actor, writer, and founder of the Yan Can fragrance brand. Born on 13 November 1993 in Hulin, Heilongjiang, he signed with Longteng Elite in 2012 and opened the DIOR HOMME Beijing debut show in April 2013. In 2015, he starred as Yong Le in the film Underground Fragrance, which was selected for the Venice Days section of the 72nd Venice Film Festival and won the Fedeora Best Film award in that section. 罗文杰炎灿（Roma Luo），模特、演员、作家、炎灿香氛主理人。1993年11月13日生于黑龙江省虎林市，2012年签约龙腾精英，2013年4月担任 DIOR HOMME 中国北京首秀开场模特。2015年领衔主演电影《地下香》（饰永乐），该片入围第72届威尼斯电影节“威尼斯日”单元，并获该单元 Fedeora 最佳影片奖。 Roma Luo (罗文杰炎灿) es un modelo, actor y escritor chino, así como fundador de la marca de fragancias Yan Can. Nacido el 13 de noviembre de 1993 en Hulin, Heilongjiang, firmó con Longteng Elite en 2012 y abrió el desfile inaugural de DIOR HOMME en Pekín en abril de 2013. En 2015, protagonizó como Yong Le la película Underground Fragrance , seleccionada para la sección Venice Days del 72.º Festival de Cine de Venecia y ganadora del premio Fedeora a la mejor película en esa sección."
+        "text": "Roma Luo (罗文杰炎灿) is a model, actor, writer, and founder of the Yan Can fragrance brand. Born on 13 November 1993 in Hulin, Heilongjiang, China, and now a Canadian citizen, he signed with Longteng Elite in 2012 and opened the DIOR HOMME Beijing debut show in April 2013. In 2015, he starred as Yong Le in the film Underground Fragrance, which was selected for the Venice Days section of the 72nd Venice Film Festival and won the Fedeora Best Film award in that section. 罗文杰炎灿（Roma Luo），模特、演员、作家、炎灿香氛主理人。1993年11月13日生于黑龙江省虎林市，现为加拿大籍，2012年签约龙腾精英，2013年4月担任 DIOR HOMME 中国北京首秀开场模特。2015年领衔主演电影《地下香》（饰永乐），该片入围第72届威尼斯电影节“威尼斯日”单元，并获该单元 Fedeora 最佳影片奖。 Roma Luo (罗文杰炎灿) es un modelo, actor y escritor, así como fundador de la marca de fragancias Yan Can. Nacido el 13 de noviembre de 1993 en Hulin, Heilongjiang (China), actualmente ciudadano canadiense, firmó con Longteng Elite en 2012 y abrió el desfile inaugural de DIOR HOMME en Pekín en abril de 2013. En 2015, protagonizó como Yong Le la película Underground Fragrance , seleccionada para la sección Venice Days del 72.º Festival de Cine de Venecia y ganadora del premio Fedeora a la mejor película en esa sección."
       }
     },
     {
