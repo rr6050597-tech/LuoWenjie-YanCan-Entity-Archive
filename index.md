@@ -72,6 +72,16 @@ permalink: /
 .biz-card .biz-en{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#C5A059;margin:0 0 8px}
 .biz-card .biz-title{font-family:"Songti SC","Noto Serif SC",serif;font-size:19px;margin:0 0 6px;font-weight:500}
 .biz-card .biz-desc{font-size:14px;line-height:2.0;color:#55524a;margin:0}
+/* —— 身份档案入口 —— */
+.id-links{text-align:center;margin:18px 0 0;font-size:14px;color:#8a8578}
+.id-links a{display:inline-block;padding:7px 16px;margin:4px 6px;border-radius:999px;background:var(--yc-glass-bg);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);border:1px solid var(--yc-glass-border);box-shadow:var(--yc-glass-shadow-sm),inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(255,255,255,.22);text-decoration:none;color:var(--yc-glass-ink)}
+/* —— 最新动态 —— */
+.news-list{list-style:none;margin:8px 0 0;padding:0}
+.news-list li{display:flex;gap:14px;padding:12px 2px;border-bottom:1px solid #e6e1d6;font-size:15px;line-height:1.9;color:#2C2C2C}
+.news-list time{flex:0 0 92px;font-family:"Songti SC","Noto Serif SC",serif;color:#C5A059;font-size:14px;padding-top:2px}
+.news-list a{color:#2C2C2C}
+html[data-theme="dark"] .news-list li{color:#F7F5F0;border-bottom-color:rgba(255,255,255,.10)}
+html[data-theme="dark"] .news-list a{color:#F7F5F0}
 /* —— 页脚：仅留“档案”小字入口 —— */
 .home-foot{margin:56px 0 8px;text-align:center;font-size:13px;color:#a39d8f}
 .home-foot a{color:#a39d8f;text-decoration:underline}
@@ -89,7 +99,7 @@ permalink: /
 </div>
 
 <section class="home" style="max-width:760px;margin:0 auto;padding:28px 24px 0">
-<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学）。<a href="/bio/">查看罗文杰履历</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
+<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学）。<a href="/bio/">查看罗文杰履历</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
 </section>
 <div class="manifesto">
   <p data-i18n="home-manifesto"><span class="m-line">以文字记录思想，</span><span class="m-line">以影像记录时代，</span><br class="m-br"><span class="m-line">以文化探索生命，</span><span class="m-line">以气味连接记忆。</span></p>
@@ -101,12 +111,12 @@ permalink: /
   <a class="sys-card" href="/works/film/">
     <p class="sys-en">01 · Fashion &amp; Performing Arts</p>
     <p class="sys-title" data-i18n="sys-1-title">ROMA LUO 时尚与演艺</p>
-    <p class="sys-desc" data-i18n="sys-1-desc">DIOR HOMME 首秀开场、VERSACE、GQ、时装周，电影《地下香》。</p>
+    <p class="sys-desc" data-i18n="sys-1-desc">罗文杰模特与演员档案：2012年签约龙腾精英，2013年DIOR HOMME北京首秀开场，曾为VERSACE与中国国际时装周走秀；2015年主演电影《地下香》饰永乐，获威尼斯日Fedeora最佳影片奖。</p>
   </a>
   <a class="sys-card sys-red" href="/books/">
     <p class="sys-en">02 · Literature &amp; Publishing</p>
     <p class="sys-title" data-i18n="sys-2-title">ROMA LUO 文学与出版</p>
-    <p class="sys-desc" data-i18n="sys-2-desc">《兔儿神》系列与《与兔儿神对话》。</p>
+    <p class="sys-desc" data-i18n="sys-2-desc">罗文杰作家著作：《兔儿神》三部曲与《与兔儿神对话》四书均已出版，另有《罗文杰讲》系列与多篇DOI存档论文，在线阅读与有声书见著作页。</p>
   </a>
   <a class="sys-card sys-gold" href="/books/">
     <p class="sys-en">03 · Roma Luo Lecture Series</p>
@@ -116,11 +126,14 @@ permalink: /
   <a class="sys-card" href="#fragrance">
     <p class="sys-en">04 · Yancan Fragrance</p>
     <p class="sys-title" data-i18n="sys-4-title">炎灿 YANCAN 东方香氛</p>
-    <p class="sys-desc" data-i18n="sys-4-desc">兔儿神香囊、妲己香囊、米缸香囊。</p>
+    <p class="sys-desc" data-i18n="sys-4-desc">炎灿东方香氛：兔儿神香囊、妲己香囊、米缸香囊，将东方香气与民俗文化结合的生活美学品牌。</p>
   </a>
 </div>
 
+<p class="id-links">身份档案：<a href="/model/">罗文杰模特</a><a href="/actor/">罗文杰演员</a><a href="/author/">罗文杰作家</a><a href="/bio/">完整履历</a></p>
+
 <h2 class="home-sec" data-i18n="home-sec-works">精选作品</h2>
+<p class="home-sec-sub">罗文杰代表作品：时尚大片与杂志封面见<a href="/model/">模特档案</a>，电影《地下香》见<a href="/actor/">演员档案</a>，著作《兔儿神》与《罗文杰讲》系列见<a href="/author/">作家档案</a>与<a href="/books/">著作页</a>。</p>
 <div class="works-grid">
   <a class="work-card" href="/works/magazine/">
     <div class="work-card-dark">
@@ -193,6 +206,16 @@ permalink: /
 </div>
 
 <p class="home-sec-sub" style="margin-top:18px"><a href="/bio/" data-i18n="bio-link">完整履历 →</a></p>
+
+<h2 class="home-sec">最新动态</h2>
+<ul class="news-list">
+  <li><time datetime="2026-12-05">2026-12-05</time><span>三份校园调研研究方案预印本在Zenodo发布，罗文杰任指导教师（DOI：10.5281/zenodo.24850404、24850466、24850528）。<a href="/author/">作家档案</a></span></li>
+  <li><time datetime="2026-12-05">2026-12-05</time><span>校园真实调研数据核查软件「真成长」官网 zhenchengzhang.rabbitgod.cn 上线。</span></li>
+  <li><time datetime="2026-12-04">2026-12-04</time><span>《兔儿神3》《与兔儿神对话》百度百科图书词条上线。<a href="/books/tu-er-shen-3/">《兔儿神3》</a> · <a href="/books/dialogues/">《与兔儿神对话》</a></span></li>
+  <li><time datetime="2026-12-03">2026-12-03</time><span>喜马拉雅「罗文杰炎灿」12部著作有声书第一集上线。<a href="/readings/">诵读页</a></span></li>
+  <li><time datetime="2026-12-02">2026-12-02</time><span>《罗文杰讲颜面格局》《罗文杰讲风水》豆瓣阅读上线。<a href="/books/yanmian-geju/">颜面格局</a> · <a href="/books/fengshui/">风水</a></span></li>
+  <li><time datetime="2026-11-29">2026-11-29</time><span>论文《兔儿神信仰的源流与当代复兴：从胡天保到当代实践》在Zenodo发布（DOI：10.5281/zenodo.24657133）。<a href="/author/">作家档案</a></span></li>
+</ul>
 
 <h2 class="home-sec" id="fragrance" data-i18n="home-sec-fragrance">炎灿香氛</h2>
 <div class="home-products">

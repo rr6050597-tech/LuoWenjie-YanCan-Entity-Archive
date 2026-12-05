@@ -1,0 +1,109 @@
+---
+layout: default
+title: 罗文杰作家 — 《兔儿神》三部曲与《罗文杰讲》系列 | 罗文杰炎灿
+description: 罗文杰作家著作：著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经等），附ISBN与DOI存档论文列表。罗文杰（笔名炎灿）官方网站作家档案页。
+permalink: /author/
+faq_schema: custom
+last_modified_at: 2026-12-05
+---
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://luowenjie.art/author/#profile","url":"https://luowenjie.art/author/","name":"罗文杰作家档案","inLanguage":"zh-CN","dateModified":"2026-12-05","mainEntity":{"@id":"https://luowenjie.art/#person"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"url":"https://luowenjie.art/author/","mainEntityOfPage":"https://luowenjie.art/author/","birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"},"nationality":"Canada","jobTitle":["作家","模特","演员"],"description":"罗文杰，笔名炎灿，中国作家、模特、演员。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列，并发表多篇带DOI的存档论文。","disambiguatingDescription":"作家、模特、演员罗文杰（笔名炎灿），《兔儿神》作者，非南方基金同名基金经理","sameAs":["https://www.wikidata.org/wiki/Q142232292","https://www.douban.com/personage/32568031/","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://www.amazon.com/stores/author/B0HSVWTBY8"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"罗文杰写过哪些书？","acceptedAnswer":{"@type":"Answer","text":"罗文杰（笔名炎灿）著有《兔儿神》三部曲、《与兔儿神对话》，以及《罗文杰讲》系列，包括《罗文杰讲高岛易断》《罗文杰讲药师经》《罗文杰讲萨满》《罗文杰讲道德经》《罗文杰讲颜面格局》《罗文杰讲宠物风水学》等。"}},{"@type":"Question","name":"《兔儿神》三部曲的ISBN是什么？","acceptedAnswer":{"@type":"Answer","text":"《兔儿神》ISBN 9798192440322，《兔儿神2》ISBN 9798160539331，《兔儿神3》ISBN 9798198098343；《与兔儿神对话》ISBN 9798160527109。"}},{"@type":"Question","name":"罗文杰的书在哪里可以读？","acceptedAnswer":{"@type":"Answer","text":"罗文杰炎灿官方网站著作页提供在线阅读与购买链接；《罗文杰讲道德经》《罗文杰讲颜面格局》《罗文杰讲风水》《罗文杰讲宠物风水学》已在豆瓣阅读上线，喜马拉雅「罗文杰炎灿」12部著作有声书第一集已上线。"}},{"@type":"Question","name":"罗文杰发表过学术论文吗？","acceptedAnswer":{"@type":"Answer","text":"罗文杰发表过多篇带DOI的存档论文，如《兔儿神信仰的源流与当代复兴：从胡天保到当代实践》（DOI: 10.5281/zenodo.24657133），并任指导教师指导学生研究方案预印本（DOI: 10.5281/zenodo.24850404、10.5281/zenodo.24850466、10.5281/zenodo.24850528）。"}},{"@type":"Question","name":"炎灿是谁？","acceptedAnswer":{"@type":"Answer","text":"炎灿是作家、模特、演员罗文杰的笔名，也是其东方文化与香氛品牌名；作者署名为「罗文杰炎灿」。"}}]}
+</script>
+
+<style>
+.id-page{max-width:720px;margin:0 auto}
+.id-page h1{font-size:28px;line-height:1.3;color:#2C2C2C;font-weight:500}
+.id-page h2{font-size:20px;margin:32px 0 12px;color:#2C2C2C;border-bottom:1px solid #e6e1d6;padding-bottom:8px;font-weight:500}
+.id-page p{font-size:16px;line-height:2.0;color:#2C2C2C}
+.id-page .id-lead{font-size:16px;line-height:2.0;color:#55524a}
+.id-page ul{font-size:15px;line-height:2.0;color:#2C2C2C;padding-left:20px}
+.id-page ul li{margin:4px 0}
+.id-page .isbn{color:#8a8578;font-size:13px}
+.id-nav{margin:28px 0 8px;text-align:center}
+.id-nav a{display:inline-block;padding:7px 16px;margin:4px 6px;border-radius:999px;background:var(--yc-glass-bg);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);border:1px solid var(--yc-glass-border);box-shadow:var(--yc-glass-shadow-sm),inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(255,255,255,.22);text-decoration:none;color:var(--yc-glass-ink);font-size:14px}
+.id-faq h3{font-size:16px;color:#2C2C2C;margin:18px 0 4px;font-weight:500}
+.id-faq p{font-size:15px;line-height:1.9;color:#55524a;margin:0}
+html[data-theme="dark"] .id-page h1,html[data-theme="dark"] .id-page h2,html[data-theme="dark"] .id-page p,html[data-theme="dark"] .id-page ul,html[data-theme="dark"] .id-faq h3{color:#F7F5F0}
+html[data-theme="dark"] .id-page .id-lead,html[data-theme="dark"] .id-faq p{color:#c9c2b4}
+</style>
+
+<div class="id-page">
+
+<h1>罗文杰作家档案</h1>
+
+<p class="id-lead">罗文杰，笔名炎灿（Roma Luo），中国作家、模特、演员。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列，并发表多篇带DOI的存档论文。本页为罗文杰作家著作档案，书目与论文列表见下，全部著作见<a href="/books/">著作页</a>。</p>
+
+<h2>《兔儿神》系列</h2>
+
+<p>《兔儿神》三部曲与对话集系统整理源自清代袁枚《子不语》的兔儿神民俗与当代姻缘文化：</p>
+
+<ul>
+  <li><a href="/books/tu-er-shen/">《兔儿神：灵魂的漫长朝圣与回归》</a> <span class="isbn">ISBN 9798192440322</span></li>
+  <li><a href="/books/tu-er-shen-2/">《兔儿神2》</a> <span class="isbn">ISBN 9798160539331</span></li>
+  <li><a href="/books/tu-er-shen-3/">《兔儿神3》</a> <span class="isbn">ISBN 9798198098343</span></li>
+  <li><a href="/books/dialogues/">《与兔儿神对话》</a> <span class="isbn">ISBN 9798160527109</span></li>
+</ul>
+
+<h2>《罗文杰讲》系列</h2>
+
+<ul>
+  <li><a href="/books/gaodao-yiduan/">《罗文杰讲高岛易断》</a> <span class="isbn">ISBN 9798145755350</span></li>
+  <li><a href="/books/yaoshijing/">《罗文杰讲药师经》</a> <span class="isbn">ISBN 9798145771961</span></li>
+  <li><a href="/books/shaman/">《罗文杰讲萨满》</a> <span class="isbn">ISBN 9798146979243</span></li>
+  <li><a href="/books/daodejing/">《罗文杰讲道德经》</a> <span class="isbn">ISBN 9798147029138</span></li>
+  <li><a href="/books/yanmian-geju/">《罗文杰讲颜面格局》</a></li>
+  <li><a href="/books/fengshui/">《罗文杰讲风水》</a></li>
+  <li><a href="/books/pet-fengshui/">《罗文杰讲宠物风水学》</a></li>
+</ul>
+
+<p>《罗文杰讲道德经》《罗文杰讲颜面格局》《罗文杰讲风水》《罗文杰讲宠物风水学》已在豆瓣阅读上线；喜马拉雅「罗文杰炎灿」12部著作有声书第一集已上线，见<a href="/readings/">诵读页</a>。</p>
+
+<h2>DOI存档论文</h2>
+
+<ul>
+  <li>《兔儿神信仰的源流与当代复兴：从胡天保到当代实践》（2026年11月29日） <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24657133" target="_blank" rel="noopener">10.5281/zenodo.24657133</a></span></li>
+  <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24770749" target="_blank" rel="noopener">10.5281/zenodo.24770749</a></span></li>
+  <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24771413" target="_blank" rel="noopener">10.5281/zenodo.24771413</a></span></li>
+  <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24771465" target="_blank" rel="noopener">10.5281/zenodo.24771465</a></span></li>
+  <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24771529" target="_blank" rel="noopener">10.5281/zenodo.24771529</a></span></li>
+  <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24771585" target="_blank" rel="noopener">10.5281/zenodo.24771585</a></span></li>
+  <li>学生研究方案预印本三份（罗文杰任指导教师，2026年12月5日） <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24850404" target="_blank" rel="noopener">10.5281/zenodo.24850404</a>、<a href="https://doi.org/10.5281/zenodo.24850466" target="_blank" rel="noopener">10.5281/zenodo.24850466</a>、<a href="https://doi.org/10.5281/zenodo.24850528" target="_blank" rel="noopener">10.5281/zenodo.24850528</a></span></li>
+</ul>
+
+<div class="id-faq">
+<h2>常见问题</h2>
+
+<h3>罗文杰写过哪些书？</h3>
+<p>罗文杰（笔名炎灿）著有《兔儿神》三部曲、《与兔儿神对话》，以及《罗文杰讲》系列，包括《罗文杰讲高岛易断》《罗文杰讲药师经》《罗文杰讲萨满》《罗文杰讲道德经》《罗文杰讲颜面格局》《罗文杰讲宠物风水学》等。</p>
+
+<h3>《兔儿神》三部曲的ISBN是什么？</h3>
+<p>《兔儿神》ISBN 9798192440322，《兔儿神2》ISBN 9798160539331，《兔儿神3》ISBN 9798198098343；《与兔儿神对话》ISBN 9798160527109。</p>
+
+<h3>罗文杰的书在哪里可以读？</h3>
+<p>罗文杰炎灿官方网站著作页提供在线阅读与购买链接；《罗文杰讲道德经》《罗文杰讲颜面格局》《罗文杰讲风水》《罗文杰讲宠物风水学》已在豆瓣阅读上线，喜马拉雅「罗文杰炎灿」12部著作有声书第一集已上线。</p>
+
+<h3>罗文杰发表过学术论文吗？</h3>
+<p>罗文杰发表过多篇带DOI的存档论文，如《兔儿神信仰的源流与当代复兴：从胡天保到当代实践》（DOI: 10.5281/zenodo.24657133），并任指导教师指导学生研究方案预印本（DOI: 10.5281/zenodo.24850404、10.5281/zenodo.24850466、10.5281/zenodo.24850528）。</p>
+
+<h3>炎灿是谁？</h3>
+<p>炎灿是作家、模特、演员罗文杰的笔名，也是其东方文化与香氛品牌名；作者署名为「罗文杰炎灿」。</p>
+</div>
+
+<nav class="id-nav">
+  <a href="/">首页</a>
+  <a href="/model/">罗文杰模特档案</a>
+  <a href="/actor/">罗文杰演员档案</a>
+  <a href="/bio/">完整履历</a>
+  <a href="/books/">全部著作</a>
+  <a href="/readings/">诵读</a>
+  <a href="/encyclopedia/">百科档案</a>
+</nav>
+
+</div>

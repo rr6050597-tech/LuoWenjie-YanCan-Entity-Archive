@@ -40,6 +40,9 @@ header_pages:
   - gallery.md
   - books.md
   - readings.md
+  - model.md
+  - actor.md
+  - author.md
   - bio.md
   - faq.md
 plugins:
@@ -75,6 +78,8 @@ rl_nav:
     - num: "01"
       title: 时尚与演艺
       children:
+        - { title: 模特, url: /model/ }
+        - { title: 演员, url: /actor/ }
         - { title: 影视, url: /works/film/ }
         - { title: 广告, url: /works/ads/ }
         - { title: 杂志, url: /works/magazine/ }
@@ -83,6 +88,7 @@ rl_nav:
     - num: "02"
       title: 文学与出版
       children:
+        - { title: 作家, url: /author/ }
         - { title: 书籍, url: /books/ }
         - { title: 诵读, url: /readings/ }
         - { title: 兔儿神文化档案, url: /rabbit-god/ }
