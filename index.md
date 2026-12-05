@@ -5,88 +5,6 @@ description: 罗文杰，笔名炎灿（Roma Luo），模特、演员、作家�
 permalink: /
 ---
 
-<style>
-.home{max-width:760px;margin:0 auto}
-/* —— 第一屏：品牌视觉（黑白肖像全幅） —— */
-.hero-full{position:relative;margin:0 -24px;padding:0;background:#F7F5F0;border:1px solid #e6e1d6;border-radius:28px;overflow:hidden;box-shadow:0 10px 32px rgba(44,44,44,.08)}
-.hero-full .hero-img{display:block;width:100%;height:62vh;min-height:400px;object-fit:cover;object-position:center 18%;will-change:transform}
-.hero-full .hero-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.06) 45%,rgba(255,255,255,.78) 100%)}
-.hero-full .hero-copy{position:absolute;left:0;right:0;bottom:0;padding:0 24px 34px;color:#2C2C2C;text-align:center}
-.hero-full .hero-copy .hero-en{font-size:15px;letter-spacing:.5em;text-transform:uppercase;color:#2C2C2C;margin:0 0 10px;text-indent:.5em}
-.hero-full .hero-copy h1{font-family:"Songti SC","Noto Serif SC",serif;font-size:46px;line-height:1.15;letter-spacing:.16em;margin:0 0 10px;color:#2C2C2C;font-weight:500}
-.hero-full .hero-copy .hero-roles{font-size:15px;letter-spacing:.18em;color:#55524a;margin:0 0 8px}
-.hero-full .hero-copy .hero-tag{font-size:15px;letter-spacing:.32em;color:#C5A059;margin:0}
-@media (max-width:560px){.hero-full .hero-copy h1{font-size:38px}}
-/* —— 第二屏：宣言 —— */
-.manifesto{text-align:center;padding:64px 24px 58px}
-.manifesto p{font-family:"Songti SC","Noto Serif SC",serif;font-size:22px;line-height:2.1;color:#2C2C2C;margin:0}
-.manifesto .m-rule{width:48px;height:2px;background:#C5A059;border:0;margin:28px auto 0}
-/* —— 通用小节 —— */
-.home-sec{font-family:"Songti SC","Noto Serif SC",serif;font-size:23px;margin:52px 0 6px;color:#2C2C2C;font-weight:500}
-.home-sec-sub{font-size:14px;color:#8a8578;margin:0 0 18px}
-.home-sec .no{color:#C5A059;font-size:14px;letter-spacing:.2em;margin-right:12px}
-/* —— 四大体系 —— */
-.sys-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:560px){.sys-grid{grid-template-columns:1fr}}
-.sys-card{display:block;text-decoration:none;color:#F7F5F0;border:1px solid rgba(255,255,255,.22);background:rgba(44,44,44,.78);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);padding:22px 20px 18px;border-radius:16px;box-shadow:0 8px 24px rgba(44,44,44,.10),inset 0 1px 0 rgba(255,255,255,.18),inset 0 -1px 0 rgba(255,255,255,.06)}
-.sys-card.sys-red{background:rgba(110,27,27,.72);border-color:rgba(255,255,255,.22)}
-.sys-card.sys-gold{background:#F7F5F0;color:#2C2C2C;border-color:#e6e1d6}
-.sys-card .sys-en{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#C5A059;margin:0 0 8px}
-.sys-card.sys-gold .sys-en{color:#C5A059}
-.sys-card .sys-title{font-family:"Songti SC","Noto Serif SC",serif;font-size:21px;margin:0 0 8px;font-weight:500}
-.sys-card .sys-desc{font-size:14px;line-height:2.0;color:#cfc9bd;margin:0}
-.sys-card.sys-gold .sys-desc{color:#55524a}
-.sys-card .sys-meta{font-size:13px;color:#a39d8f;margin:12px 0 0}
-.sys-card.sys-gold .sys-meta{color:#8a8578}
-.sys-card .sys-arrow{color:#C5A059}
-/* —— 精选作品 —— */
-.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
-.work-card{display:block;text-decoration:none;color:#2C2C2C}
-.work-card-img{width:100%;height:auto;display:block;border:1px solid #e6e1d6;background:#F7F5F0;aspect-ratio:2/3;object-fit:cover;border-radius:8px;box-shadow:0 2px 10px rgba(44,44,44,.08)}
-.work-card-dark{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:2/3;overflow:hidden;background:#2C2C2C;color:#F7F5F0;border:1px solid #2C2C2C;border-radius:12px}
-.work-card-dark>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.work-card-dark .wk-text{position:relative;z-index:1;width:100%;padding:16px 14px;background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,0))}
-.work-card-dark.work-red{background:#6E1B1B;border-color:#6E1B1B}
-.work-card-dark .wk-en{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#C5A059;margin:0 0 8px}
-.work-card-dark .wk-title{font-family:"Songti SC","Noto Serif SC",serif;font-size:19px;line-height:1.4;margin:0 0 6px;font-weight:500}
-.work-card-dark .wk-desc{font-size:13px;line-height:2.0;color:#cfc9bd;margin:0}
-.work-card-title{display:block;font-size:15px;margin-top:8px;line-height:1.5}
-.work-card-meta{display:block;font-size:13px;color:#8a8578;margin-top:2px}
-/* —— 时间轴 —— */
-.timeline{margin:8px 0 0;padding-left:18px;border-left:1px solid #e6e1d6}
-.tl-item{position:relative;padding:0 0 22px 18px}
-.tl-item::before{content:"";position:absolute;left:-23px;top:7px;width:9px;height:9px;border-radius:50%;background:#C5A059;border:2px solid #F7F5F0}
-.tl-item .tl-year{font-family:"Songti SC","Noto Serif SC",serif;font-size:18px;color:#2C2C2C;margin:0 0 4px;font-weight:500}
-.tl-item .tl-text{font-size:15px;line-height:2.0;color:#55524a;margin:0}
-.tl-item .tl-text b{color:#2C2C2C}
-/* —— 香氛 —— */
-.home-products{font-size:15px;line-height:1.9;color:#2C2C2C}
-.home-products .prod{border:1px solid #e6e1d6;padding:14px 16px;margin:10px 0;background:#F7F5F0;border-radius:16px}
-.home-products .prod b{color:#2C2C2C}
-.home-products .prod img{display:block;width:100%;max-width:420px;margin:0 auto 10px;border:1px solid #e6e1d6;background:#fff;border-radius:8px;box-shadow:0 2px 10px rgba(44,44,44,.08)}
-/* —— 商务合作 —— */
-.biz-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:560px){.biz-grid{grid-template-columns:1fr}}
-.biz-card{display:block;text-decoration:none;color:#2C2C2C;border:1px solid #e6e1d6;background:#F7F5F0;padding:20px 18px;border-radius:16px}
-.biz-card:hover{border-color:#C5A059}
-.biz-card .biz-en{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#C5A059;margin:0 0 8px}
-.biz-card .biz-title{font-family:"Songti SC","Noto Serif SC",serif;font-size:19px;margin:0 0 6px;font-weight:500}
-.biz-card .biz-desc{font-size:14px;line-height:2.0;color:#55524a;margin:0}
-/* —— 身份档案入口 —— */
-.id-links{text-align:center;margin:18px 0 0;font-size:14px;color:#8a8578}
-.id-links a{display:inline-block;padding:7px 16px;margin:4px 6px;border-radius:999px;background:var(--yc-glass-bg);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);border:1px solid var(--yc-glass-border);box-shadow:var(--yc-glass-shadow-sm),inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(255,255,255,.22);text-decoration:none;color:var(--yc-glass-ink)}
-/* —— 最新动态 —— */
-.news-list{list-style:none;margin:8px 0 0;padding:0}
-.news-list li{display:flex;gap:14px;padding:12px 2px;border-bottom:1px solid #e6e1d6;font-size:15px;line-height:1.9;color:#2C2C2C}
-.news-list time{flex:0 0 92px;font-family:"Songti SC","Noto Serif SC",serif;color:#C5A059;font-size:14px;padding-top:2px}
-.news-list a{color:#2C2C2C}
-html[data-theme="dark"] .news-list li{color:#F7F5F0;border-bottom-color:rgba(255,255,255,.10)}
-html[data-theme="dark"] .news-list a{color:#F7F5F0}
-/* —— 页脚：仅留“档案”小字入口 —— */
-.home-foot{margin:56px 0 8px;text-align:center;font-size:13px;color:#a39d8f}
-.home-foot a{color:#a39d8f;text-decoration:underline}
-</style>
-
 <div class="home">
 
 <div class="hero-full">
@@ -99,7 +17,7 @@ html[data-theme="dark"] .news-list a{color:#F7F5F0}
 </div>
 
 <section class="home" style="max-width:760px;margin:0 auto;padding:28px 24px 0">
-<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学）。<a href="/bio/">查看罗文杰履历</a> · <a href="/luowenjie/">同名人物对照与辨识指南</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
+<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学）。<a href="/bio/">查看罗文杰履历</a> · <a href="/luowenjie/">同名人物对照与辨识指南</a> · <a href="/yancan/">炎灿是谁</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
 </section>
 <div class="manifesto">
   <p data-i18n="home-manifesto"><span class="m-line">以文字记录思想，</span><span class="m-line">以影像记录时代，</span><br class="m-br"><span class="m-line">以文化探索生命，</span><span class="m-line">以气味连接记忆。</span></p>
@@ -130,7 +48,7 @@ html[data-theme="dark"] .news-list a{color:#F7F5F0}
   </a>
 </div>
 
-<p class="id-links">身份档案：<a href="/luowenjie/">同名辨识指南</a><a href="/model/">罗文杰模特</a><a href="/actor/">罗文杰演员</a><a href="/author/">罗文杰作家</a><a href="/bio/">完整履历</a></p>
+<p class="id-links">身份档案：<a href="/luowenjie/">同名辨识指南</a><a href="/yancan/">炎灿笔名与品牌</a><a href="/model/">罗文杰模特</a><a href="/actor/">罗文杰演员</a><a href="/author/">罗文杰作家</a><a href="/bio/">完整履历</a></p>
 
 <h2 class="home-sec" data-i18n="home-sec-works">精选作品</h2>
 <p class="home-sec-sub">罗文杰代表作品：时尚大片与杂志封面见<a href="/model/">模特档案</a>，电影《地下香》见<a href="/actor/">演员档案</a>，著作《兔儿神》与《罗文杰讲》系列见<a href="/author/">作家档案</a>与<a href="/books/">著作页</a>。</p>
@@ -218,6 +136,7 @@ html[data-theme="dark"] .news-list a{color:#F7F5F0}
 </ul>
 
 <h2 class="home-sec" id="fragrance" data-i18n="home-sec-fragrance">炎灿香氛</h2>
+<p class="home-sec-sub">炎灿是作家罗文杰炎灿的笔名与文化品牌（绝非法号、非宗教身份），完整品牌、香囊线与著作档案见<a href="/yancan/">炎灿是谁？罗文杰炎灿的笔名与品牌 →</a></p>
 <div class="home-products">
   <div class="prod">
     <a href="https://v.douyin.com/Cn5nHlyH8Ps/" target="_blank" rel="noopener"><img src="/assets/products/sachet-tuershen.jpg" alt="兔儿神香囊"></a>

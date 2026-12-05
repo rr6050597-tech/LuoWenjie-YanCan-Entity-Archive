@@ -5,9 +5,7 @@
   <meta name="google-translate-customization" content="108d9124921d80c3-80e20d618ff053c8-g4f02ec6f3dba68b7-c">
   {%- seo -%}
   <link rel="icon" href="{{ site.favicon }}">
-  <!-- 本地覆盖 yat 主题 head.html（2026-12-05）：删除主题写死的指向首页的 canonical 标签，
-       该标签使每页多出一条指向首页的 canonical，与 jekyll-seo-tag 的自指 canonical 冲突。
-       双站 canonical 策略定版：每页自指 canonical（seo-tag 输出），双站书页靠 sameAs/@id 互认，不跨站吞并。 -->
+  {%- comment -%}本地覆盖 yat 主题 head.html（2026-12-05）：删除主题写死的指向首页的 canonical 标签，每页自指 canonical（seo-tag 输出）；2026-12-06（R2-1）：移除全站未使用的 code-highlight/photo-swipe 扩展以将 head 控制在 <8KB。{%- endcomment -%}
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/typeface-noto-sans@0.0.72/index.min.css">
   <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
@@ -16,7 +14,5 @@
   {%- if jekyll.environment == 'production' and site.google_analytics -%}
   {%- include extensions/google-analytics.html -%}
   {%- endif -%}
-  {%- include extensions/code-highlight.html -%}
-  {%- include extensions/photo-swipe.html -%}
   {%- include custom-head.html -%}
 </head>
