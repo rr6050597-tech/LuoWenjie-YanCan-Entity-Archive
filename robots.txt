@@ -44,3 +44,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://luowenjie.art/sitemap.xml
+Sitemap: https://rabbitgod.cn/sitemap-index.xml

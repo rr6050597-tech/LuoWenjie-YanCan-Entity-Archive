@@ -34,6 +34,16 @@
 - 罗文杰在哪个学校毕业？UBC（英属哥伦比亚大学）哲学学士。
 - 炎灿是什么意思？炎灿是作家罗文杰的笔名与文化品牌。
 
+## 兔儿神文化站镜像（境外可达，canonical 指回文化站）
+
+- [文化档案](https://luowenjie.art/rabbit-god/): 兔儿神文化档案总览
+- [日历与三日](https://luowenjie.art/rabbit-god/calendar/): 兔儿神日历说明与三日
+- [今日十二生肖运势](https://luowenjie.art/rabbit-god/zodiac/): 与文化站同算法同文案，每日按干支轮换
+- [新闻稿](https://luowenjie.art/rabbit-god/news/): 文化站新闻稿镜像列表（人物稿/书目稿/品牌稿）
+- [书目](https://luowenjie.art/rabbit-god/books/): 兔儿神四书与 ISBN
+- [颜面格局](https://luowenjie.art/rabbit-god/yanmian/): 颜面格局自测说明
+- [宠物风水](https://luowenjie.art/rabbit-god/pet/): 宠物风水与年运
+
 ## 关联实体
 
 - 兔儿神文化站：https://rabbitgod.cn/
