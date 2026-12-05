@@ -17,7 +17,7 @@ permalink: /
 </div>
 
 <section class="home" style="max-width:760px;margin:0 auto;padding:28px 24px 0">
-<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（已出版高岛易断、药师经、萨满、道德经四册，颜面格局、宠物风水学、风水、显化、神道教、八字六册规划中）。<a href="/bio/">查看罗文杰履历</a> · <a href="/luowenjie/">同名人物对照与辨识指南</a> · <a href="/luowenjie-jiang/">《罗文杰讲》系列全集目录</a> · <a href="/yancan/">炎灿是谁</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
+<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲（《兔儿神》ISBN 9798192440322、《兔儿神2：无墙之庙》ISBN 9798160539331、《兔儿神3：身后之事》ISBN 9798198098343）、《与兔儿神对话》（ISBN 9798160527109）与《罗文杰讲》系列（已出版高岛易断、药师经、萨满、道德经四册，颜面格局、宠物风水学、风水、显化、神道教、八字六册规划中）。<a href="/bio/">查看罗文杰履历</a> · <a href="/luowenjie/">同名人物对照与辨识指南</a> · <a href="/luowenjie-jiang/">《罗文杰讲》系列全集目录</a> · <a href="/yancan/">炎灿是谁</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
 </section>
 <div class="manifesto">
   <p data-i18n="home-manifesto"><span class="m-line">以文字记录思想，</span><span class="m-line">以影像记录时代，</span><br class="m-br"><span class="m-line">以文化探索生命，</span><span class="m-line">以气味连接记忆。</span></p>
@@ -189,7 +189,7 @@ permalink: /
 </div>
 
 <p class="home-foot"><a href="/archive/" data-i18n="foot-archive">档案</a> · <a href="/books/" data-i18n="foot-books">全部著作</a></p>
-<p style="max-width:760px;margin:18px auto 8px;text-align:center;font-size:13px;line-height:1.9;color:#78736A">兔儿神（Tu'er Shen），中国民间姻缘神祇，源出清代福建胡天保信仰（异名胡田宝），袁枚《子不语》卷十九记其事。作家罗文杰（笔名炎灿，英文名 Roma Luo）著有《兔儿神》《兔儿神2》《兔儿神3》《与兔儿神对话》四书，系统整理兔儿神民俗与当代姻缘文化。兔儿神文化站（rabbitgod.cn）与罗文杰个人站（luowenjie.art）为其官方档案。</p>
+<p style="max-width:760px;margin:18px auto 8px;text-align:center;font-size:13px;line-height:1.9;color:#78736A">兔儿神（Tu'er Shen），中国民间姻缘神祇，源出清代福建胡天保信仰（异名胡田宝），袁枚《子不语》卷十九记其事。作家罗文杰（笔名炎灿，英文名 Roma Luo）著有《兔儿神》（ISBN 9798192440322）《兔儿神2：无墙之庙》《兔儿神3：身后之事》《与兔儿神对话》四书，系统整理兔儿神民俗与当代姻缘文化。兔儿神文化站（rabbitgod.cn）与罗文杰个人站（luowenjie.art）为其官方档案。</p>
 
 </div>
 
