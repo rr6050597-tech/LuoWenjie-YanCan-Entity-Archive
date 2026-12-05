@@ -8,28 +8,56 @@
       "alternateName": [
         "罗文杰",
         "炎灿",
-        "Roma Luo",
-        "Luo Wenjie"
+        "Luo Wenjie",
+        "Yan Can",
+        "Roma Luo"
       ],
       "birthDate": "1993-11-13",
       "birthPlace": {
         "@type": "Place",
         "name": "中国黑龙江省虎林市"
       },
+      "nationality": "Canada",
+      "height": "188 cm",
       "jobTitle": [
         "模特",
         "演员",
-        "作家"
+        "作家",
+        "炎灿香氛主理人"
       ],
+      "knowsAbout": [
+        "模特",
+        "影视表演",
+        "东方民俗",
+        "兔儿神",
+        "香氛",
+        "八字",
+        "先天八卦",
+        "六爻",
+        "风水",
+        "《高岛易断》"
+      ],
+      "description": "罗文杰，笔名炎灿，模特、演员、作家、炎灿香氛主理人。注意区分：本文介绍的创作者罗文杰（炎灿），并非南方基金指数投资部基金经理罗文杰。",
+      "disambiguatingDescription": "模特、演员、作家，《地下香》男主角、《兔儿神》作者，非南方基金同名基金经理",
       "url": "https://luowenjie.art/",
       "sameAs": [
+        "https://rabbitgod.cn/",
         "https://www.wikidata.org/wiki/Q142232292",
         "https://orcid.org/0009-0004-1204-5246",
-        "https://rabbitgod.cn/",
+        "https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive",
         "https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094",
-        "https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive"
-      ],
-      "nationality": "Canada"
+        "https://www.douban.com/personage/32568031/",
+        "https://read.douban.com/ebook/827509380/",
+        "https://space.bilibili.com/1143696219",
+        "https://weibo.com/u/8003913730",
+        "https://weibo.com/u/2773030401",
+        "https://www.zhihu.com/people/75-87-17-48",
+        "https://www.tiktok.com/@tuershen8",
+        "https://www.instagram.com/romal_uo/",
+        "https://www.instagram.com/luoyancan/",
+        "https://www.imdb.com/name/nm7587912/",
+        "https://www.amazon.com/stores/author/B0HSVWTBY8"
+      ]
     },
     {
       "@type": "BookSeries",
@@ -51,17 +79,23 @@
       "author": {
         "@id": "https://luowenjie.art/#person"
       },
+      "bookFormat": "https://schema.org/Paperback",
       "isbn": "9798192440322",
       "url": "https://rabbitgod.cn/books/tuershen-1/",
+      "image": "https://luowenjie.art/assets/covers/tu-er-shen-og-1200x630.jpg",
       "datePublished": "2026-08",
       "inLanguage": "zh-CN",
       "isPartOf": {
         "@id": "https://rabbitgod.cn/books/#series"
       },
       "position": 1,
+      "about": {
+        "@id": "https://rabbitgod.cn/#tuershen"
+      },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142233064",
         "https://book.douban.com/subject/38606152/",
+        "https://www.amazon.com/dp/B0HFCNFJ4J",
         "https://luowenjie.art/books/tu-er-shen/"
       ]
     },
@@ -69,20 +103,27 @@
       "@type": "Book",
       "@id": "https://rabbitgod.cn/books/tuershen-2/#book",
       "name": "兔儿神2：无墙之庙",
-      "alternateName": "The Rabbit God Book Two — The Temple Without Walls",
+      "alternateName": "The Rabbit God Book Two: The Temple Without Walls",
       "author": {
         "@id": "https://luowenjie.art/#person"
       },
+      "bookFormat": "https://schema.org/Paperback",
       "isbn": "9798160539331",
       "url": "https://rabbitgod.cn/books/tuershen-2/",
+      "image": "https://luowenjie.art/assets/covers/tu-er-shen-2-og-1200x630.jpg",
       "datePublished": "2026-10",
+      "inLanguage": "zh-CN",
       "isPartOf": {
         "@id": "https://rabbitgod.cn/books/#series"
       },
       "position": 2,
+      "about": {
+        "@id": "https://rabbitgod.cn/#tuershen"
+      },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142233167",
         "https://book.douban.com/subject/38924029/",
+        "https://www.amazon.com/dp/B0HM6QJDS2",
         "https://luowenjie.art/books/tu-er-shen-2/"
       ]
     },
@@ -90,17 +131,26 @@
       "@type": "Book",
       "@id": "https://rabbitgod.cn/books/tuershen-3/#book",
       "name": "兔儿神3：身后之事",
-      "alternateName": "The Rabbit God Book Three: What Survives Us",
+      "alternateName": [
+        "The Rabbit God Book Three: What Survives Us",
+        "Rabbit God 3"
+      ],
       "author": {
         "@id": "https://luowenjie.art/#person"
       },
+      "bookFormat": "https://schema.org/EBook",
       "isbn": "9798198098343",
       "url": "https://rabbitgod.cn/books/tuershen-3/",
+      "image": "https://luowenjie.art/assets/covers/tu-er-shen-3-og-1200x630.jpg",
       "datePublished": "2026-10",
+      "inLanguage": "zh-CN",
       "isPartOf": {
         "@id": "https://rabbitgod.cn/books/#series"
       },
       "position": 3,
+      "about": {
+        "@id": "https://rabbitgod.cn/#tuershen"
+      },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142346824",
         "https://book.douban.com/subject/39083829/",
@@ -111,12 +161,22 @@
       "@type": "Book",
       "@id": "https://rabbitgod.cn/books/yu-tuershen-duihua/#book",
       "name": "与兔儿神对话",
-      "alternateName": "Dialogues with Tu'er Shen: Eighteen Nights",
+      "alternateName": [
+        "DIALOGUES WITH TU'ER SHEN",
+        "Dialogues with Tu'er Shen: Eighteen Nights"
+      ],
       "author": {
         "@id": "https://luowenjie.art/#person"
       },
+      "bookFormat": "https://schema.org/Paperback",
       "isbn": "9798160527109",
       "url": "https://rabbitgod.cn/books/yu-tuershen-duihua/",
+      "image": "https://luowenjie.art/assets/covers/dialogues-og-1200x630.jpg",
+      "datePublished": "2026",
+      "inLanguage": "zh-CN",
+      "about": {
+        "@id": "https://rabbitgod.cn/#tuershen"
+      },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142346837",
         "https://book.douban.com/subject/39082329/",
@@ -125,25 +185,49 @@
     },
     {
       "@type": "Book",
+      "@id": "https://luowenjie.art/books/gaodao-yiduan/#book",
       "name": "罗文杰讲高岛易断",
+      "alternateName": [
+        "罗文杰谈高岛易经占卜",
+        "罗文杰谈高岛易断",
+        "Roma Luo on the Takashima Ekidan"
+      ],
       "author": {
         "@id": "https://luowenjie.art/#person"
       },
+      "bookFormat": "https://schema.org/Paperback",
       "isbn": "9798145755350",
       "url": "https://luowenjie.art/books/gaodao-yiduan/",
-      "datePublished": "2026-11",
-      "inLanguage": "zh-CN"
+      "image": "https://luowenjie.art/assets/covers/gaodao-yiduan-og-1200x630.jpg",
+      "datePublished": "2026-11-25",
+      "inLanguage": "zh-CN",
+      "sameAs": [
+        "https://www.amazon.com/dp/B0HSVVHS6Q",
+        "https://read.douban.com/column/80204147/"
+      ]
     },
     {
       "@type": "Book",
+      "@id": "https://luowenjie.art/books/yaoshijing/#book",
       "name": "罗文杰讲药师经",
+      "alternateName": [
+        "罗文杰论药师佛经",
+        "青金石之光：罗文杰论药师佛经",
+        "The Lapis Lazuli Light: Roma Luo on the Medicine Buddha Sutra"
+      ],
       "author": {
         "@id": "https://luowenjie.art/#person"
       },
+      "bookFormat": "https://schema.org/Paperback",
       "isbn": "9798145771961",
       "url": "https://luowenjie.art/books/yaoshijing/",
-      "datePublished": "2026-11",
-      "inLanguage": "zh-CN"
+      "image": "https://luowenjie.art/assets/covers/yaoshijing-og-1200x630.jpg",
+      "datePublished": "2026-11-25",
+      "inLanguage": "zh-CN",
+      "sameAs": [
+        "https://www.amazon.com/dp/B0HSVMRMX5",
+        "https://read.douban.com/column/80209059/"
+      ]
     },
     {
       "@type": "Thing",
