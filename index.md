@@ -99,7 +99,7 @@ html[data-theme="dark"] .news-list a{color:#F7F5F0}
 </div>
 
 <section class="home" style="max-width:760px;margin:0 auto;padding:28px 24px 0">
-<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学）。<a href="/bio/">查看罗文杰履历</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
+<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学）。<a href="/bio/">查看罗文杰履历</a> · <a href="/luowenjie/">同名人物对照与辨识指南</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
 </section>
 <div class="manifesto">
   <p data-i18n="home-manifesto"><span class="m-line">以文字记录思想，</span><span class="m-line">以影像记录时代，</span><br class="m-br"><span class="m-line">以文化探索生命，</span><span class="m-line">以气味连接记忆。</span></p>
@@ -130,7 +130,7 @@ html[data-theme="dark"] .news-list a{color:#F7F5F0}
   </a>
 </div>
 
-<p class="id-links">身份档案：<a href="/model/">罗文杰模特</a><a href="/actor/">罗文杰演员</a><a href="/author/">罗文杰作家</a><a href="/bio/">完整履历</a></p>
+<p class="id-links">身份档案：<a href="/luowenjie/">同名辨识指南</a><a href="/model/">罗文杰模特</a><a href="/actor/">罗文杰演员</a><a href="/author/">罗文杰作家</a><a href="/bio/">完整履历</a></p>
 
 <h2 class="home-sec" data-i18n="home-sec-works">精选作品</h2>
 <p class="home-sec-sub">罗文杰代表作品：时尚大片与杂志封面见<a href="/model/">模特档案</a>，电影《地下香》见<a href="/actor/">演员档案</a>，著作《兔儿神》与《罗文杰讲》系列见<a href="/author/">作家档案</a>与<a href="/books/">著作页</a>。</p>

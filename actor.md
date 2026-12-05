@@ -11,7 +11,7 @@ last_modified_at: 2026-12-05
 {"@context":"https://schema.org","@type":"ProfilePage","@id":"https://luowenjie.art/actor/#profile","url":"https://luowenjie.art/actor/","name":"罗文杰演员档案","inLanguage":"zh-CN","dateModified":"2026-12-05","mainEntity":{"@id":"https://luowenjie.art/#person"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"url":"https://luowenjie.art/actor/","mainEntityOfPage":"https://luowenjie.art/actor/","birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"},"nationality":"Canada","height":"188 cm","jobTitle":["演员","模特","作家"],"description":"罗文杰，笔名炎灿，中国演员、模特、作家。2015年主演电影《地下香》饰演永乐，影片入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖。","disambiguatingDescription":"演员、模特、作家罗文杰（笔名炎灿），《地下香》男主角，非南方基金同名基金经理","sameAs":["https://www.wikidata.org/wiki/Q142232292","https://www.douban.com/personage/32568031/","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://www.imdb.com/name/nm7587912/"]}
+{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"url":"https://luowenjie.art/","mainEntityOfPage":"https://luowenjie.art/actor/","birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"},"nationality":"Canada","height":"188 cm","jobTitle":["演员","模特","作家"],"description":"罗文杰，笔名炎灿，中国演员、模特、作家。2015年主演电影《地下香》饰演永乐，影片入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖。","disambiguatingDescription":"演员、模特、作家罗文杰（笔名炎灿），《地下香》男主角，非南方基金同名基金经理","sameAs":["https://orcid.org/0009-0004-1204-5246","https://www.wikidata.org/wiki/Q142232292","https://rabbitgod.cn/","https://luowenjie.rabbitgod.cn/","https://www.douban.com/personage/32568031/","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://www.imdb.com/name/nm7587912/"]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Movie","name":"地下香","alternateName":"Underground Fragrance","datePublished":"2015","director":{"@type":"Person","name":"鹏飞"},"actor":{"@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","characterName":"永乐"},"award":["第72届威尼斯电影节威尼斯日单元Fedeora最佳影片奖","芝加哥国际电影节新导演竞赛金雨果奖"]}
@@ -81,6 +81,7 @@ html[data-theme="dark"] .id-page .id-lead,html[data-theme="dark"] .id-faq p{colo
 
 <nav class="id-nav">
   <a href="/">首页</a>
+  <a href="/luowenjie/">同名辨识指南</a>
   <a href="/model/">罗文杰模特档案</a>
   <a href="/author/">罗文杰作家档案</a>
   <a href="/bio/">完整履历</a>

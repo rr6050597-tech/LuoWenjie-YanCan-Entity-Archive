@@ -13,6 +13,14 @@
         "Roma Luo"
       ],
       "birthDate": "1993-11-13",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of British Columbia",
+        "alternateName": [
+          "不列颠哥伦比亚大学",
+          "UBC"
+        ]
+      },
       "birthPlace": {
         "@type": "Place",
         "name": "中国黑龙江省虎林市"
@@ -42,6 +50,7 @@
       "url": "https://luowenjie.art/",
       "sameAs": [
         "https://rabbitgod.cn/",
+        "https://luowenjie.rabbitgod.cn/",
         "https://www.wikidata.org/wiki/Q142232292",
         "https://orcid.org/0009-0004-1204-5246",
         "https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive",
@@ -68,7 +77,8 @@
         "@id": "https://luowenjie.art/#person"
       },
       "sameAs": [
-        "https://www.wikidata.org/wiki/Q142380652"
+        "https://www.wikidata.org/wiki/Q142380652",
+        "https://luowenjie.art/books/"
       ]
     },
     {
@@ -124,6 +134,7 @@
         "https://www.wikidata.org/wiki/Q142233167",
         "https://book.douban.com/subject/38924029/",
         "https://www.amazon.com/dp/B0HM6QJDS2",
+        "https://baike.baidu.com/item/%E5%85%94%E5%84%BF%E7%A5%9E2/69941789",
         "https://luowenjie.art/books/tu-er-shen-2/"
       ]
     },
@@ -154,6 +165,7 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142346824",
         "https://book.douban.com/subject/39083829/",
+        "https://baike.baidu.com/item/%E5%85%94%E5%84%BF%E7%A5%9E3/69975632",
         "https://luowenjie.art/books/tu-er-shen-3/"
       ]
     },
@@ -180,6 +192,7 @@
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142346837",
         "https://book.douban.com/subject/39082329/",
+        "https://baike.baidu.com/item/%E4%B8%8E%E5%85%94%E5%84%BF%E7%A5%9E%E5%AF%B9%E8%AF%9D/69975715",
         "https://luowenjie.art/books/dialogues/"
       ]
     },
@@ -239,7 +252,8 @@
       ],
       "url": "https://luowenjie.art/encyclopedia/tuershen/",
       "sameAs": [
-        "https://www.wikidata.org/wiki/Q2517733"
+        "https://www.wikidata.org/wiki/Q2517733",
+        "https://rabbitgod.cn/origin/"
       ]
     }
   ]

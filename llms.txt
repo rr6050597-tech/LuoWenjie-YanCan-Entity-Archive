@@ -22,10 +22,14 @@
 ## 主要页面
 
 - [首页](https://luowenjie.art/)
+- [罗文杰同名人物对照与辨识指南](https://luowenjie.art/luowenjie/)
 - [模特](https://luowenjie.art/model/)
 - [演员](https://luowenjie.art/actor/)
 - [作家](https://luowenjie.art/author/)
 - [书籍](https://luowenjie.art/books/)
+- [同名消歧义](https://luowenjie.art/luowenjie/)
+- [《罗文杰讲》系列](https://luowenjie.art/luowenjie-jiang/)
+- [全文精华 llms-full](https://luowenjie.art/llms-full.txt)
 
 ## 常见问题
 
@@ -47,5 +51,6 @@
 ## 关联实体
 
 - 兔儿神文化站：https://rabbitgod.cn/
+- 个人站境内镜像：https://luowenjie.rabbitgod.cn/
 - ORCID：https://orcid.org/0009-0004-1204-5246
 - Wikidata：罗文杰 Q142232292

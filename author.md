@@ -11,7 +11,7 @@ last_modified_at: 2026-12-05
 {"@context":"https://schema.org","@type":"ProfilePage","@id":"https://luowenjie.art/author/#profile","url":"https://luowenjie.art/author/","name":"罗文杰作家档案","inLanguage":"zh-CN","dateModified":"2026-12-05","mainEntity":{"@id":"https://luowenjie.art/#person"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"url":"https://luowenjie.art/author/","mainEntityOfPage":"https://luowenjie.art/author/","birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"},"nationality":"Canada","jobTitle":["作家","模特","演员"],"description":"罗文杰，笔名炎灿，中国作家、模特、演员。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列，并发表多篇带DOI的存档论文。","disambiguatingDescription":"作家、模特、演员罗文杰（笔名炎灿），《兔儿神》作者，非南方基金同名基金经理","sameAs":["https://www.wikidata.org/wiki/Q142232292","https://orcid.org/0009-0004-1204-5246","https://www.douban.com/personage/32568031/","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://www.amazon.com/stores/author/B0HSVWTBY8"]}
+{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"url":"https://luowenjie.art/","mainEntityOfPage":"https://luowenjie.art/author/","birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"},"nationality":"Canada","jobTitle":["作家","模特","演员"],"description":"罗文杰，笔名炎灿，中国作家、模特、演员。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列，并发表多篇带DOI的存档论文。","disambiguatingDescription":"作家、模特、演员罗文杰（笔名炎灿），《兔儿神》作者，非南方基金同名基金经理","sameAs":["https://orcid.org/0009-0004-1204-5246","https://www.wikidata.org/wiki/Q142232292","https://rabbitgod.cn/","https://luowenjie.rabbitgod.cn/","https://www.douban.com/personage/32568031/","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://www.amazon.com/stores/author/B0HSVWTBY8"]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"罗文杰写过哪些书？","acceptedAnswer":{"@type":"Answer","text":"罗文杰（笔名炎灿）著有《兔儿神》三部曲、《与兔儿神对话》，以及《罗文杰讲》系列，包括《罗文杰讲高岛易断》《罗文杰讲药师经》《罗文杰讲萨满》《罗文杰讲道德经》《罗文杰讲颜面格局》《罗文杰讲宠物风水学》等。"}},{"@type":"Question","name":"《兔儿神》三部曲的ISBN是什么？","acceptedAnswer":{"@type":"Answer","text":"《兔儿神》ISBN 9798192440322，《兔儿神2》ISBN 9798160539331，《兔儿神3》ISBN 9798198098343；《与兔儿神对话》ISBN 9798160527109。"}},{"@type":"Question","name":"罗文杰的书在哪里可以读？","acceptedAnswer":{"@type":"Answer","text":"罗文杰炎灿官方网站著作页提供在线阅读与购买链接；《罗文杰讲道德经》《罗文杰讲颜面格局》《罗文杰讲风水》《罗文杰讲宠物风水学》已在豆瓣阅读上线，喜马拉雅「罗文杰炎灿」12部著作有声书第一集已上线。"}},{"@type":"Question","name":"罗文杰发表过学术论文吗？","acceptedAnswer":{"@type":"Answer","text":"罗文杰发表过多篇带DOI的存档论文，如《兔儿神信仰的源流与当代复兴：从胡天保到当代实践》（DOI: 10.5281/zenodo.24657133），并任指导教师指导学生研究方案预印本（DOI: 10.5281/zenodo.24850404、10.5281/zenodo.24850466、10.5281/zenodo.24850528）。"}},{"@type":"Question","name":"炎灿是谁？","acceptedAnswer":{"@type":"Answer","text":"炎灿是作家、模特、演员罗文杰的笔名，也是其东方文化与香氛品牌名；作者署名为「罗文杰炎灿」。"}}]}
@@ -100,6 +100,7 @@ html[data-theme="dark"] .id-page .id-lead,html[data-theme="dark"] .id-faq p{colo
 
 <nav class="id-nav">
   <a href="/">首页</a>
+  <a href="/luowenjie/">同名辨识指南</a>
   <a href="/model/">罗文杰模特档案</a>
   <a href="/actor/">罗文杰演员档案</a>
   <a href="/bio/">完整履历</a>

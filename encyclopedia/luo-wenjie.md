@@ -6,7 +6,7 @@ permalink: /encyclopedia/luo-wenjie/
 ---
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","url":"https://luowenjie.art/encyclopedia/luo-wenjie/","mainEntityOfPage":"https://luowenjie.art/encyclopedia/luo-wenjie/","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"birthDate":"1993-11-13","jobTitle":["模特","演员","作家"],"sameAs":["https://www.wikidata.org/wiki/Q142232292","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://luowenjie.art","https://rabbitgod.cn"],"nationality":"Canada","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"}}
+{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","url":"https://luowenjie.art/","mainEntityOfPage":"https://luowenjie.art/encyclopedia/luo-wenjie/","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"birthDate":"1993-11-13","jobTitle":["模特","演员","作家"],"sameAs":["https://orcid.org/0009-0004-1204-5246","https://www.wikidata.org/wiki/Q142232292","https://rabbitgod.cn/","https://luowenjie.rabbitgod.cn/","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094"],"nationality":"Canada","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"}}
 </script>
 
 <h1>罗文杰</h1>
@@ -36,4 +36,4 @@ permalink: /encyclopedia/luo-wenjie/
 <li>兔儿神2．豆瓣网</li>
 </ol>
 
-<p>来源：百度百科「罗文杰」（抓取于2026年12月4日）；维基数据 <a href="https://www.wikidata.org/wiki/Q142232292">Q142232292</a>。相关：<a href="/bio/">罗文杰履历</a>、<a href="/encyclopedia/tuershen/">兔儿神</a>、<a href="https://rabbitgod.cn">兔儿神文化站</a>。</p>
+<p>来源：百度百科「罗文杰」（抓取于2026年12月4日）；维基数据 <a href="https://www.wikidata.org/wiki/Q142232292">Q142232292</a>。相关：<a href="/luowenjie/">同名人物对照与辨识指南</a>、<a href="/bio/">罗文杰履历</a>、<a href="/encyclopedia/tuershen/">兔儿神</a>、<a href="https://rabbitgod.cn">兔儿神文化站</a>。</p>

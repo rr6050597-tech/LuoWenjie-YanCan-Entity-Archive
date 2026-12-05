@@ -6,7 +6,7 @@ permalink: /encyclopedia/tuershen/
 ---
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Thing","@id":"https://luowenjie.art/encyclopedia/tuershen/#entity","url":"https://luowenjie.art/encyclopedia/tuershen/","mainEntityOfPage":"https://luowenjie.art/encyclopedia/tuershen/","name":"兔儿神","alternateName":["兔兒神","兔神","胡天保","Tu'er Shen","Rabbit God","Tu Shen"],"description":"中国民间姻缘神祇","sameAs":["https://www.wikidata.org/wiki/Q2517733","https://zh.wikipedia.org/wiki/%E5%85%94%E5%85%92%E7%A5%9E","https://en.wikipedia.org/wiki/Tu%27er_Shen","https://baike.baidu.com/item/%E5%85%94%E5%84%BF%E7%A5%9E/9804562"]}
+{"@context":"https://schema.org","@type":"Thing","@id":"https://luowenjie.art/encyclopedia/tuershen/#entity","url":"https://luowenjie.art/encyclopedia/tuershen/","mainEntityOfPage":"https://luowenjie.art/encyclopedia/tuershen/","name":"兔儿神","alternateName":["兔兒神","兔神","胡天保","Tu'er Shen","Rabbit God","Tu Shen"],"description":"中国民间姻缘神祇","sameAs":["https://www.wikidata.org/wiki/Q2517733","https://rabbitgod.cn/origin/","https://zh.wikipedia.org/wiki/%E5%85%94%E5%85%92%E7%A5%9E","https://en.wikipedia.org/wiki/Tu%27er_Shen","https://baike.baidu.com/item/%E5%85%94%E5%84%BF%E7%A5%9E/9804562"]}
 </script>
 
 <h1>兔儿神</h1>

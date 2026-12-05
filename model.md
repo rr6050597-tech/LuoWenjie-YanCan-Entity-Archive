@@ -11,7 +11,7 @@ last_modified_at: 2026-12-05
 {"@context":"https://schema.org","@type":"ProfilePage","@id":"https://luowenjie.art/model/#profile","url":"https://luowenjie.art/model/","name":"罗文杰模特档案","inLanguage":"zh-CN","dateModified":"2026-12-05","mainEntity":{"@id":"https://luowenjie.art/#person"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"url":"https://luowenjie.art/model/","mainEntityOfPage":"https://luowenjie.art/model/","birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"},"nationality":"Canada","height":"188 cm","jobTitle":["模特","演员","作家"],"description":"罗文杰，笔名炎灿，中国模特、演员、作家。2012年签约龙腾精英，2013年4月为DIOR HOMME中国北京首秀开场。","disambiguatingDescription":"模特、演员、作家罗文杰（笔名炎灿），非南方基金同名基金经理","sameAs":["https://www.wikidata.org/wiki/Q142232292","https://www.douban.com/personage/32568031/","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://www.imdb.com/name/nm7587912/"]}
+{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"url":"https://luowenjie.art/","mainEntityOfPage":"https://luowenjie.art/model/","birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"},"nationality":"Canada","height":"188 cm","jobTitle":["模特","演员","作家"],"description":"罗文杰，笔名炎灿，中国模特、演员、作家。2012年签约龙腾精英，2013年4月为DIOR HOMME中国北京首秀开场。","disambiguatingDescription":"模特、演员、作家罗文杰（笔名炎灿），非南方基金同名基金经理","sameAs":["https://orcid.org/0009-0004-1204-5246","https://www.wikidata.org/wiki/Q142232292","https://rabbitgod.cn/","https://luowenjie.rabbitgod.cn/","https://www.douban.com/personage/32568031/","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://www.imdb.com/name/nm7587912/"]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"罗文杰是模特吗？","acceptedAnswer":{"@type":"Answer","text":"是。罗文杰2012年签约龙腾精英，入选MDC NEW FACE，2013年4月担任DIOR HOMME中国北京首秀开场模特，此后曾为VERSACE及中国国际时装周走秀。"}},{"@type":"Question","name":"罗文杰DIOR首秀是哪一年？","acceptedAnswer":{"@type":"Answer","text":"2013年4月，DIOR HOMME中国北京首秀，罗文杰为开场模特。"}},{"@type":"Question","name":"罗文杰身高多少？","acceptedAnswer":{"@type":"Answer","text":"罗文杰身高188厘米，1993年11月13日生于黑龙江省虎林市。"}},{"@type":"Question","name":"罗文杰上过哪些杂志、代言过哪些品牌？","acceptedAnswer":{"@type":"Answer","text":"罗文杰曾登上GQ、时尚先生、时尚芭莎等杂志，代言三星、速写、AGATHA等品牌，杂志与广告作品见罗文杰炎灿官方网站作品页。"}},{"@type":"Question","name":"模特罗文杰和基金经理罗文杰是同一人吗？","acceptedAnswer":{"@type":"Answer","text":"不是。模特、演员、作家罗文杰（笔名炎灿）生于黑龙江虎林，与南方基金同名基金经理为不同人物，仅为同名同姓。"}}]}
@@ -85,6 +85,7 @@ html[data-theme="dark"] .id-page .id-lead,html[data-theme="dark"] .id-faq p{colo
 
 <nav class="id-nav">
   <a href="/">首页</a>
+  <a href="/luowenjie/">同名辨识指南</a>
   <a href="/actor/">罗文杰演员档案</a>
   <a href="/author/">罗文杰作家档案</a>
   <a href="/bio/">完整履历</a>

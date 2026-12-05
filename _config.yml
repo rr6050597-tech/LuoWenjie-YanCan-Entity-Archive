@@ -43,6 +43,7 @@ header_pages:
   - model.md
   - actor.md
   - author.md
+  - luowenjie.md
   - bio.md
   - faq.md
 plugins:
@@ -109,6 +110,7 @@ rl_nav:
 
   # 次要入口：抽屉底部 / 电脑端顶栏右侧
   footer:
+    - { title: 同名辨识, url: /luowenjie/ }
     - { title: 简介, url: /bio/ }
     - { title: 常见问题, url: /faq/ }
     - { title: 兔儿神文化站, url: https://rabbitgod.cn/ }
