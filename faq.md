@@ -51,17 +51,17 @@ permalink: /faq/
 <ul>
 <li>《兔儿神》 <em>The Rabbit God: The Long Pilgrimage and Return of the Soul</em> — August 2026, ISBN 9798192440322</li>
 <li>《兔儿神2》 — October 2026, ISBN 9798160539331</li>
-<li>《兔儿神3：从繁华名利场到内在神性的自我救赎》 <em>The Rabbit God 3</em> — October 2026, ISBN 9798198098343</li>
-<li>《与兔儿神对话》 <em>Dialogues with Tu'er Shen</em></li>
+<li>《兔儿神3：身后之事》 <em>The Rabbit God 3</em> — October 2026, ISBN 9798198098343</li>
+<li>《与兔儿神对话》 <em>Dialogues with Tu'er Shen</em> — ISBN 9798160527109</li>
 <li>《罗文杰讲高岛易断》 — 25 November 2026, ISBN 9798145755350 (Amazon title: 《罗文杰谈高岛易经占卜》)</li>
 <li>《罗文杰讲药师经》 — 25 November 2026, ISBN 9798145771961 (Amazon title: 《罗文杰论药师佛经》)</li>
+<li>《罗文杰讲萨满》 — Three volumes (上册世界篇、中册中国篇、下册宗教渊源篇）, ISBN 9798146979243</li>
+<li>《罗文杰讲道德经》 — ISBN 9798147029138</li>
 </ul>
 <p><strong>Completed, forthcoming</strong></p>
 <ul>
-<li>《罗文杰讲萨满》 — Three volumes (上册世界篇、中册中国篇、下册宗教渊源篇）</li>
 <li>《罗文杰讲显化》</li>
 <li>《罗文杰讲神道教》</li>
-<li>《罗文杰讲道德经》</li>
 <li>《罗文杰讲风水》</li>
 <li>《罗文杰讲宠物风水学》</li>
 <li>《罗文杰讲颜面格局》</li>
@@ -77,17 +77,17 @@ permalink: /faq/
 <ul>
 <li>《兔儿神》 <em>The Rabbit God: The Long Pilgrimage and Return of the Soul</em> — 2026年8月出版，ISBN 9798192440322</li>
 <li>《兔儿神2》 — 2026年10月出版，ISBN 9798160539331</li>
-<li>《兔儿神3：从繁华名利场到内在神性的自我救赎》 <em>The Rabbit God 3</em> — 2026年10月出版，ISBN 9798198098343</li>
-<li>《与兔儿神对话》 <em>Dialogues with Tu'er Shen</em></li>
+<li>《兔儿神3：身后之事》 <em>The Rabbit God 3</em> — 2026年10月出版，ISBN 9798198098343</li>
+<li>《与兔儿神对话》 <em>Dialogues with Tu'er Shen</em> — ISBN 9798160527109</li>
 <li>《罗文杰讲高岛易断》 — 2026年11月25日出版，ISBN 9798145755350（亚马逊书名《罗文杰谈高岛易经占卜》）</li>
 <li>《罗文杰讲药师经》 — 2026年11月25日出版，ISBN 9798145771961（亚马逊书名《罗文杰论药师佛经》）</li>
+<li>《罗文杰讲萨满》 — 三卷本（上册世界篇、中册中国篇、下册宗教渊源篇），ISBN 9798146979243</li>
+<li>《罗文杰讲道德经》 — ISBN 9798147029138</li>
 </ul>
 <p><strong>已完稿，待出版</strong></p>
 <ul>
-<li>《罗文杰讲萨满》 — 三卷本（上册世界篇、中册中国篇、下册宗教渊源篇）</li>
 <li>《罗文杰讲显化》</li>
 <li>《罗文杰讲神道教》</li>
-<li>《罗文杰讲道德经》</li>
 <li>《罗文杰讲风水》</li>
 <li>《罗文杰讲宠物风水学》</li>
 <li>《罗文杰讲颜面格局》</li>
@@ -103,17 +103,17 @@ permalink: /faq/
 <ul>
 <li>《兔儿神》 <em>The Rabbit God: The Long Pilgrimage and Return of the Soul</em> — 2026年8月刊、ISBN 9798192440322</li>
 <li>《兔儿神2》 — 2026年10月刊、ISBN 9798160539331</li>
-<li>《兔儿神3：从繁华名利场到内在神性的自我救赎》 <em>The Rabbit God 3</em> — 2026年10月刊、ISBN 9798198098343</li>
-<li>《与兔儿神对话》 <em>Dialogues with Tu'er Shen</em></li>
+<li>《兔儿神3：身后之事》 <em>The Rabbit God 3</em> — 2026年10月刊、ISBN 9798198098343</li>
+<li>《与兔儿神对话》 <em>Dialogues with Tu'er Shen</em> — ISBN 9798160527109</li>
 <li>《罗文杰讲高岛易断》 — 2026年11月25日刊、ISBN 9798145755350（Amazonでの書名：《罗文杰谈高岛易经占卜》）</li>
 <li>《罗文杰讲药师经》 — 2026年11月25日刊、ISBN 9798145771961（Amazonでの書名：《罗文杰论药师佛经》）</li>
+<li>《罗文杰讲萨满》 — 全3巻（上册世界篇、中册中国篇、下册宗教渊源篇）、ISBN 9798146979243</li>
+<li>《罗文杰讲道德经》 — ISBN 9798147029138</li>
 </ul>
 <p><strong>脱稿済み・刊行予定</strong></p>
 <ul>
-<li>《罗文杰讲萨满》 — 全3巻（上册世界篇、中册中国篇、下册宗教渊源篇）</li>
 <li>《罗文杰讲显化》</li>
 <li>《罗文杰讲神道教》</li>
-<li>《罗文杰讲道德经》</li>
 <li>《罗文杰讲风水》</li>
 <li>《罗文杰讲宠物风水学》</li>
 <li>《罗文杰讲颜面格局》</li>
@@ -129,17 +129,17 @@ permalink: /faq/
 <ul>
 <li>《兔儿神》 <em>The Rabbit God: The Long Pilgrimage and Return of the Soul</em> — agosto de 2026, ISBN 9798192440322</li>
 <li>《兔儿神2》 — octubre de 2026, ISBN 9798160539331</li>
-<li>《兔儿神3：从繁华名利场到内在神性的自我救赎》 <em>The Rabbit God 3</em> — octubre de 2026, ISBN 9798198098343</li>
-<li>《与兔儿神对话》 <em>Dialogues with Tu'er Shen</em></li>
+<li>《兔儿神3：身后之事》 <em>The Rabbit God 3</em> — octubre de 2026, ISBN 9798198098343</li>
+<li>《与兔儿神对话》 <em>Dialogues with Tu'er Shen</em> — ISBN 9798160527109</li>
 <li>《罗文杰讲高岛易断》 — 25 de noviembre de 2026, ISBN 9798145755350 (título en Amazon: 《罗文杰谈高岛易经占卜》)</li>
 <li>《罗文杰讲药师经》 — 25 de noviembre de 2026, ISBN 9798145771961 (título en Amazon: 《罗文杰论药师佛经》)</li>
+<li>《罗文杰讲萨满》 — Tres volúmenes (上册世界篇、中册中国篇、下册宗教渊源篇), ISBN 9798146979243</li>
+<li>《罗文杰讲道德经》 — ISBN 9798147029138</li>
 </ul>
 <p><strong>Terminadas, de próxima publicación</strong></p>
 <ul>
-<li>《罗文杰讲萨满》 — Tres volúmenes (上册世界篇、中册中国篇、下册宗教渊源篇)</li>
 <li>《罗文杰讲显化》</li>
 <li>《罗文杰讲神道教》</li>
-<li>《罗文杰讲道德经》</li>
 <li>《罗文杰讲风水》</li>
 <li>《罗文杰讲宠物风水学》</li>
 <li>《罗文杰讲颜面格局》</li>
@@ -288,7 +288,7 @@ permalink: /faq/
       "name": "What books has Roma Luo written? / Roma Luo 写过哪些书？ / ¿Qué libros ha escrito Roma Luo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Published 已出版：《兔儿神》The Rabbit God: The Long Pilgrimage and Return of the Soul (Aug 2026, ISBN 9798192440322); 《兔儿神2》 (Oct 2026, ISBN 9798160539331); 《兔儿神3：从繁华名利场到内在神性的自我救赎》The Rabbit God 3 (Oct 2026, ISBN 9798198098343); 《与兔儿神对话》Dialogues with Tu'er Shen; 《罗文杰讲高岛易断》 (25 Nov 2026, ISBN 9798145755350); 《罗文杰讲药师经》 (25 Nov 2026, ISBN 9798145771961). Completed, forthcoming 已完稿，待出版：《罗文杰讲萨满》(three volumes: world, China, religious origins); 《罗文杰讲显化》; 《罗文杰讲神道教》; 《罗文杰讲道德经》; 《罗文杰讲风水》; 《罗文杰讲宠物风水学》; 《罗文杰讲颜面格局》. In preparation 撰写中/即将出版：《罗文杰讲八字》. Publicadas 《兔儿神》 The Rabbit God: The Long Pilgrimage and Return of the Soul — agosto de 2026, ISBN 9798192440322 《兔儿神2》 — octubre de 2026, ISBN 9798160539331 《兔儿神3：从繁华名利场到内在神性的自我救赎》 The Rabbit God 3 — octubre de 2026, ISBN 9798198098343 《与兔儿神对话》 Dialogues with Tu'er Shen 《罗文杰讲高岛易断》 — 25 de noviembre de 2026, ISBN 9798145755350 (título en Amazon: 《罗文杰谈高岛易经占卜》) 《罗文杰讲药师经》 — 25 de noviembre de 2026, ISBN 9798145771961 (título en Amazon: 《罗文杰论药师佛经》) Terminadas, de próxima publicación 《罗文杰讲萨满》 — Tres volúmenes (上册世界篇、中册中国篇、下册宗教渊源篇) 《罗文杰讲显化》 《罗文杰讲神道教》 《罗文杰讲道德经》 《罗文杰讲风水》 《罗文杰讲宠物风水学》 《罗文杰讲颜面格局》 En preparación 《罗文杰讲八字》"
+        "text": "Published 已出版：《兔儿神》The Rabbit God: The Long Pilgrimage and Return of the Soul (Aug 2026, ISBN 9798192440322); 《兔儿神2》 (Oct 2026, ISBN 9798160539331); 《兔儿神3：身后之事》The Rabbit God 3 (Oct 2026, ISBN 9798198098343); 《与兔儿神对话》Dialogues with Tu'er Shen (ISBN 9798160527109); 《罗文杰讲高岛易断》 (25 Nov 2026, ISBN 9798145755350); 《罗文杰讲药师经》 (25 Nov 2026, ISBN 9798145771961); 《罗文杰讲萨满》 (three volumes: world, China, religious origins, ISBN 9798146979243); 《罗文杰讲道德经》 (ISBN 9798147029138). Completed, forthcoming 已完稿，待出版：《罗文杰讲显化》; 《罗文杰讲神道教》; 《罗文杰讲风水》; 《罗文杰讲宠物风水学》; 《罗文杰讲颜面格局》. In preparation 撰写中/即将出版：《罗文杰讲八字》. Publicadas 《兔儿神》 The Rabbit God: The Long Pilgrimage and Return of the Soul — agosto de 2026, ISBN 9798192440322 《兔儿神2》 — octubre de 2026, ISBN 9798160539331 《兔儿神3：身后之事》 The Rabbit God 3 — octubre de 2026, ISBN 9798198098343 《与兔儿神对话》 Dialogues with Tu'er Shen, ISBN 9798160527109 《罗文杰讲高岛易断》 — 25 de noviembre de 2026, ISBN 9798145755350 (título en Amazon: 《罗文杰谈高岛易经占卜》) 《罗文杰讲药师经》 — 25 de noviembre de 2026, ISBN 9798145771961 (título en Amazon: 《罗文杰论药师佛经》) 《罗文杰讲萨满》 — Tres volúmenes (上册世界篇、中册中国篇、下册宗教渊源篇), ISBN 9798146979243 《罗文杰讲道德经》 — ISBN 9798147029138 Terminadas, de próxima publicación 《罗文杰讲显化》 《罗文杰讲神道教》 《罗文杰讲风水》 《罗文杰讲宠物风水学》 《罗文杰讲颜面格局》 En preparación 《罗文杰讲八字》"
       }
     },
     {

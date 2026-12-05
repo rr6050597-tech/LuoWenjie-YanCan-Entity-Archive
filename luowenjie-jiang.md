@@ -10,7 +10,7 @@ last_modified_at: 2026-12-06
 {"@context":"https://schema.org","@type":"CreativeWorkSeries","@id":"https://luowenjie.art/luowenjie-jiang/#series","name":"罗文杰讲","description":"罗文杰炎灿的东方民俗、典籍考据与文化随笔系列","author":{"@id":"https://luowenjie.art/#person"},"url":"https://luowenjie.art/luowenjie-jiang/","hasPart":[{"@type":"Book","@id":"https://luowenjie.art/books/gaodao-yiduan/#book","name":"罗文杰讲高岛易断","isbn":"9798145755350","url":"https://luowenjie.art/books/gaodao-yiduan/","sameAs":["https://www.amazon.com/dp/B0HSVVHS6Q","https://read.douban.com/column/80204147/"]},{"@type":"Book","@id":"https://luowenjie.art/books/yaoshijing/#book","name":"罗文杰讲药师经","isbn":"9798145771961","url":"https://luowenjie.art/books/yaoshijing/","sameAs":["https://www.amazon.com/dp/B0HSVMRMX5","https://read.douban.com/column/80209059/"]},{"@type":"Book","@id":"https://luowenjie.art/books/shaman/#book","name":"罗文杰讲萨满","isbn":"9798146979243","url":"https://luowenjie.art/books/shaman/"},{"@type":"Book","@id":"https://luowenjie.art/books/daodejing/#book","name":"罗文杰讲道德经","isbn":"9798147029138","url":"https://luowenjie.art/books/daodejing/"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"《罗文杰讲》主要讲什么？","acceptedAnswer":{"@type":"Answer","text":"《罗文杰讲》是罗文杰炎灿的东方民俗、典籍考据与文化随笔系列，逐册讲读《高岛易断》《药师经》《萨满》《道德经》等典籍与民俗命题，以文献考据与生活日常的对照为主线。"}},{"@type":"Question","name":"《罗文杰讲》系列有哪些书？","acceptedAnswer":{"@type":"Answer","text":"已出版：《罗文杰讲高岛易断》（ISBN 9798145755350）、《罗文杰讲药师经》（ISBN 9798145771961）、《罗文杰讲萨满》（ISBN 9798146979243）、《罗文杰讲道德经》（ISBN 9798147029138）；《罗文杰讲颜面格局》《罗文杰讲宠物风水学》《罗文杰讲风水》《罗文杰讲八字》等在系列规划中陆续推出。"}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"《罗文杰讲》主要讲什么？","acceptedAnswer":{"@type":"Answer","text":"《罗文杰讲》是罗文杰炎灿的东方民俗、典籍考据与文化随笔系列，逐册讲读《高岛易断》《药师经》《萨满》《道德经》等典籍与民俗命题，以文献考据与生活日常的对照为主线。"}},{"@type":"Question","name":"《罗文杰讲》系列有哪些书？","acceptedAnswer":{"@type":"Answer","text":"已出版：《罗文杰讲高岛易断》（ISBN 9798145755350）、《罗文杰讲药师经》（ISBN 9798145771961）、《罗文杰讲萨满》（ISBN 9798146979243）、《罗文杰讲道德经》（ISBN 9798147029138）；《罗文杰讲颜面格局》《罗文杰讲宠物风水学》《罗文杰讲风水》《罗文杰讲显化》《罗文杰讲神道教》《罗文杰讲八字》等在系列规划中陆续推出。"}}]}
 </script>
 
 <style>
@@ -47,10 +47,12 @@ html[data-theme="dark"] .id-page th{background:#2C2C2C}
 <tr><td>《罗文杰讲药师经》<br><span class="isbn">ISBN 9798145771961</span></td><td>逐句讲读东方经典，附原典全文</td><td>玄奘译《药师琉璃光如来本愿功德经》</td><td><a href="/books/yaoshijing/">书页</a></td></tr>
 <tr><td>《罗文杰讲萨满》<br><span class="isbn">ISBN 9798146979243</span></td><td>萨满文化的源流与中国、世界两卷对照</td><td>萨满文化研究文献</td><td><a href="/books/shaman/">书页</a></td></tr>
 <tr><td>《罗文杰讲道德经》<br><span class="isbn">ISBN 9798147029138</span></td><td>《道德经》逐章讲读</td><td>《道德经》</td><td><a href="/books/daodejing/">书页</a></td></tr>
-<tr><td>《罗文杰讲颜面格局》</td><td>面部风水学讲记：三停五眼、五行脸型、气色与十二宫</td><td>传统相学文献</td><td><a href="/books/yanmian-geju/">书页</a></td></tr>
-<tr><td>《罗文杰讲宠物风水学》</td><td>六畜古法、五行配宠与现代公寓人宠安住讲记</td><td>传统风水文献</td><td><a href="/books/pet-fengshui/">书页</a></td></tr>
+<tr><td>《罗文杰讲颜面格局》</td><td>面部风水学讲记：三停五眼、五行脸型、气色与十二宫（系列规划中）</td><td>传统相学文献</td><td><a href="/books/yanmian-geju/">书页</a></td></tr>
+<tr><td>《罗文杰讲宠物风水学》</td><td>六畜古法、五行配宠与现代公寓人宠安住讲记（系列规划中）</td><td>传统风水文献</td><td><a href="/books/pet-fengshui/">书页</a></td></tr>
 <tr><td>《罗文杰讲风水》</td><td>风水讲记（系列规划中）</td><td>传统风水文献</td><td><a href="/books/fengshui/">书页</a></td></tr>
 <tr><td>《罗文杰讲八字》</td><td>八字命理讲记（系列规划中）</td><td>八字命理文献</td><td><a href="/books/bazi/">书页</a></td></tr>
+<tr><td>《罗文杰讲显化》</td><td>显化讲记：吸引力法则、七脉轮与东方心法（系列规划中）</td><td>传统文化文献</td><td><a href="/books/xianhua/">书页</a></td></tr>
+<tr><td>《罗文杰讲神道教》</td><td>神道教源流讲记（系列规划中）</td><td>日本原始资料</td><td><a href="/books/shinto/">书页</a></td></tr>
 </tbody>
 </table>
 
@@ -63,7 +65,7 @@ html[data-theme="dark"] .id-page th{background:#2C2C2C}
 <h3>《罗文杰讲》主要讲什么？</h3>
 <p>《罗文杰讲》是罗文杰炎灿的东方民俗、典籍考据与文化随笔系列，逐册讲读《高岛易断》《药师经》《萨满》《道德经》等典籍与民俗命题，以文献考据与生活日常的对照为主线。</p>
 <h3>《罗文杰讲》系列有哪些书？</h3>
-<p>已出版：《罗文杰讲高岛易断》（ISBN 9798145755350）、《罗文杰讲药师经》（ISBN 9798145771961）、《罗文杰讲萨满》（ISBN 9798146979243）、《罗文杰讲道德经》（ISBN 9798147029138）；《罗文杰讲颜面格局》《罗文杰讲宠物风水学》《罗文杰讲风水》《罗文杰讲八字》等在系列规划中陆续推出。</p>
+<p>已出版：《罗文杰讲高岛易断》（ISBN 9798145755350）、《罗文杰讲药师经》（ISBN 9798145771961）、《罗文杰讲萨满》（ISBN 9798146979243）、《罗文杰讲道德经》（ISBN 9798147029138）；《罗文杰讲颜面格局》《罗文杰讲宠物风水学》《罗文杰讲风水》《罗文杰讲显化》《罗文杰讲神道教》《罗文杰讲八字》等在系列规划中陆续推出。</p>
 </div>
 
 </div>

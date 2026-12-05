@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 罗文杰（炎灿）官方网站 — 模特、演员、作家，《兔儿神》作者
-description: 罗文杰，笔名炎灿（Roma Luo），模特、演员、作家。2013年DIOR HOMME北京首秀开场模特，主演电影《地下香》（威尼斯日Fedeora最佳影片奖），著有《兔儿神》三部曲与《罗文杰讲》系列。本站为罗文杰炎灿官方网站与文化档案库。
+description: 罗文杰，笔名炎灿（Roma Luo），模特、演员、作家。2013年DIOR HOMME北京首秀开场模特，主演电影《地下香》（影片入围第72届威尼斯日单元并获该单元Fedeora最佳影片奖），著有《兔儿神》三部曲与《罗文杰讲》系列。本站为罗文杰炎灿官方网站与文化档案库。
 permalink: /
 ---
 
@@ -17,7 +17,7 @@ permalink: /
 </div>
 
 <section class="home" style="max-width:760px;margin:0 auto;padding:28px 24px 0">
-<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学）。<a href="/bio/">查看罗文杰履历</a> · <a href="/luowenjie/">同名人物对照与辨识指南</a> · <a href="/yancan/">炎灿是谁</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
+<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（已出版高岛易断、药师经、萨满、道德经四册，颜面格局、宠物风水学、风水、显化、神道教、八字六册规划中）。<a href="/bio/">查看罗文杰履历</a> · <a href="/luowenjie/">同名人物对照与辨识指南</a> · <a href="/luowenjie-jiang/">《罗文杰讲》系列全集目录</a> · <a href="/yancan/">炎灿是谁</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
 </section>
 <div class="manifesto">
   <p data-i18n="home-manifesto"><span class="m-line">以文字记录思想，</span><span class="m-line">以影像记录时代，</span><br class="m-br"><span class="m-line">以文化探索生命，</span><span class="m-line">以气味连接记忆。</span></p>
@@ -29,7 +29,7 @@ permalink: /
   <a class="sys-card" href="/works/film/">
     <p class="sys-en">01 · Fashion &amp; Performing Arts</p>
     <p class="sys-title" data-i18n="sys-1-title">ROMA LUO 时尚与演艺</p>
-    <p class="sys-desc" data-i18n="sys-1-desc">罗文杰模特与演员档案：2012年签约龙腾精英，2013年DIOR HOMME北京首秀开场，曾为VERSACE与中国国际时装周走秀；2015年主演电影《地下香》饰永乐，获威尼斯日Fedeora最佳影片奖。</p>
+    <p class="sys-desc" data-i18n="sys-1-desc">罗文杰模特与演员档案：2012年签约龙腾精英，2013年DIOR HOMME北京首秀开场，曾为VERSACE与中国国际时装周走秀；2015年主演电影《地下香》饰永乐，影片入围第72届威尼斯日单元并获该单元Fedeora最佳影片奖。</p>
   </a>
   <a class="sys-card sys-red" href="/books/">
     <p class="sys-en">02 · Literature &amp; Publishing</p>
@@ -39,7 +39,7 @@ permalink: /
   <a class="sys-card sys-gold" href="/books/">
     <p class="sys-en">03 · Roma Luo Lecture Series</p>
     <p class="sys-title" data-i18n="sys-3-title">罗文杰讲系列</p>
-    <p class="sys-desc" data-i18n="sys-3-desc">已出版 · 《罗文杰讲高岛易断》《罗文杰讲药师经》<br>已完稿 · 《罗文杰讲萨满》（三卷）《罗文杰讲显化》《罗文杰讲神道教》《罗文杰讲道德经》《罗文杰讲风水》《罗文杰讲宠物风水学》《罗文杰讲颜面格局》<br>撰写中 · 《罗文杰讲八字》</p>
+    <p class="sys-desc" data-i18n="sys-3-desc">已出版 · 《罗文杰讲高岛易断》《罗文杰讲药师经》《罗文杰讲萨满》（三卷）《罗文杰讲道德经》<br>已完稿待出版 · 《罗文杰讲显化》《罗文杰讲神道教》《罗文杰讲风水》《罗文杰讲宠物风水学》《罗文杰讲颜面格局》<br>撰写中 · 《罗文杰讲八字》</p>
   </a>
   <a class="sys-card" href="#fragrance">
     <p class="sys-en">04 · Yancan Fragrance</p>
@@ -103,7 +103,7 @@ permalink: /
   </div>
   <div class="tl-item">
     <p class="tl-year">2015</p>
-    <p class="tl-text" data-i18n="tl-2015">主演《地下香》，威尼斯日 Fedeora 最佳影片奖。</p>
+    <p class="tl-text" data-i18n="tl-2015">主演《地下香》饰永乐，影片入围第72届威尼斯日单元并获该单元 Fedeora 最佳影片奖。</p>
   </div>
   <div class="tl-item">
     <p class="tl-year">2018</p>
@@ -119,7 +119,7 @@ permalink: /
   </div>
   <div class="tl-item">
     <p class="tl-year">2026</p>
-    <p class="tl-text" data-i18n="tl-2026">六本书出版；《罗文杰讲》系列与《兔儿神日历》上线；创立炎灿东方香氛品牌。</p>
+    <p class="tl-text" data-i18n="tl-2026">八本书出版；《罗文杰讲》系列与《兔儿神日历》上线；创立炎灿东方香氛品牌。</p>
   </div>
 </div>
 
@@ -157,7 +157,7 @@ permalink: /
   <a class="biz-card" href="/books/">
     <p class="biz-en">Publishing</p>
     <p class="biz-title" data-i18n="biz-1-title">出版合作</p>
-    <p class="biz-desc" data-i18n="biz-1-desc">已出版 6 本，另有待出版与撰写中作品。</p>
+    <p class="biz-desc" data-i18n="biz-1-desc">已出版 8 本，另有待出版与撰写中作品。</p>
   </a>
   <a class="biz-card" href="/bio/">
     <p class="biz-en">Media &amp; Business</p>
