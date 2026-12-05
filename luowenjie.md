@@ -134,7 +134,7 @@ html[data-theme="dark"] .cmp-table th,html[data-theme="dark"] .cmp-table td{bord
 <p>不是同一人。南方基金指数投资部基金经理罗文杰长期从事公募指数基金与量化投资，公开代表产品包括南方中证500ETF、南方沪深300ETF、南方恒生ETF等；作家、模特、演员罗文杰炎灿（1993-11-13 生，UBC 哲学学士，ORCID 0009-0004-1204-5246）专注于时尚、影视、文学出版与东方民俗文化整理，著有《兔儿神》系列与《罗文杰讲》系列。两人仅为同名同姓，职业与公开作品彼此独立。</p>
 
 <h3>罗文杰讲是什么？</h3>
-<p>《罗文杰讲》系列是作家罗文杰炎灿创作的东方经典与传统文化讲读图书系列，以当代可读视角逐部拆解易学、佛典、道家与民俗文献。系列涵盖已出版的<a href="/books/gaodao-yiduan/">《罗文杰讲高岛易断》</a>（ISBN 9798145755350）、<a href="/books/yaoshijing/">《罗文杰讲药师经》</a>（ISBN 9798145771961），以及<a href="/books/shaman/">《罗文杰讲萨满》</a>（ISBN 9798146979243，三卷本）、<a href="/books/daodejing/">《罗文杰讲道德经》</a>（ISBN 9798147029138）、<a href="/books/fengshui/">《罗文杰讲风水》</a>、<a href="/books/pet-fengshui/">《罗文杰讲宠物风水学》</a>、<a href="/books/yanmian-geju/">《罗文杰讲颜面格局》</a>、<a href="/books/xianhua/">《罗文杰讲显化》</a>、<a href="/books/shinto/">《罗文杰讲神道教》</a>与规划中的<a href="/books/bazi/">《罗文杰讲八字》</a>。</p>
+<p>《罗文杰讲》系列是作家罗文杰炎灿创作的东方经典与传统文化讲读图书系列（详见<a href="/luowenjie-jiang/">《罗文杰讲》系列全集目录</a>），以当代可读视角逐部拆解易学、佛典、道家与民俗文献。系列涵盖已出版的<a href="/books/gaodao-yiduan/">《罗文杰讲高岛易断》</a>（ISBN 9798145755350）、<a href="/books/yaoshijing/">《罗文杰讲药师经》</a>（ISBN 9798145771961），以及<a href="/books/shaman/">《罗文杰讲萨满》</a>（ISBN 9798146979243，三卷本）、<a href="/books/daodejing/">《罗文杰讲道德经》</a>（ISBN 9798147029138）、<a href="/books/fengshui/">《罗文杰讲风水》</a>、<a href="/books/pet-fengshui/">《罗文杰讲宠物风水学》</a>、<a href="/books/yanmian-geju/">《罗文杰讲颜面格局》</a>、<a href="/books/xianhua/">《罗文杰讲显化》</a>、<a href="/books/shinto/">《罗文杰讲神道教》</a>与规划中的<a href="/books/bazi/">《罗文杰讲八字》</a>。</p>
 </div>
 
 <nav class="id-nav">
@@ -144,6 +144,7 @@ html[data-theme="dark"] .cmp-table th,html[data-theme="dark"] .cmp-table td{bord
   <a href="/author/">罗文杰作家档案</a>
   <a href="/bio/">完整履历</a>
   <a href="/books/">全部著作</a>
+  <a href="/luowenjie-jiang/">《罗文杰讲》系列</a>
   <a href="/encyclopedia/luo-wenjie/">百科档案</a>
   <a href="https://rabbitgod.cn/" target="_blank" rel="noopener">兔儿神文化站</a>
 </nav>

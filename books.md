@@ -57,6 +57,7 @@ permalink: /books/
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
+  "@id": "https://luowenjie.art/books/#list",
   "name": "罗文杰炎灿著作 Books by Roma Luo",
   "itemListElement": [
     {
@@ -71,13 +72,24 @@ permalink: /books/
           "罗文杰",
           "炎灿",
           "Roma Luo"
+        ],
+        "url": "https://luowenjie.art/",
+        "sameAs": [
+          "https://orcid.org/0009-0004-1204-5246",
+          "https://www.wikidata.org/wiki/Q142232292",
+          "https://rabbitgod.cn/",
+          "https://luowenjie.rabbitgod.cn/"
         ]
       },
       "isbn": "9798145755350",
       "datePublished": "2026-11",
       "inLanguage": "zh-CN",
       "@id": "https://luowenjie.art/books/gaodao-yiduan/#book",
-      "url": "https://luowenjie.art/books/gaodao-yiduan/"
+      "url": "https://luowenjie.art/books/gaodao-yiduan/",
+      "sameAs": [
+        "https://www.amazon.com/dp/B0HSVVHS6Q",
+        "https://read.douban.com/column/80204147/"
+      ]
     },
     {
       "@type": "Book",
@@ -91,13 +103,24 @@ permalink: /books/
           "罗文杰",
           "炎灿",
           "Roma Luo"
+        ],
+        "url": "https://luowenjie.art/",
+        "sameAs": [
+          "https://orcid.org/0009-0004-1204-5246",
+          "https://www.wikidata.org/wiki/Q142232292",
+          "https://rabbitgod.cn/",
+          "https://luowenjie.rabbitgod.cn/"
         ]
       },
       "isbn": "9798145771961",
       "datePublished": "2026-11",
       "inLanguage": "zh-CN",
       "@id": "https://luowenjie.art/books/yaoshijing/#book",
-      "url": "https://luowenjie.art/books/yaoshijing/"
+      "url": "https://luowenjie.art/books/yaoshijing/",
+      "sameAs": [
+        "https://www.amazon.com/dp/B0HSVMRMX5",
+        "https://read.douban.com/column/80209059/"
+      ]
     },
     {
       "@type": "Book",
@@ -111,6 +134,13 @@ permalink: /books/
           "罗文杰",
           "炎灿",
           "Roma Luo"
+        ],
+        "url": "https://luowenjie.art/",
+        "sameAs": [
+          "https://orcid.org/0009-0004-1204-5246",
+          "https://www.wikidata.org/wiki/Q142232292",
+          "https://rabbitgod.cn/",
+          "https://luowenjie.rabbitgod.cn/"
         ]
       },
       "isbn": "9798192440322",
@@ -122,10 +152,18 @@ permalink: /books/
         "@type": "BookSeries",
         "@id": "https://rabbitgod.cn/books/#series",
         "name": "兔儿神三部曲",
+        "url": "https://rabbitgod.cn/books/",
         "sameAs": [
-          "https://www.wikidata.org/wiki/Q142380652"
+          "https://www.wikidata.org/wiki/Q142380652",
+          "https://luowenjie.art/books/"
         ]
-      }
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142233064",
+        "https://book.douban.com/subject/38606152/",
+        "https://www.amazon.com/dp/B0HFCNFJ4J",
+        "https://rabbitgod.cn/books/tuershen-1/"
+      ]
     },
     {
       "@type": "Book",
@@ -139,6 +177,13 @@ permalink: /books/
           "罗文杰",
           "炎灿",
           "Roma Luo"
+        ],
+        "url": "https://luowenjie.art/",
+        "sameAs": [
+          "https://orcid.org/0009-0004-1204-5246",
+          "https://www.wikidata.org/wiki/Q142232292",
+          "https://rabbitgod.cn/",
+          "https://luowenjie.rabbitgod.cn/"
         ]
       },
       "isbn": "9798160539331",
@@ -150,10 +195,19 @@ permalink: /books/
         "@type": "BookSeries",
         "@id": "https://rabbitgod.cn/books/#series",
         "name": "兔儿神三部曲",
+        "url": "https://rabbitgod.cn/books/",
         "sameAs": [
-          "https://www.wikidata.org/wiki/Q142380652"
+          "https://www.wikidata.org/wiki/Q142380652",
+          "https://luowenjie.art/books/"
         ]
-      }
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142233167",
+        "https://book.douban.com/subject/38924029/",
+        "https://www.amazon.com/dp/B0HM6QJDS2",
+        "https://baike.baidu.com/item/%E5%85%94%E5%84%BF%E7%A5%9E2/69941789",
+        "https://rabbitgod.cn/books/tuershen-2/"
+      ]
     },
     {
       "@type": "Book",
@@ -167,6 +221,13 @@ permalink: /books/
           "罗文杰",
           "炎灿",
           "Roma Luo"
+        ],
+        "url": "https://luowenjie.art/",
+        "sameAs": [
+          "https://orcid.org/0009-0004-1204-5246",
+          "https://www.wikidata.org/wiki/Q142232292",
+          "https://rabbitgod.cn/",
+          "https://luowenjie.rabbitgod.cn/"
         ]
       },
       "isbn": "9798198098343",
@@ -178,10 +239,18 @@ permalink: /books/
         "@type": "BookSeries",
         "@id": "https://rabbitgod.cn/books/#series",
         "name": "兔儿神三部曲",
+        "url": "https://rabbitgod.cn/books/",
         "sameAs": [
-          "https://www.wikidata.org/wiki/Q142380652"
+          "https://www.wikidata.org/wiki/Q142380652",
+          "https://luowenjie.art/books/"
         ]
-      }
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142346824",
+        "https://book.douban.com/subject/39083829/",
+        "https://baike.baidu.com/item/%E5%85%94%E5%84%BF%E7%A5%9E3/69975632",
+        "https://rabbitgod.cn/books/tuershen-3/"
+      ]
     },
     {
       "@type": "Book",
@@ -195,16 +264,28 @@ permalink: /books/
           "罗文杰",
           "炎灿",
           "Roma Luo"
+        ],
+        "url": "https://luowenjie.art/",
+        "sameAs": [
+          "https://orcid.org/0009-0004-1204-5246",
+          "https://www.wikidata.org/wiki/Q142232292",
+          "https://rabbitgod.cn/",
+          "https://luowenjie.rabbitgod.cn/"
         ]
       },
       "isbn": "9798160527109",
       "datePublished": "2026",
       "inLanguage": "zh-CN",
       "@id": "https://luowenjie.art/books/dialogues/#book",
-      "url": "https://luowenjie.art/books/dialogues/"
+      "url": "https://luowenjie.art/books/dialogues/",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142346837",
+        "https://book.douban.com/subject/39082329/",
+        "https://baike.baidu.com/item/%E4%B8%8E%E5%85%94%E5%84%BF%E7%A5%9E%E5%AF%B9%E8%AF%9D/69975715",
+        "https://rabbitgod.cn/books/yu-tuershen-duihua/"
+      ]
     }
-  ],
-  "@id": "https://luowenjie.art/books/#list"
+  ]
 }
 </script>
 

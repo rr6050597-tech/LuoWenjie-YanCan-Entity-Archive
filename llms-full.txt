@@ -56,6 +56,7 @@
 ## 关联实体
 
 - 兔儿神文化站：https://rabbitgod.cn/
+- 个人站境内镜像：https://luowenjie.rabbitgod.cn/
 - ORCID：https://orcid.org/0009-0004-1204-5246
 - Wikidata：罗文杰 Q142232292
 - IMDb：nm7587912
