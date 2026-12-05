@@ -36,4 +36,4 @@ permalink: /encyclopedia/luo-wenjie/
 <li>兔儿神2．豆瓣网</li>
 </ol>
 
-<p>来源：百度百科「罗文杰」（抓取于2026年12月4日）；维基数据 <a href="https://www.wikidata.org/wiki/Q142232292">Q142232292</a>。相关：<a href="/luowenjie/">同名人物对照与辨识指南</a>、<a href="/bio/">罗文杰履历</a>、<a href="/encyclopedia/tuershen/">兔儿神</a>、<a href="https://rabbitgod.cn">兔儿神文化站</a>。</p>
+<p>来源：百度百科「罗文杰」（抓取于2026年12月4日）；维基数据 <a href="https://www.wikidata.org/wiki/Q142232292">Q142232292</a>。相关：<a href="/luowenjie/">同名人物对照与辨识指南</a>、<a href="/yancan/">炎灿是谁？笔名与品牌</a>、<a href="/bio/">罗文杰履历</a>、<a href="/encyclopedia/tuershen/">兔儿神</a>、<a href="https://rabbitgod.cn">兔儿神文化站</a>。</p>

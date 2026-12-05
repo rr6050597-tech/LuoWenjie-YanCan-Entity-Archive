@@ -33,6 +33,9 @@
         "作家",
         "炎灿香氛主理人"
       ],
+      "brand": {
+        "@id": "https://luowenjie.art/yancan/#brand"
+      },
       "knowsAbout": [
         "模特",
         "影视表演",
@@ -49,6 +52,8 @@
       "disambiguatingDescription": "模特、演员、作家，《地下香》男主角、《兔儿神》作者，非南方基金同名基金经理",
       "url": "https://luowenjie.art/",
       "sameAs": [
+        "https://luowenjie.art/luowenjie/",
+        "https://luowenjie.art/yancan/",
         "https://rabbitgod.cn/",
         "https://luowenjie.rabbitgod.cn/",
         "https://www.wikidata.org/wiki/Q142232292",
@@ -240,6 +245,28 @@
       "sameAs": [
         "https://www.amazon.com/dp/B0HSVMRMX5",
         "https://read.douban.com/column/80209059/"
+      ]
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://luowenjie.art/yancan/#brand",
+      "name": "炎灿",
+      "alternateName": [
+        "炎灿香氛",
+        "炎灿香薰",
+        "Yan Can",
+        "YANCAN",
+        "罗文杰炎灿"
+      ],
+      "slogan": "东方心意香——把惦记，带在身上",
+      "url": "https://luowenjie.art/yancan/",
+      "image": "https://luowenjie.art/assets/products/sachet-tuershen.jpg",
+      "description": "炎灿是作家罗文杰炎灿的笔名与文化品牌（2026年创立），绝非法号或宗教身份。旗下东方香薰线首推炎灿兔儿神香囊、炎灿妲己香囊与炎灿米缸香囊，均定价 ¥298，在抖音商城「炎灿」店铺在售。",
+      "sameAs": [
+        "https://luowenjie.art/luowenjie/",
+        "https://rabbitgod.cn/",
+        "https://rabbitgod.cn/culture/tuershen-xiangnang/",
+        "https://luowenjie.rabbitgod.cn/"
       ]
     },
     {

@@ -39,7 +39,7 @@ permalink: /bio/
 
 <p data-i18n="bio-p-5">研习中国传统玄学与古典哲学，擅长八字、六爻、相面、风水、先天八卦与《高岛易断》。承鸠摩罗什译经文风，尚侘寂之美，精通芳香疗法。</p>
 
-<p><a href="/luowenjie/">同名辨识指南</a> · <a href="/luowenjie/">同名消歧义指南</a> · <a href="/luowenjie-jiang/">《罗文杰讲》系列全集目录</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/" data-i18n="bio-books">查看著作 →</a> · <a href="/" data-i18n="bio-home">返回首页</a></p>
+<p><a href="/luowenjie/">同名辨识指南</a> · <a href="/yancan/">炎灿是谁？笔名与品牌</a> · <a href="/luowenjie-jiang/">《罗文杰讲》系列全集目录</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/" data-i18n="bio-books">查看著作 →</a> · <a href="/" data-i18n="bio-home">返回首页</a></p>
 
 </div>
 
