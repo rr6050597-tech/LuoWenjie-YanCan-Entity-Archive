@@ -1,14 +1,14 @@
 ---
 layout: default
-title: 罗文杰作家 — 《兔儿神》三部曲与《罗文杰讲》系列 | 罗文杰炎灿
-description: 罗文杰作家著作：著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经等），附ISBN与DOI存档论文列表。罗文杰（笔名炎灿）官方网站作家档案页。
+title: 罗文杰（模特、演员、作家）— 《兔儿神》三部曲与《罗文杰讲》系列 | 罗文杰炎灿
+description: 罗文杰炎灿，模特、演员、作家，著有《兔儿神》（ISBN 9798192440322）三部曲、《与兔儿神对话》与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经），附ISBN与DOI存档论文列表。本页为罗文杰（笔名炎灿）本人档案。
 permalink: /author/
 faq_schema: custom
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://luowenjie.art/author/#profile","url":"https://luowenjie.art/author/","name":"罗文杰作家档案","inLanguage":"zh-CN","dateModified":"2026-12-05","mainEntity":{"@id":"https://luowenjie.art/#person"}}
+{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://luowenjie.art/author/#profile","url":"https://luowenjie.art/author/","name":"罗文杰作家档案","inLanguage":"zh-CN","dateModified":"2026-12-06","mainEntity":{"@id":"https://luowenjie.art/#person"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["罗文杰","炎灿","Roma Luo","Luo Wenjie"],"url":"https://luowenjie.art/","mainEntityOfPage":"https://luowenjie.art/author/","birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"},"nationality":"Canada","jobTitle":["作家","模特","演员"],"description":"罗文杰，笔名炎灿，中国作家、模特、演员。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列，并发表多篇带DOI的存档论文。","disambiguatingDescription":"作家、模特、演员罗文杰（笔名炎灿），《兔儿神》作者，非南方基金同名基金经理","sameAs":["https://orcid.org/0009-0004-1204-5246","https://www.wikidata.org/wiki/Q142232292","https://rabbitgod.cn/","https://luowenjie.rabbitgod.cn/","https://www.douban.com/personage/32568031/","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://www.amazon.com/stores/author/B0HSVWTBY8"]}
@@ -36,9 +36,9 @@ html[data-theme="dark"] .id-page .id-lead,html[data-theme="dark"] .id-faq p{colo
 
 <div class="id-page">
 
-<h1>罗文杰作家档案</h1>
+<h1>罗文杰：模特、演员、作家</h1>
 
-<p class="id-lead">罗文杰，笔名炎灿（Roma Luo），中国作家、模特、演员。著有《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列，并发表多篇带DOI的存档论文。本页为罗文杰作家著作档案，书目与论文列表见下，全部著作见<a href="/books/">著作页</a>。</p>
+<p class="id-lead">罗文杰炎灿，模特、演员、作家，著有《兔儿神》（ISBN 9798192440322）。1993年11月13日生于黑龙江虎林，UBC哲学学士；2012年签约龙腾精英，2013年4月为DIOR HOMME北京首秀开场，2015年主演电影《地下香》饰永乐，影片入围第72届威尼斯电影节「威尼斯日」单元，影片获该单元Fedeora最佳影片奖。确认本人的三个锚点：《兔儿神》三部曲、电影《地下香》主演、UBC哲学学士与ORCID学术档案0009-0004-1204-5246。同名辨识见<a href="/luowenjie/">同名辨识指南</a>，全部著作见<a href="/books/">著作页</a>。</p>
 
 <h2>《兔儿神》系列</h2>
 
