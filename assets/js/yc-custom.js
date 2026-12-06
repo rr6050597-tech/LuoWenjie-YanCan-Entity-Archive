@@ -1275,3 +1275,23 @@ function ycOnReady(fn){if(document.readyState==='loading'){document.addEventList
     initSiteWideMotion(reduced);
   });
 })();
+
+/* 图片防保存（Roma 2026-12-07）：右键/拖拽拦截 + 画廊遮罩 + 放大点击转发；二维码图豁免 */
+(function(){
+  function isQr(t){return t&&t.tagName==='IMG'&&(t.getAttribute('src')||'').indexOf('qr')!==-1;}
+  function init(){
+    document.querySelectorAll('img').forEach(function(im){ if(!isQr(im)) im.draggable=false; });
+    document.querySelectorAll('.gallery-grid img').forEach(function(im){
+      if(im.parentNode.classList&&im.parentNode.classList.contains('rg-shield'))return;
+      var s=document.createElement('span');s.className='rg-shield';
+      im.parentNode.insertBefore(s,im);s.appendChild(im);
+      s.addEventListener('click',function(e){if(e.target===s)im.click();});
+    });
+    document.querySelectorAll('.book-cover-viewport').forEach(function(v){
+      v.addEventListener('click',function(e){if(e.target===v){var im=v.querySelector('img');if(im)im.click();}});
+    });
+  }
+  document.addEventListener('contextmenu',function(e){var t=e.target;if(!t||!t.closest||isQr(t))return;if(t.closest('img,.rg-shield,.book-card-cover,.book-cover-viewport,.hero-full,.bio-portrait-wrap'))e.preventDefault();});
+  document.addEventListener('dragstart',function(e){var t=e.target;if(!t||isQr(t))return;if(t.tagName==='IMG'||(t.closest&&t.closest('.rg-shield,.book-card-cover')))e.preventDefault();});
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();

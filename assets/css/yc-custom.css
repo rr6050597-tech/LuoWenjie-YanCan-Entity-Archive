@@ -546,3 +546,23 @@ footer.site-footer.yc-footer-prep.yc-footer-in{opacity:1;transform:translate3d(0
 .yc-bw-list .yc-cover-en{display:none}
 html[data-yc-lang="en"] .yc-bw-list .yc-cover-en{display:block}
 html[data-yc-lang="en"] .yc-bw-list .yc-cover-zh{display:none}
+
+/* ── 图片防保存（Roma 2026-12-07 令）：长按/右键不直接保存站内图片 ──
+   图片本体禁 touch-callout/拖拽；书封面、详情封面、作者照、画廊加透明遮罩层，
+   长按与右键命中遮罩而非 img 本体。遮罩不隐藏 img，爬虫索引与 alt 不受影响。
+   微信二维码图豁免：保留长按识别/保存，保转化。 */
+img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+img[src*="qr"]{-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto;-webkit-user-drag:auto}
+.rg-shield{position:relative;display:block;-webkit-touch-callout:none}
+.rg-shield::after{content:"";position:absolute;inset:0;z-index:4;border-radius:inherit;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+/* 书封面已有书脊渐变遮罩：改为可命中，成为防保存遮罩（点击仍冒泡至链接） */
+.book-card-cover{-webkit-touch-callout:none}
+.book-card-cover::after{pointer-events:auto;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+/* 书籍详情大封面：遮罩防保存，点击由 JS 转发至图片放大 */
+.book-cover-viewport{position:relative;-webkit-touch-callout:none}
+.book-cover-viewport::after{content:"";position:absolute;inset:0;z-index:4;cursor:zoom-in;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+/* 作者照与首页主图 */
+.bio-portrait-wrap{position:relative;-webkit-touch-callout:none}
+.bio-portrait-wrap::after{content:"";position:absolute;inset:0;z-index:4;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.hero-full{-webkit-touch-callout:none}
+.hero-full .hero-veil{-webkit-touch-callout:none}
