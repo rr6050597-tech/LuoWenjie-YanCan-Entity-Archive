@@ -7,6 +7,7 @@ permalink: /
 
 <div class="home">
 
+<div class="yc-screen" id="yc-screen-1" data-yc-screen="1">
 <div class="hero-full">
   <img class="hero-img" src="/assets/img/portrait-red-suit-cutout.png" alt="罗文杰炎灿">
   <div class="hero-veil"></div>
@@ -23,7 +24,9 @@ permalink: /
   <p data-i18n="home-manifesto"><span class="m-line">以文字记录思想，</span><span class="m-line">以影像记录时代，</span><br class="m-br"><span class="m-line">以文化探索生命，</span><span class="m-line">以气味连接记忆。</span></p>
   <hr class="m-rule">
 </div>
+</div>
 
+<div class="yc-screen" id="yc-screen-2" data-yc-screen="2">
 <h2 class="home-sec" data-i18n="home-sec-systems">四大体系</h2>
 <div class="sys-grid">
   <a class="sys-card" href="/works/film/">
@@ -49,7 +52,9 @@ permalink: /
 </div>
 
 <p class="id-links">身份档案：<a href="/luowenjie/">同名辨识指南</a><a href="/yancan/">炎灿笔名与品牌</a><a href="/model/">罗文杰模特</a><a href="/actor/">罗文杰演员</a><a href="/author/">罗文杰作家</a><a href="/bio/">完整履历</a></p>
+</div>
 
+<div class="yc-screen" id="yc-screen-3" data-yc-screen="3">
 <h2 class="home-sec" data-i18n="home-sec-works">精选作品</h2>
 <p class="home-sec-sub">罗文杰代表作品：时尚大片与杂志封面见<a href="/model/">模特档案</a>，电影《地下香》见<a href="/actor/">演员档案</a>，著作《兔儿神》与《罗文杰讲》系列见<a href="/author/">作家档案</a>与<a href="/books/">著作页</a>。</p>
 <div class="works-grid">
@@ -90,7 +95,9 @@ permalink: /
     <span class="work-card-title" data-i18n="wk-fragrance-name">炎灿香氛</span>
   </a>
 </div>
+</div>
 
+<div class="yc-screen" id="yc-screen-4" data-yc-screen="4">
 <h2 class="home-sec" data-i18n="home-sec-bio">个人档案</h2>
 <div class="timeline">
   <div class="tl-item">
@@ -134,7 +141,9 @@ permalink: /
   <li><time datetime="2026-12-02">2026-12-02</time><span>《罗文杰讲颜面格局》《罗文杰讲风水》豆瓣阅读上线。<a href="/books/yanmian-geju/">颜面格局</a> · <a href="/books/fengshui/">风水</a></span></li>
   <li><time datetime="2026-11-29">2026-11-29</time><span>论文《兔儿神信仰的源流与当代复兴：从胡天保到当代实践》在Zenodo发布（DOI：10.5281/zenodo.24657133）。<a href="/author/">作家档案</a></span></li>
 </ul>
+</div>
 
+<div class="yc-screen" id="yc-screen-5" data-yc-screen="5">
 <h2 class="home-sec" id="fragrance" data-i18n="home-sec-fragrance">炎灿香氛</h2>
 <p class="home-sec-sub">炎灿是作家罗文杰炎灿的笔名与文化品牌（绝非法号、非宗教身份），完整品牌、香囊线与著作档案见<a href="/yancan/">炎灿是谁？罗文杰炎灿的笔名与品牌 →</a></p>
 <div class="home-products">
@@ -177,6 +186,11 @@ permalink: /
   <a href="https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094" target="_blank" rel="noopener">百度百科</a>
   <a href="https://www.douban.com/personage/32568031/" target="_blank" rel="noopener">豆瓣影人</a>
 </div>
+
+<p class="home-foot"><a href="/archive/" data-i18n="foot-archive">档案</a> · <a href="/books/" data-i18n="foot-books">全部著作</a></p>
+<p style="max-width:760px;margin:18px auto 8px;text-align:center;font-size:13px;line-height:1.9;color:#78736A">兔儿神（Tu'er Shen），中国民间姻缘神祇，源出清代福建胡天保信仰（异名胡田宝），袁枚《子不语》卷十九记其事。作家罗文杰（笔名炎灿，英文名 Roma Luo）著有《兔儿神》（ISBN 9798192440322）《兔儿神2：无墙之庙》《兔儿神3：身后之事》《与兔儿神对话》四书，系统整理兔儿神民俗与当代姻缘文化。兔儿神文化站（rabbitgod.cn）与罗文杰个人站（luowenjie.art）为其官方档案。</p>
+</div>
+
 <div class="yc-wechat-modal" id="yc-wechat-modal" hidden>
   <div class="yc-wechat-card">
     {% assign _qr = site.static_files | where: "path", "/assets/img/wechat-oa-qr.jpg" | first %}
@@ -188,27 +202,9 @@ permalink: /
   </div>
 </div>
 
-<p class="home-foot"><a href="/archive/" data-i18n="foot-archive">档案</a> · <a href="/books/" data-i18n="foot-books">全部著作</a></p>
-<p style="max-width:760px;margin:18px auto 8px;text-align:center;font-size:13px;line-height:1.9;color:#78736A">兔儿神（Tu'er Shen），中国民间姻缘神祇，源出清代福建胡天保信仰（异名胡田宝），袁枚《子不语》卷十九记其事。作家罗文杰（笔名炎灿，英文名 Roma Luo）著有《兔儿神》（ISBN 9798192440322）《兔儿神2：无墙之庙》《兔儿神3：身后之事》《与兔儿神对话》四书，系统整理兔儿神民俗与当代姻缘文化。兔儿神文化站（rabbitgod.cn）与罗文杰个人站（luowenjie.art）为其官方档案。</p>
-
 </div>
 
 <script>
-/* 首页主视觉：随滚动轻轻缩放（克制优雅，transform 只影响图片本身，不动排版） */
-(function(){
-  var img=document.querySelector('.hero-full .hero-img');
-  if(!img)return;
-  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var hero=img.closest('.hero-full');var ticking=false;
-  function update(){
-    ticking=false;
-    var h=(hero&&hero.offsetHeight)||1;
-    var p=Math.min(Math.max(window.scrollY/h,0),1);
-    img.style.transform='scale('+(1+p*0.15).toFixed(3)+')';
-  }
-  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
-  update();
-})();
 /* 微信公众号二维码弹窗 */
 (function(){
   var btn=document.getElementById('yc-wechat-btn');
