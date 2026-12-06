@@ -36,15 +36,23 @@ permalink: /books/
 
 <h1 data-i18n="books-h1">著作</h1>
 
-<p>罗文杰（笔名炎灿，英文名 Roma Luo）著有兔儿神四书：《兔儿神》（ISBN 9798192440322）、《兔儿神2：无墙之庙》（ISBN 9798160539331）、《兔儿神3：身后之事》（ISBN 9798198098343）与《与兔儿神对话》（ISBN 9798160527109），前三部为兔儿神三部曲。</p>
+<p>罗文杰（笔名炎灿，英文名 Roma Luo）著有兔儿神四书：《兔儿神》（ISBN 9798192440322）、《兔儿神2：无墙之庙》（ISBN 9798160539331）、《兔儿神3：身后之事》（ISBN 9798198098343）与《与兔儿神对话》（ISBN 9798160527109），前三部为兔儿神三部曲；另有「罗文杰讲」系列已出版四部：《罗文杰讲高岛易断》（ISBN 9798145755350）、《罗文杰讲药师经》（ISBN 9798145771961）、《罗文杰讲萨满》（ISBN 9798146979243）、《罗文杰讲道德经》（ISBN 9798147029138）。</p>
 
 <div class="yc-search">
   <input id="yc-search-input" type="search" placeholder="搜书名、ISBN、问题…" data-i18n-ph="books-search-ph" aria-label="站内搜索" autocomplete="off">
   <ul id="yc-search-results" class="yc-search-results"></ul>
 </div>
 
+<h2>已出版</h2>
+
+<div class="yc-bw-list">
+{% assign _pub = site.data.books | where: "status", "published" %}{% for book in _pub %}{% include book-card-wide.html book=book %}{% endfor %}
+</div>
+
+<h2>完稿与筹备</h2>
+
 <div class="books-grid">
-{% for book in site.data.books %}{% include book-card.html book=book %}{% endfor %}
+{% assign _rest = site.data.books | where_exp: "b", "b.status != 'published'" %}{% for book in _rest %}{% include book-card.html book=book %}{% endfor %}
 </div>
 
 <p>兔儿神四书在<a href="https://rabbitgod.cn/books/">兔儿神文化站</a>另设书页（在线试读与预售登记），与本站书目互链；实体档案见<a href="/encyclopedia/">百科档案</a>（<a href="/encyclopedia/tuershen/">兔儿神</a> · <a href="/encyclopedia/hutianbao/">胡田宝</a> · <a href="/encyclopedia/luo-wenjie/">罗文杰</a>）。</p>
@@ -284,6 +292,28 @@ permalink: /books/
         "https://baike.baidu.com/item/%E4%B8%8E%E5%85%94%E5%84%BF%E7%A5%9E%E5%AF%B9%E8%AF%9D/69975715",
         "https://rabbitgod.cn/books/yu-tuershen-duihua/"
       ]
+    },
+    {
+      "@type": "Book",
+      "position": 7,
+      "name": "罗文杰讲道德经",
+      "author": { "@type": "Person", "@id": "https://luowenjie.art/#person", "name": "罗文杰炎灿", "alternateName": ["罗文杰", "炎灿", "Roma Luo"], "url": "https://luowenjie.art/" },
+      "isbn": "9798147029138",
+      "datePublished": "2026-11",
+      "inLanguage": "zh-CN",
+      "@id": "https://luowenjie.art/books/daodejing/#book",
+      "url": "https://luowenjie.art/books/daodejing/"
+    },
+    {
+      "@type": "Book",
+      "position": 8,
+      "name": "罗文杰讲萨满",
+      "author": { "@type": "Person", "@id": "https://luowenjie.art/#person", "name": "罗文杰炎灿", "alternateName": ["罗文杰", "炎灿", "Roma Luo"], "url": "https://luowenjie.art/" },
+      "isbn": "9798146979243",
+      "datePublished": "2026-11",
+      "inLanguage": "zh-CN",
+      "@id": "https://luowenjie.art/books/shaman/#book",
+      "url": "https://luowenjie.art/books/shaman/"
     }
   ]
 }

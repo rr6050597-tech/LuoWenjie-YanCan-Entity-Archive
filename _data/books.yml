@@ -88,11 +88,11 @@
   title_ja: "《羅文傑講道徳経》"
   title_es: "Roma Luo sobre el Daodejing"
   en_title: null
-  status: manuscript
-  status_label: 已完稿，待出版
-  isbn: null
-  published: null
-  desc: 马王堆帛书底本精选四十章活解与亲历手记。卷首四篇，六卷二十三章，附对照表。站内仅提供前 25% 试读，全文将于出版后开放购买。
+  status: published
+  status_label: 已出版
+  isbn: "9798147029138"
+  published: 2026年11月
+  desc: 马王堆帛书底本精选四十章活解与亲历手记。卷首四篇，六卷二十三章，附对照表。站内仅提供前 25% 试读，全文请购买。
   author_note: null
   cover: /assets/covers/daodejing.jpg
   read_zh:
@@ -132,11 +132,11 @@
   title_ja: "《羅文傑講薩満（世界篇）》"
   title_es: "Roma Luo sobre el chamanismo: el mundo"
   en_title: null
-  status: manuscript
-  status_label: 已完稿，待出版
-  isbn: null
-  published: null
-  desc: 《罗文杰讲萨满》三卷本之一：上册，世界角度。站内仅提供前 25% 试读，全文将于出版后开放购买。
+  status: published
+  status_label: 已出版（三卷合集）
+  isbn: "9798146979243"
+  published: 2026年11月
+  desc: 《罗文杰讲萨满》三卷本之一：上册，世界角度。三卷合集已出版。站内仅提供前 25% 试读，全文请购买。
   author_note: null
   cover: /assets/covers/shaman-world.jpg
   read_zh:
@@ -153,11 +153,11 @@
   title_ja: "《羅文傑講薩満（中國篇）》"
   title_es: "Roma Luo sobre el chamanismo: China"
   en_title: null
-  status: manuscript
-  status_label: 已完稿，待出版
-  isbn: null
-  published: null
-  desc: 《罗文杰讲萨满》三卷本之一：中册，中国角度。站内仅提供前 25% 试读，全文将于出版后开放购买。
+  status: published
+  status_label: 已出版（三卷合集）
+  isbn: "9798146979243"
+  published: 2026年11月
+  desc: 《罗文杰讲萨满》三卷本之一：中册，中国角度。三卷合集已出版。站内仅提供前 25% 试读，全文请购买。
   author_note: null
   cover: /assets/covers/shaman-china.jpg
   read_zh:
@@ -174,11 +174,11 @@
   title_ja: "《羅文傑講薩満（宗教篇）》"
   title_es: "Roma Luo sobre el chamanismo: la religión"
   en_title: null
-  status: manuscript
-  status_label: 已完稿，待出版
-  isbn: null
-  published: null
-  desc: 《罗文杰讲萨满》三卷本之一：下册，与宗教的渊源。站内仅提供前 25% 试读，全文将于出版后开放购买。
+  status: published
+  status_label: 已出版（三卷合集）
+  isbn: "9798146979243"
+  published: 2026年11月
+  desc: 《罗文杰讲萨满》三卷本之一：下册，与宗教的渊源。三卷合集已出版。站内仅提供前 25% 试读，全文请购买。
   author_note: null
   cover: /assets/covers/shaman-religion.jpg
   read_zh:

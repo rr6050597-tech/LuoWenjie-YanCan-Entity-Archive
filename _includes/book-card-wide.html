@@ -1,0 +1,33 @@
+{% if include.book %}
+{% comment %} 书籍大卡（与兔儿神文化站同款质感）：左立体书影封面，右衬线书名+英文副题+简介+ISBN，金色试读链接+亚马逊购书。封面语言切换逻辑与 book-card.html 一致 {% endcomment %}
+{% assign _zh = nil %}{% assign _en = nil %}
+{% if include.book.cover_zh %}{% assign _zh = include.book.cover_zh %}{% elsif include.book.cover %}{% assign _zh = include.book.cover %}{% endif %}
+{% if include.book.cover_en %}{% assign _en = include.book.cover_en %}{% endif %}
+{% assign _zhf = nil %}{% assign _enf = nil %}
+{% if _zh %}{% assign _zhf = site.static_files | where: "path", _zh | first %}{% endif %}
+{% if _en %}{% assign _enf = site.static_files | where: "path", _en | first %}{% endif %}
+{% assign _amz = nil %}
+{% if include.book.platforms %}{% for _p in include.book.platforms %}{% if _p.url contains "amazon.com" and _amz == nil %}{% assign _amz = _p %}{% endif %}{% endfor %}{% endif %}
+<article class="yc-bw">
+  <a class="yc-bw-cover" href="/books/{{ include.book.slug }}/" aria-label="查看{{ include.book.title }}详情与试读">
+    <span class="book-card-cover">
+    {% if _zhf or _enf %}
+      {% if _zhf and _enf %}<img class="book-card-img yc-cover-zh" src="{{ _zh }}" alt="{{ include.book.title }} 封面" loading="lazy" decoding="async">
+      <img class="book-card-img yc-cover-en" src="{{ _en }}" alt="{{ include.book.title }} 封面" loading="lazy" decoding="async">
+      {% elsif _zhf %}<img class="book-card-img" src="{{ _zh }}" alt="{{ include.book.title }} 封面" loading="lazy" decoding="async">
+      {% else %}<img class="book-card-img" src="{{ _en }}" alt="{{ include.book.title }} 封面" loading="lazy" decoding="async">{% endif %}
+    {% else %}<span class="book-card-ph" data-book-title data-title-en="{{ include.book.title_en | escape }}" data-title-ja="{{ include.book.title_ja | escape }}" data-title-es="{{ include.book.title_es | escape }}">{{ include.book.title }}</span>{% endif %}
+    </span>
+  </a>
+  <div class="yc-bw-body">
+    <h3 class="yc-bw-title"><a href="/books/{{ include.book.slug }}/" data-book-title data-title-en="{{ include.book.title_en | escape }}" data-title-ja="{{ include.book.title_ja | escape }}" data-title-es="{{ include.book.title_es | escape }}">{{ include.book.title }}</a></h3>
+    {% if include.book.en_title %}<p class="yc-bw-sub">{{ include.book.en_title }}</p>{% elsif include.book.title_en %}<p class="yc-bw-sub">{{ include.book.title_en }}</p>{% endif %}
+    {% if include.book.desc %}<p class="yc-bw-desc">{{ include.book.desc }}</p>{% endif %}
+    {% if include.book.isbn %}<p class="yc-bw-isbn">ISBN {{ include.book.isbn }}</p>{% endif %}
+  </div>
+  <div class="yc-bw-actions">
+    <a class="yc-bw-read" href="/books/{{ include.book.slug }}/">在线试读前部 →</a>
+    {% if _amz %}<a class="yc-bw-buy" href="{{ _amz.url }}" target="_blank" rel="noopener noreferrer">前往合作平台购书</a>{% endif %}
+  </div>
+</article>
+{% endif %}
