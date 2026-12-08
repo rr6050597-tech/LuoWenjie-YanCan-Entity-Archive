@@ -10,9 +10,7 @@
         "炎灿",
         "Luo Wenjie",
         "Yan Can",
-        "Roma Luo"
-      ],
-      "birthDate": "1993-11-13",
+        "Roma Luo", "luowenjie", "romaluo"], "identifier": [{"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0004-1204-5246", "url": "https://orcid.org/0009-0004-1204-5246"}, {"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q142232292", "url": "https://www.wikidata.org/wiki/Q142232292"}], "birthDate": "1993-11-13",
       "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "University of British Columbia",
