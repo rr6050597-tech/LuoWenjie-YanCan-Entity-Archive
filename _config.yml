@@ -124,4 +124,4 @@ rl_nav:
     - { code: ja, label: 日本語 }
     - { code: es, label: ES }
 # SEO: 验证文件与草稿/试读静态页不进 sitemap（文件本身保留可访问）
-defaults: [{scope: {path: "ByteDanceVerify.html"}, values: {sitemap: false}}, {scope: {path: "baidu_verify_codeva-SqUbkKK3KT.html"}, values: {sitemap: false}}, {scope: {path: "google9d1b0e1e5f2c9e0a.html"}, values: {sitemap: false}}, {scope: {path: "assets/books/bazi"}, values: {sitemap: false}}, {scope: {path: "assets/books/literary"}, values: {sitemap: false}}]
+defaults: [{scope: {path: "ByteDanceVerify.html"}, values: {sitemap: false}}, {scope: {path: "baidu_verify_codeva-SqUbkKK3KT.html"}, values: {sitemap: false}}, {scope: {path: "google9d1b0e1e5f2c9e0a.html"}, values: {sitemap: false}}, {scope: {path: "assets/books/bazi"}, values: {sitemap: false}}, {scope: {path: "assets/books/literary"}, values: {sitemap: false}}, {scope: {path: "google0dfbc7671caadb62.html"}, values: {sitemap: false}}, {scope: {path: "google9feb4e029043ee54.html"}, values: {sitemap: false}}, {scope: {path: "literary_works"}, values: {sitemap: false}}]
