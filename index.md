@@ -121,8 +121,8 @@ permalink: /
     <p class="tl-text" data-i18n="tl-2022">创立甜蜜天津智能科技有限公司。</p>
   </div>
   <div class="tl-item">
-    <p class="tl-year">2024</p>
-    <p class="tl-text" data-i18n="tl-2024">泰国清迈白牛洞寺出家。</p>
+    <p class="tl-year">2023</p>
+    <p class="tl-text" data-i18n="tl-2023">泰国清迈白牛洞寺出家。</p>
   </div>
   <div class="tl-item">
     <p class="tl-year">2026</p>

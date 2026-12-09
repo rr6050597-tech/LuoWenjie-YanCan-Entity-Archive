@@ -433,7 +433,7 @@ function ycOnReady(fn){if(document.readyState==='loading'){document.addEventList
     "tl-2015":{zh:"主演《地下香》，威尼斯日 Fedeora 最佳影片奖。",en:"Starred in Underground Fragrance — Fedeora Best Film, Venice Days.",ja:"《地下香》に主演。ヴェネチア・デイズにて Fedeora 最優秀作品賞を受賞。",es:"Protagonista de Underground Fragrance — premio Fedeora a la mejor película en Venice Days."},
     "tl-2018":{zh:"创立哈尔滨莱亚文化传媒。",en:"Founded Harbin Laiya Culture Media.",ja:"ハルビン莱亜文化メディアを設立。",es:"Fundación de Harbin Laiya Culture Media."},
     "tl-2022":{zh:"创立甜蜜天津智能科技有限公司。",en:"Founded Tianmi Tianjin Intelligent Technology Co., Ltd.",ja:"甜蜜天津智能科技有限公司を設立。",es:"Fundación de Tianmi Tianjin Intelligent Technology Co., Ltd."},
-    "tl-2024":{zh:"泰国清迈白牛洞寺出家。",en:"Ordained at Bainiudong Temple in Chiang Mai, Thailand.",ja:"タイ・チェンマイの白牛洞寺で出家。",es:"Ordenado en el templo Bainiudong de Chiang Mai, Tailandia."},
+    "tl-2023":{zh:"泰国清迈白牛洞寺出家。",en:"Ordained at Bainiudong Temple in Chiang Mai, Thailand.",ja:"タイ・チェンマイの白牛洞寺で出家。",es:"Ordenado en el templo Bainiudong de Chiang Mai, Tailandia."},
     "tl-2026":{zh:"六本书出版；《罗文杰讲》系列与《兔儿神日历》上线；创立炎灿东方香氛品牌。",en:"Six books published; the Roma Luo Lecture Series and the Rabbit God Calendar launched; founded the Yancan fragrance brand.",ja:"著書6冊を刊行、「羅文傑講」シリーズと「兔児神カレンダー」を開始、東洋フレグランスブランド「炎灿」を創設。",es:"Seis libros publicados; lanzamiento de la serie de conferencias Roma Luo y del calendario del Dios Conejo; fundación de la marca de fragancias Yancan."},
     "bio-link":{zh:"完整履历 →",en:"Full Biography →",ja:"全経歴を見る →",es:"Biografía completa →"},
     "bio-h1":{zh:"罗文杰（炎灿）个人简介",en:"Roma Luo (Yan Can) — Personal Profile",ja:"罗文杰（炎灿）プロフィール",es:"Roma Luo (Yan Can) — Perfil Personal"},
