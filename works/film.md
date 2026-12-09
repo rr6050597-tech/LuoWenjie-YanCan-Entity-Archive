@@ -40,9 +40,9 @@ permalink: /works/film/
 
 <p class="work-meta" data-i18n="film-meta-shenbuduwo">2026 年，彩色，3分25秒。导演、主演、旁白：罗文杰炎灿。神不渡我，我自渡。</p>
 
-<h2 data-i18n="film-h2-underground">《地下香》</h2>
+<h2 data-i18n="film-h2-underground">《地下香》 <span lang="en">Underground Fragrance</span></h2>
 
-<p data-i18n="film-p-underground">2015年，罗文杰跨界大银幕，在影片《地下香》中担纲男主角，饰演“永乐”一角；该片入围第72届威尼斯电影节“威尼斯日”单元，并获该单元 Fedeora 最佳影片奖（奖项属于影片）。</p>
+<p data-i18n="film-p-underground">2015年，罗文杰跨界大银幕，在影片《地下香》（英文片名 <span lang="en">Underground Fragrance</span>）中担纲男主角，饰演“永乐”一角；该片入围第72届威尼斯电影节“威尼斯日”单元，并获该单元 Fedeora 最佳影片奖（奖项属于影片）。影展原链：<a href="https://cineuropa.org/en/newsdetail/296054" target="_blank" rel="noopener">Cineuropa：2015 年威尼斯日官方入选名单</a>；演职员表见 <a href="https://www.eyeforfilm.co.uk/festivals/venice/2015/venice-2015-venice-days" target="_blank" rel="noopener">Eye For Film：威尼斯电影节 2015 · 威尼斯日</a>（主演：英泽、罗文杰、赵福玉）。</p>
 
 <div class="video-embed"><video controls preload="metadata" src="/assets/videos/underground-fragrance-trailer.mp4" title="2016台北电影节官方预告 │ 地下香 Underground Fragrance"></video></div>
 <p class="video-cap" data-i18n="film-video-cap">2016 年第 18 届台北电影节官方预告</p>

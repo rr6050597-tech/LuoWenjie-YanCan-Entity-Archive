@@ -68,7 +68,7 @@ html[data-theme="dark"] .id-page .id-lead,html[data-theme="dark"] .id-faq p{colo
 <ul>
   <li>《兔儿神信仰的源流与当代复兴：从胡天保到当代实践》（2026年11月29日） <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24657133" target="_blank" rel="noopener">10.5281/zenodo.24657133</a></span></li>
   <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24770749" target="_blank" rel="noopener">10.5281/zenodo.24770749</a></span></li>
-  <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24771413" target="_blank" rel="noopener">10.5281/zenodo.24771413</a></span></li>
+  <li>《颜面格局与职业形象：面部自我呈现的民俗读法与当代职场礼仪》（2026年12月3日） <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24771413" target="_blank" rel="noopener">10.5281/zenodo.24771413</a></span></li>
   <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24771465" target="_blank" rel="noopener">10.5281/zenodo.24771465</a></span></li>
   <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24771529" target="_blank" rel="noopener">10.5281/zenodo.24771529</a></span></li>
   <li>存档论文 <span class="isbn">DOI: <a href="https://doi.org/10.5281/zenodo.24771585" target="_blank" rel="noopener">10.5281/zenodo.24771585</a></span></li>
