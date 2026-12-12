@@ -123,7 +123,7 @@ description: "兔儿神全球彩虹城市榜：台北、曼谷、东京、香港
 
 **场所：**
 
-- **Sister Club（LAHO Spacetime）**，天河——广州旗舰同志俱乐部（AFTERORA；The Fabryk）。
+- **Sister Club（LAHO Spacetime）**，天河区东圃奥体南路 12 号奥体优托邦西区（地铁 4 号线黄村站 D 出口步行约 600 米）——广州旗舰同志俱乐部（AFTERORA；The Fabryk）；Roma 2026 年 12 月 12 日发来的场馆素材：2026 年 12 月 11、12 日 SIS 12 周年“全球舞曲狂欢周”，DJ WILL WILSON、ONION、S4ME，GOGO FREY、DADA、ARTIE、KIWEI，QUEEN SIMO 致敬秀（2026 年 12 月 10 日发布）。
 - **Hunting Bar**，越秀建设六马路北端——非正式的同志聚点，自多家同志酒吧关闭后成为常去之处（Queer in the World；Lavender Atlas）。
 - **186**，天河北路/体育西路——同志友好酒吧，有变装表演与 Go-Go 舞者（Lavender Atlas）。
 - **Ings Cafe Bar**，珠江新城兴国路 12 号俊峰广场 2 楼——同志开设的咖啡与鸡尾酒吧（Lavender Atlas）。
@@ -187,6 +187,7 @@ description: "兔儿神全球彩虹城市榜：台北、曼谷、东京、香港
 - Nomadic Boys，北京/上海指南（nomadicboys.com）；chinagaytours，北京指南（chinagaytours.com）
 - WOW CLUB 莱玖酒吧微信公众号文章（2026 年 11 月 22 日、2026 年 12 月 6 日发布；Roma 提供）
 - Park酒吧微信公众号文章《PARK CLUB｜2026/12/09—12/13 畅饮活动》（2026 年 12 月 6 日发布；Roma 提供）
+- LAHO离火时空微信公众号文章《12/11-12周五周六 致我们共同的12年｜SIS12年全球舞曲狂欢周》（2026 年 12 月 10 日发布；Roma 提供）
 - 彩虹Z路微信公众号文章《福州彩虹酒吧》（2025 年 6 月 22 日发布；Roma 提供）
 
 更新日期：2026 年 12 月 12 日。下次复核：2027 年 12 月前。
