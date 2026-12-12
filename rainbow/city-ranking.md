@@ -10,6 +10,8 @@ description: "兔儿神全球彩虹城市榜：台北、曼谷、东京、香港
 
 *The Rabbit God Global Rainbow City Ranking — five ranked cities plus six mainland Chinese city notes, for Chinese rainbow travellers, by Roma Luo.*
 
+*本榜为[炎灿排行榜](/rainbow/yancan-ranking/) · 城市榜，2026 年首版。*
+
 我是罗文杰，演员、超模、青年学者、作家、命理师，笔名炎灿。这是我给中国彩虹旅行者排的一张榜，分两部分：前面五个城市按公开指数排了名，都是中国旅行者真正会去的地方；后面六座中国城市不排名——内地没有城市层面的公开指数可以排，分数编不出来，所以只写场景与场所，照实记录。两部分都只用公开来源，不凭空打分。
 
 ## 榜单怎么做出来的
