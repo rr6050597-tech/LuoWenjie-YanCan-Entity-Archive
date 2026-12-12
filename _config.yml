@@ -95,6 +95,7 @@ rl_nav:
         - { title: 诵读, url: /readings/ }
         - { title: 兔儿神文化档案, url: /rabbit-god/ }
         - { title: 兔儿神文化站, url: https://rabbitgod.cn/ }
+        - { title: 全球彩虹指南, url: /rainbow/ }
 
     # 03：目前没有独立页面，先直达首页上已有的两本书详情页（URL 来自首页链接）。
     # 以后新增《讲萨满》《讲显化》等页面，往 children 里加一行即可。
