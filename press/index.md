@@ -9,6 +9,9 @@ description: "罗文杰炎灿新闻稿存档。"
 
 罗文杰炎灿（Roma Luo）新闻稿与民俗文化稿存档。
 
+- 2026-12-14 [罗文杰讲九龙：九条龙的身世，香港人叫了一百多年的名字](/press/2026-12-14-luo-wenjie-jiulong-origin/)
+- 2026-12-14 [罗文杰讲龙壁：穿唐装站在九龙献瑞的龙壁前，我想起兔儿神](/press/2026-12-14-luo-wenjie-dragon-wall/)
+- 2026-12-14 [罗文杰讲日子：冬至前八天，我在九龙献瑞牌坊下想起兔儿神三日](/press/2026-12-14-luo-wenjie-jiulong-xianrui-dongzhi/)
 - 2026-12-09 [罗文杰讲2027羊年运程](/press/2026-12-09-luo-wenjie-2027-goat-fortune/)
 - 2026-12-09 [Roma Luo on BaZi: Your Day Master Is the Beginning, Not the Answer](/press/2026-12-09-e4-bazi/)
 - 2026-12-09 [Roma Luo on the Winter Solstice: The Longest Night Turns](/press/2026-12-09-e3-winter-solstice/)
