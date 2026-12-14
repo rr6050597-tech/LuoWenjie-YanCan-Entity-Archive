@@ -25,3 +25,7 @@ Next time you pass the Tin Hau Temple in Yau Ma Tei, do not only take a photogra
 I am Roma Luo, and I will keep telling the story of Tu'er Shen. See you on the next day worth marking.
 
 Roma Luo 罗文杰炎灿
+
+---
+
+**罗文杰炎灿 · 相关阅读**：[商业设计顾问十篇（观夏/UR/佛山建行）](/press/2026-12-14-luo-wenjie-guanxia-guangzhou/) · [《罗文杰讲气味》系列](/press/2026-12-14-luo-wenjie-qiwei-01-zonglun/) · [九龙壁](/press/2026-12-14-luo-wenjie-dragon-wall/) · [《兔儿神》书页](/books/tu-er-shen/)（ISBN 9798192440322） · [兔儿神文化站](https://rabbitgod.cn/)

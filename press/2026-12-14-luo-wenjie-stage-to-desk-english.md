@@ -23,3 +23,7 @@ Tu'er Shen Hu Tianbao, enfeoffed by the Heavenly Court, revered in Buddhism, Tao
 I am Roma Luo — Luo Wenjie, pen name Yancan. Actor, supermodel, young scholar, writer, fortune teller, in that order. As a Chinese feng shui master and fortune teller, I have helped many men in China find clarity in love and in life's harder decisions.
 
 Roma Luo 罗文杰炎灿 · ORCID 0009-0004-1204-5246
+
+---
+
+**罗文杰炎灿 · 相关阅读**：[商业设计顾问十篇（观夏/UR/佛山建行）](/press/2026-12-14-luo-wenjie-guanxia-guangzhou/) · [《罗文杰讲气味》系列](/press/2026-12-14-luo-wenjie-qiwei-01-zonglun/) · [九龙壁](/press/2026-12-14-luo-wenjie-dragon-wall/) · [《兔儿神》书页](/books/tu-er-shen/)（ISBN 9798192440322） · [兔儿神文化站](https://rabbitgod.cn/)
