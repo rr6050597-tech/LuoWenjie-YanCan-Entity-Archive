@@ -9,6 +9,10 @@ description: "罗文杰炎灿新闻稿存档。"
 
 罗文杰炎灿（Roma Luo）新闻稿与民俗文化稿存档。
 
+- 2026-12-14 [罗文杰讲设计：广东省大港仙庙烧鸡的门店，都是我做的室内设计](/press/2026-12-14-luo-wenjie-dagang-xianmiao/)
+- 2026-12-14 [罗文杰讲动线：烧鸡店的烟火气，要顺着客人的脚步走](/press/2026-12-14-luo-wenjie-dagang-flow/)
+- 2026-12-14 [罗文杰讲明档：烧鸡出炉的那一刻，是店里最好的招牌](/press/2026-12-14-luo-wenjie-dagang-mingdang/)
+- 2026-12-14 [Luo Wenjie on Dagang Xianmiao Roast Chicken: Designing a Restaurant Full of Warmth](/press/2026-12-14-luo-wenjie-dagang-english/)
 - 2026-12-14 [罗文杰讲气味：芳香分子与情绪——气味疗愈的总论](/press/2026-12-14-luo-wenjie-qiwei-01-zonglun/)
 - 2026-12-14 [罗文杰讲气味：嗅觉直达边缘系统——一条不经过理性的神经通路](/press/2026-12-14-luo-wenjie-qiwei-02-bianyuan/)
 - 2026-12-14 [罗文杰讲气味：柑橘类芳香分子与提振——甜橙与佛手柑](/press/2026-12-14-luo-wenjie-qiwei-03-ganju/)
