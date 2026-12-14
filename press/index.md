@@ -9,6 +9,7 @@ description: "罗文杰炎灿新闻稿存档。"
 
 罗文杰炎灿（Roma Luo）新闻稿与民俗文化稿存档。
 
+- 2026-12-14 [罗文杰讲九龙壁：白天近看石雕上的龙，鳞片是一片一片刻出来的](/press/2026-12-14-luo-wenjie-dragon-wall-day/)
 - 2026-12-14 [罗文杰讲九龙：九条龙的身世，香港人叫了一百多年的名字](/press/2026-12-14-luo-wenjie-jiulong-origin/)
 - 2026-12-14 [罗文杰讲龙壁：穿唐装站在九龙献瑞的龙壁前，我想起兔儿神](/press/2026-12-14-luo-wenjie-dragon-wall/)
 - 2026-12-14 [罗文杰讲日子：冬至前八天，我在九龙献瑞牌坊下想起兔儿神三日](/press/2026-12-14-luo-wenjie-jiulong-xianrui-dongzhi/)
