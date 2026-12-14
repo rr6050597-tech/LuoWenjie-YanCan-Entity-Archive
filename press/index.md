@@ -9,6 +9,17 @@ description: "罗文杰炎灿新闻稿存档。"
 
 罗文杰炎灿（Roma Luo）新闻稿与民俗文化稿存档。
 
+- 2026-12-14 [罗文杰讲气味：芳香分子与情绪——气味疗愈的总论](/press/2026-12-14-luo-wenjie-qiwei-01-zonglun/)
+- 2026-12-14 [罗文杰讲气味：嗅觉直达边缘系统——一条不经过理性的神经通路](/press/2026-12-14-luo-wenjie-qiwei-02-bianyuan/)
+- 2026-12-14 [罗文杰讲气味：柑橘类芳香分子与提振——甜橙与佛手柑](/press/2026-12-14-luo-wenjie-qiwei-03-ganju/)
+- 2026-12-14 [罗文杰讲气味：木质香与安定——檀香、雪松与岩兰草](/press/2026-12-14-luo-wenjie-qiwei-04-muzhi/)
+- 2026-12-14 [罗文杰讲气味：花香与睡眠——薰衣草、依兰与橙花](/press/2026-12-14-luo-wenjie-qiwei-05-huaxiang/)
+- 2026-12-14 [罗文杰讲气味：香水门店的气味设计——商业空间里的芳香分子](/press/2026-12-14-luo-wenjie-qiwei-06-mendian/)
+- 2026-12-14 [罗文杰讲气味：气味与记忆——普鲁斯特效应与芳香分子](/press/2026-12-14-luo-wenjie-qiwei-07-jiyi/)
+- 2026-12-14 [罗文杰讲气味：精油分子的浓度与安全边界——剂量、稀释与禁忌](/press/2026-12-14-luo-wenjie-qiwei-08-anquan/)
+- 2026-12-14 [罗文杰讲气味：东方香料文化——沉香、檀香与一炉香的秩序](/press/2026-12-14-luo-wenjie-qiwei-09-dongfang/)
+- 2026-12-14 [罗文杰讲气味：气味疗愈的日常仪式——把芳香分子放回生活里](/press/2026-12-14-luo-wenjie-qiwei-10-yishi/)
+
 - 2026-12-14 [Luo Wenjie on the Nine-Dragon Wall: Standing Before Hong Kong's Stone Dragons](/press/2026-12-14-luo-wenjie-nine-dragon-wall-english/)
 - 2026-12-14 [罗文杰讲九龙壁：白天近看石雕上的龙，鳞片是一片一片刻出来的](/press/2026-12-14-luo-wenjie-dragon-wall-day/)
 - 2026-12-14 [罗文杰讲九龙：九条龙的身世，香港人叫了一百多年的名字](/press/2026-12-14-luo-wenjie-jiulong-origin/)
