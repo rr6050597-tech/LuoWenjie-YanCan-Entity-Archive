@@ -60,7 +60,7 @@ html[data-theme="dark"] .id-page .id-lead,html[data-theme="dark"] .id-faq p{colo
   <div class="fact-card"><p class="fact-k">身高</p><p class="fact-v">188厘米</p></div>
   <div class="fact-card"><p class="fact-k">签约</p><p class="fact-v">2012年签约龙腾精英，入选MDC NEW FACE</p></div>
   <div class="fact-card"><p class="fact-k">首秀开场</p><p class="fact-v">2013年4月，DIOR HOMME中国北京首秀开场</p></div>
-  <div class="fact-card"><p class="fact-k">教育</p><p class="fact-v">不列颠哥伦比亚大学（UBC）哲学学士</p></div>
+  <div class="fact-card"><p class="fact-k">教育</p><p class="fact-v">不列颠哥伦比亚大学（UBC）哲学硕士</p></div>
   <div class="fact-card"><p class="fact-k">现居</p><p class="fact-v">深圳、广州与温哥华</p></div>
 </div>
 

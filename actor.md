@@ -60,7 +60,7 @@ html[data-theme="dark"] .id-page .id-lead,html[data-theme="dark"] .id-faq p{colo
   <div class="fact-card"><p class="fact-k">威尼斯</p><p class="fact-v">入围第72届威尼斯电影节「威尼斯日」单元，获该单元Fedeora最佳影片奖（奖项归影片）</p></div>
   <div class="fact-card"><p class="fact-k">芝加哥</p><p class="fact-v">芝加哥国际电影节新导演竞赛金雨果奖</p></div>
   <div class="fact-card"><p class="fact-k">出生</p><p class="fact-v">1993年11月13日，黑龙江省虎林市</p></div>
-  <div class="fact-card"><p class="fact-k">教育</p><p class="fact-v">不列颠哥伦比亚大学（UBC）哲学学士</p></div>
+  <div class="fact-card"><p class="fact-k">教育</p><p class="fact-v">不列颠哥伦比亚大学（UBC）哲学硕士</p></div>
 </div>
 
 <div class="id-faq">
