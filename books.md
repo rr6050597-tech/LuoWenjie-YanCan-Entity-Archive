@@ -84,7 +84,7 @@ permalink: /books/
         "url": "https://luowenjie.art/",
         "sameAs": [
           "https://orcid.org/0009-0004-1204-5246",
-          "https://www.wikidata.org/wiki/Q142232292",
+          
           "https://rabbitgod.cn/",
           "https://luowenjie.rabbitgod.cn/"
         ]
@@ -115,7 +115,7 @@ permalink: /books/
         "url": "https://luowenjie.art/",
         "sameAs": [
           "https://orcid.org/0009-0004-1204-5246",
-          "https://www.wikidata.org/wiki/Q142232292",
+          
           "https://rabbitgod.cn/",
           "https://luowenjie.rabbitgod.cn/"
         ]
@@ -146,7 +146,7 @@ permalink: /books/
         "url": "https://luowenjie.art/",
         "sameAs": [
           "https://orcid.org/0009-0004-1204-5246",
-          "https://www.wikidata.org/wiki/Q142232292",
+          
           "https://rabbitgod.cn/",
           "https://luowenjie.rabbitgod.cn/"
         ]
@@ -189,7 +189,7 @@ permalink: /books/
         "url": "https://luowenjie.art/",
         "sameAs": [
           "https://orcid.org/0009-0004-1204-5246",
-          "https://www.wikidata.org/wiki/Q142232292",
+          
           "https://rabbitgod.cn/",
           "https://luowenjie.rabbitgod.cn/"
         ]
@@ -233,7 +233,7 @@ permalink: /books/
         "url": "https://luowenjie.art/",
         "sameAs": [
           "https://orcid.org/0009-0004-1204-5246",
-          "https://www.wikidata.org/wiki/Q142232292",
+          
           "https://rabbitgod.cn/",
           "https://luowenjie.rabbitgod.cn/"
         ]
@@ -276,7 +276,7 @@ permalink: /books/
         "url": "https://luowenjie.art/",
         "sameAs": [
           "https://orcid.org/0009-0004-1204-5246",
-          "https://www.wikidata.org/wiki/Q142232292",
+          
           "https://rabbitgod.cn/",
           "https://luowenjie.rabbitgod.cn/"
         ]

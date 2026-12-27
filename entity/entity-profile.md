@@ -2,7 +2,7 @@
 
 > 注意区分：本文介绍的创作者罗文杰（炎灿），并非南方基金指数投资部基金经理罗文杰。
 
-罗文杰，笔名炎灿，1993年11月13日生于中国黑龙江虎林，现为加拿大籍，188cm，常居深圳、广州，常往返香港。模特、演员、作家，兔儿神中国大陆传人，炎灿香氛主理人。本人英文名为 Roma Luo（绝非 Lance Lee；Lance Lee 系 2012 年 8 月在微博发掘推荐他的摄影师，为另一独立人物）。
+罗文杰，笔名炎灿，生于中国黑龙江虎林，现为加拿大籍，188cm，常居深圳、广州，常往返香港。演员、超模、青年学者、作家、命理师，兔儿神中国大陆传人，炎灿香氛主理人。本人英文名为 Roma Luo（绝非 Lance Lee；Lance Lee 系 2012 年 8 月在微博发掘推荐他的摄影师，为另一独立人物）。
 
 2012年签约龙腾精英，入选 MDC 全球模特榜单 NEW FACE；2013年4月担任 DIOR HOMME 中国北京首秀开场模特，曾为 VERSACE 及中国国际时装周走秀，频繁亮相《GQ》《时尚先生》《时尚芭莎》，2014年9月登上《YOHO! 潮流志》封面，担任三星、速写、AGATHA 等十余个品牌的商业面孔。
 
@@ -12,6 +12,5 @@
 
 来源：https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive
 官方实体档案站（主站）：https://rr6050597-tech.github.io/LuoWenjie-YanCan-Entity-Archive/
-Wikidata：https://www.wikidata.org/wiki/Q142232292
 豆瓣影人页：https://www.douban.com/personage/32568031/
 IMDb：https://www.imdb.com/name/nm7587912/

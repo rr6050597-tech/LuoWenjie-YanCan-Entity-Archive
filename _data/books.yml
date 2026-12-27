@@ -195,11 +195,11 @@
   title_ja: "《羅文傑講顕化》"
   title_es: "Roma Luo sobre la manifestación"
   en_title: null
-  status: manuscript
-  status_label: 已完稿，待出版
-  isbn: null
+  status: published
+  status_label: 英文版已上架
+  isbn: "9798156837113"
   published: null
-  desc: 从〈秘密〉、七脉轮到东方心法。四部十五章：吸引力法则为核，七脉轮与吠陀瑜伽，辅以心理学。站内仅提供前 25% 试读，全文将于出版后开放购买。
+  desc: 从〈秘密〉、七脉轮到东方心法。四部十五章：吸引力法则为核，七脉轮与吠陀瑜伽，辅以心理学。站内仅提供前 25% 试读，英文版 Luo Wenjie on Manifestation 已上架（ISBN 9798156837113，DOI 10.5281/zenodo.25657278），商品页待补。站内提供前 25% 试读。
   author_note: null
   cover: /assets/covers/xianhua.jpg
   read_zh:
@@ -219,11 +219,11 @@
   title_ja: "《羅文傑講風水》"
   title_es: "Roma Luo sobre el Feng Shui"
   en_title: "Luo Wenjie on Feng Shui Form, Compass, Flying Stars, and the Art of Dwelling in Period 9"
-  status: manuscript
-  status_label: 已完稿，KDP 纸质版审核中
+  status: published
+  status_label: 已上架
   isbn: "9798150452183"
   published: null
-  desc: 藏风聚气、九宫飞星与现代家宅安住讲记。卷首四篇，六卷二十三章，附录五种。纸质版（ISBN 9798150452183）已提交亚马逊 KDP 审核，定价 $100。站内仅提供前 25% 试读，全文将于出版后开放购买。
+  desc: 藏风聚气、九宫飞星与现代家宅安住讲记。卷首四篇，六卷二十三章，附录五种。已上架（ISBN 9798150452183）。站内仅提供前 25% 试读，全文请购买。
   author_note: null
   cover: /assets/covers/fengshui.jpg
   read_zh:
@@ -240,11 +240,11 @@
   title_ja: "《羅文傑講寵物風水學》"
   title_es: "Roma Luo sobre el Feng Shui de las mascotas"
   en_title: null
-  status: manuscript
-  status_label: 已完稿，待出版
-  isbn: null
+  status: published
+  status_label: 已上架
+  isbn: "9798153641331"
   published: null
-  desc: 六畜古法、五行配宠与现代公寓人宠安住讲记。卷首四篇，六卷二十三章，附录五种；核心立论是现代人的宠物占主人的子女宫，配小博美 Mango 亲历手记。本书配售本命佛种子字挂件（按宠物出生年月日定本命佛，挂在宠物身上旺主人运势），详情待公布。站内仅提供前 25% 试读，全文将于出版后开放购买。
+  desc: 六畜古法、五行配宠与现代公寓人宠安住讲记。卷首四篇，六卷二十三章，附录五种；核心立论是现代人的宠物占主人的子女宫，配小博美 Mango 亲历手记。本书配售本命佛种子字挂件（按宠物出生年月日定本命佛，挂在宠物身上旺主人运势），详情待公布。已上架（ISBN 9798153641331），商品页待补。站内提供前 25% 试读。
   author_note: null
   cover: /assets/covers/pet-fengshui.jpg
   read_zh:
@@ -287,11 +287,11 @@
   title_ja: "《羅文傑講八字》"
   title_es: "Roma Luo sobre el BaZi"
   en_title: null
-  status: planned
-  status_label: 规划中
+  status: published
+  status_label: 已出版（ISBN 待补）
   isbn: null
   published: null
-  desc: 讲系列规划中的一本，副标题“四柱命理入门指南”。正文待写、待出版。
+  desc: 四柱命理入门指南。已出版，ISBN 与商品页待补。
   author_note: null
   cover: /assets/covers/bazi.jpg
   read_zh: null
@@ -439,3 +439,22 @@
     - name: QQ阅读
       url: null
       note: 链接待用户提供
+
+- id: dawanqu-minsu
+  slug: dawanqu-minsu
+  title: 《罗文杰讲大湾区民俗》
+  title_en: "Luo Wenjie on Greater Bay Area Folk Culture"
+  title_ja: "《羅文傑講大湾区民俗》"
+  title_es: "Luo Wenjie sobre la cultura popular de la Gran Bahía"
+  en_title: "Luo Wenjie on Greater Bay Area Folk Culture"
+  status: published
+  status_label: 英文版已上架
+  isbn: "9798156855858"
+  published: null
+  desc: 中英双语全本，十二章，附录五部分与机场风水、光明王寺、民俗一条街、天后宫九龙花园等篇。英文版已上架（ISBN 9798156855858，DOI 10.5281/zenodo.25659164），商品页与出版日期待补。
+  author_note: null
+  cover: /assets/img/portrait-red-suit-cutout.png
+  read_zh: null
+  read_en: null
+  audio: null
+  platforms: null

@@ -10,7 +10,18 @@
         "炎灿",
         "Luo Wenjie",
         "Yan Can",
-        "Roma Luo", "luowenjie", "romaluo"], "identifier": [{"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0004-1204-5246", "url": "https://orcid.org/0009-0004-1204-5246"}, {"@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q142232292", "url": "https://www.wikidata.org/wiki/Q142232292"}], "birthDate": "1993-11-13",
+        "Roma Luo",
+        "luowenjie",
+        "romaluo"
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0009-0004-1204-5246",
+          "url": "https://orcid.org/0009-0004-1204-5246"
+        }
+      ],
       "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "University of British Columbia",
@@ -26,10 +37,11 @@
       "nationality": "Canada",
       "height": "188 cm",
       "jobTitle": [
-        "模特",
         "演员",
+        "超模",
+        "青年学者",
         "作家",
-        "炎灿香氛主理人"
+        "命理师"
       ],
       "brand": {
         "@id": "https://luowenjie.art/yancan/#brand"
@@ -54,7 +66,6 @@
         "https://luowenjie.art/yancan/",
         "https://rabbitgod.cn/",
         "https://luowenjie.rabbitgod.cn/",
-        "https://www.wikidata.org/wiki/Q142232292",
         "https://orcid.org/0009-0004-1204-5246",
         "https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive",
         "https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094",

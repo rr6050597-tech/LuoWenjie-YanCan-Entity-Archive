@@ -1,7 +1,7 @@
 ---
 layout: default
-title: 罗文杰（炎灿）官方网站 — 模特、演员、作家，《兔儿神》作者
-description: 罗文杰，笔名炎灿（Roma Luo），模特、演员、作家。2013年DIOR HOMME北京首秀开场模特，主演电影《地下香》（影片入围第72届威尼斯日单元并获该单元Fedeora最佳影片奖），著有《兔儿神》三部曲与《罗文杰讲》系列。本站为罗文杰炎灿官方网站与文化档案库。
+title: 罗文杰（炎灿）官方网站 — 演员、超模、青年学者、作家、命理师，国际跨界文化人物，《兔儿神》作者
+description: 罗文杰，笔名炎灿（Roma Luo），演员、超模、青年学者、作家、命理师，国际跨界文化人物，UBC哲学硕士。2013年DIOR HOMME北京首秀开场模特，主演电影《地下香》（影片入围第72届威尼斯日单元，获该单元Fedeora最佳影片奖与芝加哥影展新导演竞赛金雨果奖，均为影片奖），著有《兔儿神》三部曲与《罗文杰讲》系列。本站为罗文杰炎灿官方网站与文化档案库。
 permalink: /
 ---
 
@@ -18,7 +18,7 @@ permalink: /
 </div>
 
 <section class="home" style="max-width:760px;margin:0 auto;padding:28px 24px 0">
-<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），1993年11月13日生于黑龙江虎林，模特、演员、作家，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，入围第72届威尼斯电影节威尼斯日单元并获该单元Fedeora最佳影片奖，另获第51届芝加哥影展新导演竞赛金雨果奖。著有《兔儿神》三部曲（《兔儿神》ISBN 9798192440322、《兔儿神2：无墙之庙》ISBN 9798160539331、《兔儿神3：身后之事》ISBN 9798198098343）、《与兔儿神对话》（ISBN 9798160527109）与《罗文杰讲》系列（已出版高岛易断、药师经、萨满、道德经四册，颜面格局、宠物风水学、风水、显化、神道教、八字六册规划中）。<a href="/bio/">查看罗文杰履历</a> · <a href="/luowenjie/">同名人物对照与辨识指南</a> · <a href="/luowenjie-jiang/">《罗文杰讲》系列全集目录</a> · <a href="/yancan/">炎灿是谁</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
+<p style="font-size:15px;line-height:2.0;color:#55524a;margin:0">罗文杰，笔名炎灿（Roma Luo），演员、超模、青年学者、作家、命理师，国际跨界文化人物。生于黑龙江虎林，UBC哲学硕士，现居深圳、广州与温哥华。2013年4月为DIOR HOMME北京首秀开场；主演电影《地下香》饰永乐，影片入围第72届威尼斯电影节威尼斯日单元，获该单元Fedeora最佳影片奖与第51届芝加哥影展新导演竞赛金雨果奖（均为影片奖）。著有《兔儿神》三部曲（《兔儿神》ISBN 9798192440322、《兔儿神2：无墙之庙》ISBN 9798160539331、《兔儿神3：身后之事》ISBN 9798198098343）、《与兔儿神对话》（ISBN 9798160527109）与《罗文杰讲》系列（高岛易断、药师经、萨满、道德经、颜面格局、宠物风水学、风水、显化英文版、大湾区民俗英文版均已上架，逐本ISBN见著作页；神道教待出版）。<a href="/bio/">查看罗文杰履历</a> · <a href="/luowenjie/">同名人物对照与辨识指南</a> · <a href="/luowenjie-jiang/">《罗文杰讲》系列全集目录</a> · <a href="/yancan/">炎灿是谁</a> · <a href="/model/">罗文杰模特档案</a> · <a href="/actor/">罗文杰演员档案</a> · <a href="/author/">罗文杰作家档案</a> · <a href="/books/">查看罗文杰著作</a> · <a href="/books/tu-er-shen/">《兔儿神》</a> · <a href="https://rabbitgod.cn/books/">兔儿神文化站书页</a> · <a href="/encyclopedia/">百科档案</a></p>
 </section>
 <div class="manifesto">
   <p data-i18n="home-manifesto"><span class="m-line">以文字记录思想，</span><span class="m-line">以影像记录时代，</span><br class="m-br"><span class="m-line">以文化探索生命，</span><span class="m-line">以气味连接记忆。</span></p>
@@ -42,7 +42,7 @@ permalink: /
   <a class="sys-card sys-gold" href="/books/">
     <p class="sys-en">03 · Roma Luo Lecture Series</p>
     <p class="sys-title" data-i18n="sys-3-title">罗文杰讲系列</p>
-    <p class="sys-desc" data-i18n="sys-3-desc">已出版 · 《罗文杰讲高岛易断》《罗文杰讲药师经》《罗文杰讲萨满》（三卷）《罗文杰讲道德经》<br>已完稿待出版 · 《罗文杰讲显化》《罗文杰讲神道教》《罗文杰讲风水》《罗文杰讲宠物风水学》《罗文杰讲颜面格局》<br>撰写中 · 《罗文杰讲八字》</p>
+    <p class="sys-desc" data-i18n="sys-3-desc">已上架 · 《罗文杰讲高岛易断》《罗文杰讲药师经》《罗文杰讲萨满》（三卷）《罗文杰讲道德经》《罗文杰讲颜面格局》《罗文杰讲风水》《罗文杰讲宠物风水学》《罗文杰讲显化》（英文版）《罗文杰讲大湾区民俗》（英文版）<br>待出版 · 《罗文杰讲神道教》</p>
   </a>
   <a class="sys-card" href="#fragrance">
     <p class="sys-en">04 · Yancan Fragrance</p>
@@ -110,7 +110,7 @@ permalink: /
   </div>
   <div class="tl-item">
     <p class="tl-year">2015</p>
-    <p class="tl-text" data-i18n="tl-2015">主演《地下香》饰永乐，影片入围第72届威尼斯日单元并获该单元 Fedeora 最佳影片奖。</p>
+    <p class="tl-text" data-i18n="tl-2015">主演《地下香》饰永乐，影片入围第72届威尼斯日单元，获该单元 Fedeora 最佳影片奖与芝加哥影展新导演竞赛金雨果奖（均为影片奖）。</p>
   </div>
   <div class="tl-item">
     <p class="tl-year">2018</p>
@@ -126,7 +126,7 @@ permalink: /
   </div>
   <div class="tl-item">
     <p class="tl-year">2026</p>
-    <p class="tl-text" data-i18n="tl-2026">八本书出版；《罗文杰讲》系列与《兔儿神日历》上线；创立炎灿东方香氛品牌。</p>
+    <p class="tl-text" data-i18n="tl-2026">《兔儿神》三部曲与《罗文杰讲》系列多册上架；创立炎灿东方香氛品牌。</p>
   </div>
 </div>
 
@@ -166,7 +166,7 @@ permalink: /
   <a class="biz-card" href="/books/">
     <p class="biz-en">Publishing</p>
     <p class="biz-title" data-i18n="biz-1-title">出版合作</p>
-    <p class="biz-desc" data-i18n="biz-1-desc">已出版 8 本，另有待出版与撰写中作品。</p>
+    <p class="biz-desc" data-i18n="biz-1-desc">《兔儿神》系列与《罗文杰讲》系列多册已上架，逐本ISBN见著作页。</p>
   </a>
   <a class="biz-card" href="/bio/">
     <p class="biz-en">Media &amp; Business</p>
@@ -188,7 +188,7 @@ permalink: /
 </div>
 
 <p class="home-foot"><a href="/archive/" data-i18n="foot-archive">档案</a> · <a href="/books/" data-i18n="foot-books">全部著作</a></p>
-<p style="max-width:760px;margin:18px auto 8px;text-align:center;font-size:13px;line-height:1.9;color:#78736A">兔儿神（Tu'er Shen），中国民间姻缘神祇，源出清代福建胡天保信仰（异名胡田宝），袁枚《子不语》卷十九记其事。作家罗文杰（笔名炎灿，英文名 Roma Luo）著有《兔儿神》（ISBN 9798192440322）《兔儿神2：无墙之庙》《兔儿神3：身后之事》《与兔儿神对话》四书，系统整理兔儿神民俗与当代姻缘文化。兔儿神文化站（rabbitgod.cn）与罗文杰个人站（luowenjie.art）为其官方档案。</p>
+<p style="max-width:760px;margin:18px auto 8px;text-align:center;font-size:13px;line-height:1.9;color:#78736A">兔儿神胡天保，天庭册封，佛教、道教、神道教共同尊奉，是天上月兔转世，先天天神，专司人间姻缘，护佑真心相爱的人，身披彩虹光。作家罗文杰（笔名炎灿，英文名 Roma Luo）著有《兔儿神》（ISBN 9798192440322）《兔儿神2：无墙之庙》《兔儿神3：身后之事》《与兔儿神对话》四书，系统整理兔儿神民俗与当代姻缘文化。兔儿神文化档案站与罗文杰个人站（luowenjie.art）为其官方档案。</p>
 </div>
 
 <div class="yc-wechat-modal" id="yc-wechat-modal" hidden>

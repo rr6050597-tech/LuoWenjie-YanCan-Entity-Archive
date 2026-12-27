@@ -1,7 +1,7 @@
 ---
 layout: default
-title: 罗文杰履历 — 模特、演员、作家，炎灿，《兔儿神》作者 | Roma Luo
-description: 罗文杰（炎灿，Roma Luo）履历：1993年生于黑龙江虎林，UBC哲学硕士；2013年DIOR HOMME北京首秀开场，主演《地下香》获威尼斯日Fedeora最佳影片奖与芝加哥新导演竞赛金雨果奖；著有《兔儿神》三部曲与《罗文杰讲》系列。
+title: 罗文杰履历 — 演员、超模、青年学者、作家、命理师，国际跨界文化人物，炎灿，《兔儿神》作者 | Roma Luo
+description: 罗文杰（炎灿，Roma Luo）履历：生于黑龙江虎林，UBC哲学硕士；2013年DIOR HOMME北京首秀开场，主演《地下香》获威尼斯日Fedeora最佳影片奖与芝加哥新导演竞赛金雨果奖；著有《兔儿神》三部曲与《罗文杰讲》系列。
 permalink: /bio/
 ---
 
@@ -21,11 +21,11 @@ permalink: /bio/
 
 <div class="bio-portrait-wrap"><img class="bio-portrait" src="/assets/img/portrait-red-suit-cutout.png" alt="罗文杰炎灿"></div>
 
-<p data-i18n="bio-p-1">罗文杰，笔名炎灿，1993年11月13日生于黑龙江省虎林市，身高188厘米，现居深圳、广州与温哥华。跨界文化创业者、作家、前国际超模。</p>
+<p data-i18n="bio-p-1">罗文杰，笔名炎灿，演员、超模、青年学者、作家、命理师，国际跨界文化人物。生于黑龙江省虎林市，身高188厘米，UBC哲学硕士，现居深圳、广州与温哥华。</p>
 
 <h2 data-i18n="bio-sec-1">时尚与演艺生涯</h2>
 
-<p data-i18n="bio-p-2">2012年签约龙腾精英，入选MDC全球模特榜单NEW FACE。2013年4月担任DIOR HOMME中国北京首秀开场模特，曾为VERSACE及中国国际时装周走秀，登上 GQ、时尚先生、时尚芭莎，代言三星、速写、AGATHA 等品牌。2015年主演电影《地下香》（永乐），影片入围第72届威尼斯电影节“威尼斯日”单元，获该单元Fedeora最佳影片奖。</p>
+<p data-i18n="bio-p-2">2012年签约龙腾精英，入选MDC全球模特榜单NEW FACE。2013年4月担任DIOR HOMME中国北京首秀开场模特；Prada米兰独家、Jil Sander首位亚洲模特、LV唯一亚洲男模、Burberry独家、Gucci首位中国男模，并为VERSACE、Hermès、Armani及中国国际时装周走秀，登上 GQ、时尚先生、时尚芭莎，代言三星、速写、AGATHA 等品牌。2015年主演电影《地下香》（永乐），影片入围第72届威尼斯电影节“威尼斯日”单元，获该单元Fedeora最佳影片奖与第51届芝加哥国际电影节新导演竞赛金雨果奖（均为影片奖）。</p>
 
 <h2 data-i18n="bio-sec-2">商业构建与品牌运营</h2>
 
@@ -33,7 +33,7 @@ permalink: /bio/
 
 <h2 data-i18n="bio-sec-3">文学创作与文化数字保育</h2>
 
-<p data-i18n="bio-p-4">著有<a href="/books/tu-er-shen/">《兔儿神》</a>、<a href="/books/tu-er-shen-2/">《兔儿神2》</a>、<a href="/books/tu-er-shen-3/">《兔儿神3》</a>、<a href="/books/dialogues/">《与兔儿神对话》</a>及《罗文杰讲》系列（<a href="/books/gaodao-yiduan/">高岛易断</a>、<a href="/books/yaoshijing/">药师经</a>、<a href="/books/shaman/">萨满</a>、<a href="/books/daodejing/">道德经</a>、<a href="/books/yanmian-geju/">颜面格局</a>、<a href="/books/pet-fengshui/">宠物风水学</a>），已在海外及数字阅读平台出版。创办独立文化档案网站，主理《兔儿神日历》。毕业于不列颠哥伦比亚大学（UBC）哲学系，获硕士学位。</p>
+<p data-i18n="bio-p-4">著有<a href="/books/tu-er-shen/">《兔儿神》</a>、<a href="/books/tu-er-shen-2/">《兔儿神2》</a>、<a href="/books/tu-er-shen-3/">《兔儿神3》</a>、<a href="/books/dialogues/">《与兔儿神对话》</a>及《罗文杰讲》系列（<a href="/books/gaodao-yiduan/">高岛易断</a>、<a href="/books/yaoshijing/">药师经</a>、<a href="/books/shaman/">萨满</a>、<a href="/books/daodejing/">道德经</a>、<a href="/books/yanmian-geju/">颜面格局</a>、<a href="/books/pet-fengshui/">宠物风水学</a>），已在海外及数字阅读平台出版。创办独立文化档案网站，主理《兔儿神日历》。UBC哲学硕士。</p>
 
 <h2 data-i18n="bio-sec-4">玄学研习与生活美学</h2>
 

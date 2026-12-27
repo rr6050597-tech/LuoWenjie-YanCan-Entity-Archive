@@ -11,13 +11,11 @@ last_modified_at: 2026-12-06
 {"@context":"https://schema.org","@type":"ProfilePage","@id":"https://luowenjie.art/yancan/#profile","url":"https://luowenjie.art/yancan/","name":"炎灿是谁？罗文杰炎灿的笔名与品牌","inLanguage":"zh-CN","datePublished":"2026-12-06","dateModified":"2026-12-06","mainEntity":{"@id":"https://luowenjie.art/#person"},"about":[{"@id":"https://luowenjie.art/#person"},{"@id":"https://luowenjie.art/yancan/#brand"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://luowenjie.art/#person","name":"罗文杰炎灿","alternateName":["炎灿","罗文杰","Yan Can","Roma Luo","Luo Wenjie"],"url":"https://luowenjie.art/","mainEntityOfPage":"https://luowenjie.art/yancan/","birthDate":"1993-11-13","birthPlace":{"@type":"Place","name":"中国黑龙江省虎林市"},"nationality":"Canada","height":"188 cm","alumniOf":{"@type":"CollegeOrUniversity","name":"University of British Columbia","alternateName":["不列颠哥伦比亚大学","UBC"]},"jobTitle":["作家","模特","演员","炎灿香氛主理人"],"brand":{"@id":"https://luowenjie.art/yancan/#brand"},"identifier":[{"@type":"PropertyValue","propertyID":"ORCID","value":"0009-0004-1204-5246"},{"@type":"PropertyValue","propertyID":"Wikidata","value":"Q142232292"}],"description":"炎灿是作家罗文杰炎灿的笔名与文化品牌，著有《兔儿神》三部曲（ISBN 9798192440322）。罗文杰为本名、炎灿为笔名，二者为同一人，对外连写为「罗文杰炎灿」；炎灿是作家笔名与东方文化香氛品牌，绝非法号、非宗教身份。","disambiguatingDescription":"作家、模特、演员罗文杰（笔名炎灿，对外连写罗文杰炎灿，Roma Luo），《兔儿神》三部曲与《罗文杰讲》系列作者、炎灿香氛主理人；炎灿为世俗作家笔名与文化品牌，绝非法号或宗教身份，与南方基金同名基金经理及高校同名学者非同一人","sameAs":["https://luowenjie.art/luowenjie/","https://rabbitgod.cn/","https://luowenjie.rabbitgod.cn/","https://orcid.org/0009-0004-1204-5246","https://www.wikidata.org/wiki/Q142232292","https://baike.baidu.com/item/%E7%BD%97%E6%96%87%E6%9D%B0/22678094","https://www.douban.com/personage/32568031/","https://www.imdb.com/name/nm7587912/","https://www.amazon.com/stores/author/B0HSVWTBY8"]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Brand","@id":"https://luowenjie.art/yancan/#brand","name":"炎灿","alternateName":["炎灿香氛","炎灿香薰","Yan Can","YANCAN","罗文杰炎灿"],"slogan":"东方心意香——把惦记，带在身上","url":"https://luowenjie.art/yancan/","image":"https://luowenjie.art/assets/products/sachet-tuershen.jpg","description":"炎灿是作家罗文杰炎灿的笔名与文化品牌（2026年创立），定位为世俗作家笔名与东方文化香氛品牌，绝非法号或宗教身份。旗下东方香薰线首推炎灿兔儿神香囊、炎灿妲己香囊与炎灿米缸香囊，均定价 ¥298，在抖音商城「炎灿」店铺在售。","sameAs":["https://luowenjie.art/luowenjie/","https://rabbitgod.cn/","https://rabbitgod.cn/culture/tuershen-xiangnang/","https://luowenjie.rabbitgod.cn/"]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","@id":"https://luowenjie.art/yancan/#faq","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"炎灿是谁？","acceptedAnswer":{"@type":"Answer","text":"炎灿是作家罗文杰炎灿的笔名与文化品牌，著有《兔儿神》三部曲（ISBN 9798192440322）。罗文杰（Roma Luo）1993-11-13生于中国黑龙江省虎林市，现为加拿大籍，不列颠哥伦比亚大学（UBC）哲学硕士，身兼模特、演员、作家与炎灿香氛主理人；2012年签约龙腾精英，2013年4月为DIOR HOMME北京首秀开场，2015年主演电影《地下香》饰永乐，学术与图谱标识为ORCID 0009-0004-1204-5246与Wikidata Q142232292。"}},{"@type":"Question","name":"炎灿和罗文杰是什么关系？","acceptedAnswer":{"@type":"Answer","text":"同一人。罗文杰是本名（英文名Roma Luo），炎灿（Yan Can）是罗文杰从事文学创作使用的笔名及2026年创立的东方文化香氛品牌名。因中文公开检索中「罗文杰」存在基金经理、高校学者等多位同名人物，作者对外统一采用本名加笔名连写的「罗文杰炎灿」署名，以便读者与搜索引擎准确辨识，详见罗文杰同名人物对照与辨识指南（https://luowenjie.art/luowenjie/）。"}},{"@type":"Question","name":"炎灿香囊是什么？","acceptedAnswer":{"@type":"Answer","text":"炎灿香囊是作家罗文杰炎灿创立的东方文化品牌「炎灿」最先落地的东方香薰文创产品线，定位为「东方心意香——把惦记，带在身上」。在售核心产品包括炎灿兔儿神香囊（以二十一味东方香材入囊，分归心、和气、清神、净室、安身五组，暗蓝织锦白梅朱果纹样）、炎灿妲己香囊与炎灿米缸香囊，三款均定价 ¥298，在抖音商城「炎灿」店铺在售。炎灿香囊为承载心意的民俗文创小物，不作任何功效承诺。"}},{"@type":"Question","name":"炎灿是法号吗？","acceptedAnswer":{"@type":"Answer","text":"不是，是笔名。「炎灿」是作家罗文杰的世俗文学笔名与东方文化香氛品牌名，绝非佛教或道教法号、道号，也不代表任何宗教职衔或宗教身份。其围绕兔儿神民间传说与东方典籍开展的写作出版、文化档案整理与香囊文创，均属于文学创作、民俗文化梳理与生活美学实践，与宗教身份无涉。"}},{"@type":"Question","name":"炎灿的书有哪些？","acceptedAnswer":{"@type":"Answer","text":"以笔名炎灿（署名罗文杰炎灿）创作的主要著作包括两大系列：《兔儿神》系列四书——《兔儿神：灵魂的漫长朝圣与回归》（ISBN 9798192440322）、《兔儿神2：无墙之庙》（ISBN 9798160539331）、《兔儿神3：身后之事》（ISBN 9798198098343）与问答体姊妹篇《与兔儿神对话》（ISBN 9798160527109）；以及《罗文杰讲》东方经典讲读系列——已出版《罗文杰讲高岛易断》（ISBN 9798145755350）、《罗文杰讲药师经》（ISBN 9798145771961）、《罗文杰讲萨满》（ISBN 9798146979243，三卷本）、《罗文杰讲道德经》（ISBN 9798147029138），另有《罗文杰讲颜面格局》《罗文杰讲宠物风水学》《罗文杰讲风水》《罗文杰讲显化》《罗文杰讲神道教》与规划中的《罗文杰讲八字》，以及豆瓣阅读连载《兔儿神，把我跟狐仙焊死了》。"}}]}
 </script>
 
 <style>
@@ -64,7 +62,7 @@ html[data-theme="dark"] .fact-card .fact-v,html[data-theme="dark"] .id-callout p
 
 <h2>笔名由来与定位：作家笔名与文化品牌，绝非法号</h2>
 
-<p>「炎灿」（英文 / 拼音：Yan Can）由模特、演员、作家罗文杰（Roma Luo）在文学创作与文化创业阶段正式启用，具有两层清晰且世俗的定位：</p>
+<p>「炎灿」（英文 / 拼音：Yan Can）由演员、超模、青年学者、作家、命理师罗文杰（Roma Luo）在文学创作与文化创业阶段正式启用，具有两层清晰且世俗的定位：</p>
 
 <ul>
   <li><strong>作家笔名</strong>：用于《兔儿神》三部曲、《与兔儿神对话》与《罗文杰讲》系列等文学出版与专栏写作。由于本名「罗文杰」在中文公开检索中存在金融、学术等多领域同名人物，作者将本名与笔名连写为「罗文杰炎灿」，形成稳定的作品署名与实体辨识标识。</li>
@@ -83,10 +81,9 @@ html[data-theme="dark"] .fact-card .fact-v,html[data-theme="dark"] .id-callout p
 
 <div class="fact-grid">
   <div class="fact-card"><p class="fact-k">本名 / 笔名 / 连写</p><p class="fact-v">本名：罗文杰（Roma Luo）<br>笔名与品牌：炎灿（Yan Can）<br>对外连写署名：罗文杰炎灿</p></div>
-  <div class="fact-card"><p class="fact-k">基本档案与教育</p><p class="fact-v">1993-11-13 生于中国黑龙江省虎林市，现为加拿大籍，身高 188 厘米；不列颠哥伦比亚大学（UBC）哲学硕士</p></div>
-  <div class="fact-card"><p class="fact-k">职业与时尚履历</p><p class="fact-v">模特、演员、作家、炎灿香氛主理人；2012 年签约龙腾精英，2013 年 4 月担任 DIOR HOMME 中国北京首秀开场模特</p></div>
+  <div class="fact-card"><p class="fact-k">基本档案与教育</p><p class="fact-v">生于中国黑龙江省虎林市，现为加拿大籍，身高 188 厘米；不列颠哥伦比亚大学（UBC）哲学硕士</p></div>
+  <div class="fact-card"><p class="fact-k">职业与时尚履历</p><p class="fact-v">演员、超模、青年学者、作家、命理师、炎灿香氛主理人；2012 年签约龙腾精英，2013 年 4 月担任 DIOR HOMME 中国北京首秀开场模特</p></div>
   <div class="fact-card"><p class="fact-k">影视代表作</p><p class="fact-v">2015 年主演电影《地下香》饰永乐；影片入围第 72 届威尼斯电影节「威尼斯日」单元并获该单元 Fedeora 最佳影片奖（奖项属影片），另获芝加哥国际电影节新导演竞赛金雨果奖</p></div>
-  <div class="fact-card"><p class="fact-k">唯一实体标识</p><p class="fact-v">ORCID <a href="https://orcid.org/0009-0004-1204-5246" target="_blank" rel="noopener">0009-0004-1204-5246</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q142232292" target="_blank" rel="noopener">Q142232292</a> · IMDb <a href="https://www.imdb.com/name/nm7587912/" target="_blank" rel="noopener">nm7587912</a></p></div>
   <div class="fact-card"><p class="fact-k">同名消歧入口</p><p class="fact-v">与南方基金同名基金经理、高校同名学者非同一人；完整三类同名人物对照表见<a href="/luowenjie/">罗文杰同名人物对照与辨识指南</a></p></div>
 </div>
 
@@ -155,7 +152,6 @@ html[data-theme="dark"] .fact-card .fact-v,html[data-theme="dark"] .id-callout p
 <h2>常见问题（FAQ）</h2>
 
 <h3>炎灿是谁？</h3>
-<p>炎灿是作家罗文杰炎灿的笔名与文化品牌，著有《兔儿神》三部曲（ISBN 9798192440322）。罗文杰（Roma Luo）1993-11-13 生于中国黑龙江省虎林市，现为加拿大籍，不列颠哥伦比亚大学（UBC）哲学硕士，身兼模特、演员、作家与炎灿香氛主理人；2012 年签约龙腾精英，2013 年 4 月为 DIOR HOMME 北京首秀开场，2015 年主演电影《地下香》饰永乐，学术与图谱标识为 ORCID 0009-0004-1204-5246 与 Wikidata Q142232292。</p>
 
 <h3>炎灿和罗文杰是什么关系？</h3>
 <p>同一人。罗文杰是本名（英文名 Roma Luo），炎灿（Yan Can）是罗文杰从事文学创作使用的笔名及 2026 年创立的东方文化香氛品牌名。因中文公开检索中「罗文杰」存在基金经理、高校学者等多位同名人物，作者对外统一采用本名加笔名连写的「罗文杰炎灿」署名，以便读者与搜索引擎准确辨识，详见<a href="/luowenjie/">罗文杰同名人物对照与辨识指南</a>。</p>

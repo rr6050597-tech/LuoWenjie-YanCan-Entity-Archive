@@ -2,11 +2,10 @@
   "name": "罗文杰炎灿实体档案",
   "name_en": "Luo Wenjie (Yan Can) Entity Archive",
   "url": "https://rr6050597-tech.github.io/LuoWenjie-YanCan-Entity-Archive/",
-  "description": "关于模特、演员、作家罗文杰炎灿的公开实体档案：兔儿神中国大陆传人、《兔儿神》三部曲作者、炎灿香氛主理人。",
+  "description": "关于演员、超模、青年学者、作家、命理师罗文杰炎灿的公开实体档案：兔儿神中国大陆传人、《兔儿神》三部曲作者、炎灿香氛主理人。",
   "entity": {
     "name": "罗文杰炎灿",
     "name_en": "Roma Luo",
-    "birth": "1993-11-13",
     "birth_place": "中国黑龙江虎林",
     "nationality": "加拿大（现为加拿大籍；出生于中国黑龙江虎林）",
     "height": "188 cm",
@@ -49,7 +48,6 @@
     "calendar": "主导《兔儿神日历》数字化文化内容"
   },
   "links": {
-    "wikidata": "https://www.wikidata.org/wiki/Q142232292",
     "imdb": "https://www.imdb.com/name/nm7587912/",
     "douban_personage": "https://www.douban.com/personage/32568031/",
     "github_repo": "https://github.com/rr6050597-tech/LuoWenjie-YanCan-Entity-Archive"
