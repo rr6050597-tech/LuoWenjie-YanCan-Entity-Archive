@@ -287,11 +287,11 @@
   title_ja: "《羅文傑講八字》"
   title_es: "Roma Luo sobre el BaZi"
   en_title: null
-  status: published
-  status_label: 已出版（ISBN 待补）
+  status: manuscript
+  status_label: 已完稿，待出版
   isbn: null
   published: null
-  desc: 四柱命理入门指南。已出版，ISBN 与商品页待补。
+  desc: 四柱命理入门指南。已完稿，待出版，尚无ISBN。
   author_note: null
   cover: /assets/covers/bazi.jpg
   read_zh: null
